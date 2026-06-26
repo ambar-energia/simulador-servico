@@ -1,0 +1,3152 @@
+[
+  {
+    "cod_lc116": "1.01",
+    "cod_erp": "759752",
+    "descricao": "SERVIÇO;ANALISE E DESENVOLVIMENTO DE SISTEMAS",
+    "quando_utilizar": "SERVIÇO DE ANALISE E DESENVOLVIMENTO DE SISTEMAS; DESENVOLVIMENTO DE MARKETPLACE/APLICATIVOS/SITES/CONGENERES; SOFTWARE/LICENÇAS. ELABORAÇÃO, CONSTRUÇÃO E COMPILAÇÃO DE SISTEMA SOB ENCOMENDA; ANALISE E CORREÇÃO DE EVENTUAIS FALHAS E DEFEITOS DE PROGRAMAS (bugs), REVISÃO E FUNCIONALIDADES DO PROGRAMA. MANUTENÇÃO DE SOFTWARE.",
+    "conta_contabil": "74",
+    "desc_conta": "SOFTWARE/LICENÇAS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": ""
+  },
+  {
+    "cod_lc116": "1.01",
+    "cod_erp": "975544",
+    "descricao": "SERVIÇO;ANALISE E MANUTENÇÃO DE SISTEMAS ITEM 1.01",
+    "quando_utilizar": "SERVIÇO;ANALISE E MANUTENÇÃO DE SISTEMAS;LICENCAS DE SISTEMAS;PASSIVO;TODOS OS GASTOS COM SERVIÇOS PRESTADOS DE MANUTENÇÃO DE SOFTWARES UTILIZADOS NA EMPRESA;TAIS COMO, RM, FORPONTO, SETAPE, SIM6, PRODUTTARE, META, LEXMITER E BRANDS AND VALUES;CONTA CONTABIL: 68003;ITEM 1.01 DA LEI COMPLEMENTAR 116",
+    "conta_contabil": "68003",
+    "desc_conta": "SERVIÇOS E MANUTENÇÃO DE SOFTWARES",
+    "impostos": "Retém IR e PCC",
+    "cnaes": ""
+  },
+  {
+    "cod_lc116": "1.02",
+    "cod_erp": "760030",
+    "descricao": "SERVIÇO;PROGRAMAÇÃO",
+    "quando_utilizar": "SERVIÇO DE PROGRAMAÇÃO; IMPORTAÇÃO E ADAPTAÇÃO DE ARTES; TODOS OS SERVIÇOS DE TERCEIROS PESSOA JURIDICA CONTRATADOS SERVIÇO DE PROGRAMAÇÃO DE SOFTWARE:",
+    "conta_contabil": "157835",
+    "desc_conta": "SERVIÇOS DE TERCEIROS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "18.30-0-03, 61.90-6-01, 62.01-5-01"
+  },
+  {
+    "cod_lc116": "1.03",
+    "cod_erp": "641377",
+    "descricao": "SERVIÇO;PROCESSAMENTO/TRANSMISSAO;DADOS",
+    "quando_utilizar": "SERVICO PROCESSAMENTO/TRANSMISSAO;DADOS;DESP COM SERVIÇOS PRESTADOS MANUTENÇAO DE SOFTWARE UTILIZADO NA EMPRESA;",
+    "conta_contabil": "68003",
+    "desc_conta": "MANUTENÇÃO DE SOFTWARES",
+    "impostos": "Não Retém",
+    "cnaes": "62.01-5-01, 63.11-9-00"
+  },
+  {
+    "cod_lc116": "1.03",
+    "cod_erp": "845543",
+    "descricao": "SERVIÇO COMUNICAÇAO DE DADOS ITEM 1.03",
+    "quando_utilizar": "DESPESAS COM SERVIÇOS DE EDI (Electronic Data Interchange) TROCA ELETRÔNICA DE DADOS. COMUNICAÇÃO ENTRE COMPUTADORES E DISPOSITIVOS.",
+    "conta_contabil": "1279514",
+    "desc_conta": "SERVIÇOS INFRAESTRUTURA",
+    "impostos": "Não Retém",
+    "cnaes": "62.01-5-01, 63.11-9-00"
+  },
+  {
+    "cod_lc116": "1.03",
+    "cod_erp": "662393",
+    "descricao": "SERVIÇO;COMUNICAÇAO DADOS;INFORMATICA",
+    "quando_utilizar": "DESPESA COM INTRANET;ASSINAT REMPAC;EQUIFAX;BOADCAST;PROVED DE INTERNET/LINHAS TELEFONICA CONEX MODEM;ASSINATURA;SKT;DIRECT;NET;",
+    "conta_contabil": "28578",
+    "desc_conta": "COMUNICAÇÕES DE DADOS-INFORMÁTICA",
+    "impostos": "Não Retém",
+    "cnaes": "62.01-5-01, 63.11-9-00"
+  },
+  {
+    "cod_lc116": "1.04",
+    "cod_erp": "822703",
+    "descricao": "SERVIÇO;CESSAO DE SOFTWARES E LICENÇAS ITEM 1.04",
+    "quando_utilizar": "SOFTWARE ELABORADO EXCLUSIVAMENTE PARA A FLORA SOB DEMANDA",
+    "conta_contabil": "68003",
+    "desc_conta": "MANUTENÇÃO DE SOFTWARES",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "62.02-3-00, 62.03-1-00"
+  },
+  {
+    "cod_lc116": "1.05",
+    "cod_erp": "84488",
+    "descricao": "SERVIÇO CESSAO DE SOFTWARES E LICENÇAS",
+    "quando_utilizar": "SOFTWARE ELABORADO EXCLUSIVAMENTE PARA A FLORA SOB DEMANDA (RETÉM IMPOSTOS)",
+    "conta_contabil": "68003",
+    "desc_conta": "MANUTENÇÃO DE SOFTWARES",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "62.02-3-00, 62.04-0-00"
+  },
+  {
+    "cod_lc116": "1.05",
+    "cod_erp": "759738",
+    "descricao": "SERVIÇO;LICENCIAMENTO/CESSÃO DE DIREITO DE USO DE SOFTWARES.",
+    "quando_utilizar": "SOFTWARE DE PRATELEIRA NÃO ELABORADO PARA A FLORA; ASSINATURA, ATUALIZAÇÃO, RENOVAÇÃO DE LICENÇA DE SOFTWARE; EMISSÃO DE CERTIFICADO DIGITAL (SERASA, CERTSING, ETC.); (NÃO RETÉM IMPOSTOS)",
+    "conta_contabil": "68003",
+    "desc_conta": "MANUTENÇÃO DE SOFTWARES",
+    "impostos": "Não Retém",
+    "cnaes": "62.02-3-00, 62.04-0-00"
+  },
+  {
+    "cod_lc116": "1.06",
+    "cod_erp": "802126",
+    "descricao": "SERVIÇO;CONSULTORIA INFORMATICA",
+    "quando_utilizar": "SERVIÇO DE CONSULTORIA INFORMATICA ; TODAS AS DESPESAS COM INTRANET; EXTRANET; ASSINATURA REMPAC; EQUIFAX; BOADCAST; PROVEDORES DE INTERNET E LINHAS TELEFONICAS DE CONEXAO VIA MODEM",
+    "conta_contabil": "28578",
+    "desc_conta": "COMUNICAÇÕES DE DADOS-INFORMÁTICA",
+    "impostos": "Retém IR e PCC",
+    "cnaes": ""
+  },
+  {
+    "cod_lc116": "1.07",
+    "cod_erp": "26404",
+    "descricao": "SERVIÇO DE INSTALAÇÃO E MANUTENÇÃO DE SOFTWARE",
+    "quando_utilizar": "MANUTENÇÃO DE SOFTWARES ELABORADOS EXCLUSIVAMENTE PARA FLORA SOB ENCOMENDA UTILIZADOS NA EMPRESA, TAIS COMO, RM, FORPONTO, SETAPE, SIM6, PRODUTTARE, META, LEXMITER E BRANDS AND VALUES ENTRE OUTROS.",
+    "conta_contabil": "68003",
+    "desc_conta": "MANUTENÇÃO DE SOFTWARES",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "62.01-5-01, 62.01-5-02, 62.09-1-00"
+  },
+  {
+    "cod_lc116": "1.07",
+    "cod_erp": "621425",
+    "descricao": "SERVIÇO;MANUTENÇAO/CONSULTORIA;SOFTWARE;C/CESSAO FUNC",
+    "quando_utilizar": "MANUTENÇÃO E CONSULTORIA DE SOFTWARE COM CESSÃO DE FUNCIONÁRIO EM SERVIÇOS CONTINUOS NO LOCAL DA CONTRATANTE",
+    "conta_contabil": "68003",
+    "desc_conta": "MANUTENÇÃO DE SOFTWARES",
+    "impostos": "Retém IR, PCC e INSS",
+    "cnaes": "62.01-5-01, 62.01-5-02, 62.09-1-00"
+  },
+  {
+    "cod_lc116": "1.07",
+    "cod_erp": "641342",
+    "descricao": "SERVIÇO;SUP TECNICO/INST/MANUT INFORMATICA;P/PROG COMP",
+    "quando_utilizar": "SUPORTE TECNICO , INSTALAÇÃO E MANUTENÇÃO DE INFORMATICA; PROGRAMA COMPUTAÇAO/BANCO DADOS; DESPESA COM COMUNICAÇAO DE DADOS INFORMATICA; LINHA TELEFONICA CONEXAO VIA MODEM; ASSINATURA TV.",
+    "conta_contabil": "28578",
+    "desc_conta": "COMUNICAÇÕES DE DADOS-INFORMÁTICA",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "62.01-5-01, 62.01-5-02, 62.09-1-00"
+  },
+  {
+    "cod_lc116": "1.07",
+    "cod_erp": "936937",
+    "descricao": "SERVIÇO DE EXTENSAO DE GARANTIA DE EQUIPAMENTOS",
+    "quando_utilizar": "EXTENSÃO DE GARANTIA DE EQUIPAMENTOS",
+    "conta_contabil": "67958",
+    "desc_conta": "MANUTENÇÃO DE EQUIPAMENTOS",
+    "impostos": "Não Retém",
+    "cnaes": "62.01-5-01, 62.01-5-02, 62.09-1-00"
+  },
+  {
+    "cod_lc116": "1.08",
+    "cod_erp": "936964",
+    "descricao": "SERVIÇO DE PLANEJAMENTO;CONFECCAO;MANUTENÇÃO;ATUALIZAÇÃO DE PAGINAS ELETRONICAS - ITEM 1.08",
+    "quando_utilizar": "SERVIÇO DE CRIAÇÃO, DESENVOLVIMENTO, CONFECÇÃO, HOSPEDAGEM E A MANUTENÇÃO DE SITE (PÁGINA ELETRONICA / WEBMASTER / HOTSITE). Não compreende divulgação e a publicidade dentro do site elencados no item 17.06. (RETÉM IR / HAVERÁ A RETENÇÃO DE PCC NO SERVIÇO DE \"PLANEJAMENTO OU PROGRAMAÇÃO\") . \"Planejamento é a estrutura da pagina; Confecção é a elaboração da aparencia e funcionalidade; Manutenção é consertar e impedir erros e defeitos da pagina; Atualização é disponibilizar novas ferramentas; Hospedagem é o fornecimento de um espaço virtual para o tomador colocar sua homepage\".",
+    "conta_contabil": "68003",
+    "desc_conta": "MANUTENÇÃO DE SOFTWARES",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "63.19-4-00"
+  },
+  {
+    "cod_lc116": "1.09",
+    "cod_erp": "759026",
+    "descricao": "SERVIÇOS DE DISPONIBILIZAÇÃO DE CONTEÚDO DE ÁUDIO;VIDEO;IMAG",
+    "quando_utilizar": "SERVIÇO INFORMATICA; DISPONIBILIZAÇÃO DE CONTEÚDO DE ÁUDIO; VIDEO; IMAGEM; TEXTO/POR MEIO DA INTERNET/SEM CESSÃO DEFINITIVA; AGÊNCIAS NOTICIOSAS",
+    "conta_contabil": "20031",
+    "desc_conta": "PROPAGANDA E PUBLICIDADE (DESPESAS COM MÍDIA, DESDE A PRODUÇÃO ATÉ A VEICULAÇÃO EM JORNAIS, REVISTAS, RÁDIO)",
+    "impostos": "Não Retém",
+    "cnaes": "63.19-4-00, 72.10-0-00"
+  },
+  {
+    "cod_lc116": "2.01",
+    "cod_erp": "70533",
+    "descricao": "SERVIÇO E DESENVOLVIMENTO DE PRODUTOS",
+    "quando_utilizar": "CRIAÇÃO DE NOVOS PRODUTOS, MOCKUP, INCLUSIVE OS PRODUTOS DE MARCAS PRÓPRIAS. AS PESQUISAS DE MERCADO DESTES NOVOS PRODUTOS TAMBÉM DEVEM SER LANÇADOS NESTA CONTA ALTERAÇÕES, REVISÕES E TRADUÇÕES DE ARTES DOS PRODUTOS, ETC",
+    "conta_contabil": "20036",
+    "desc_conta": "DESENVOLVIMENTO DE PRODUTOS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "72.20-7-00, 77.40-3-00"
+  },
+  {
+    "cod_lc116": "2.01",
+    "cod_erp": "98198",
+    "descricao": "SERVIÇO PESQUISAS DE MERCADO",
+    "quando_utilizar": "TESTES DE ACEITAÇÃO DE PRODUTOS JUNTO AO CONSUMIDOR FINAL E INSTITUTOS DE PESQUISAS COMO: IBOPE E NIELSEN. AS PESQUISAS DE PROSPECÇÃO DE NOVOS PRODUTOS DEVEM SER LANÇADOS NA CONTA DESENVOLVIMENTO DE PRODUTOS.",
+    "conta_contabil": "20030",
+    "desc_conta": "PESQUISAS DE MERCADO",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "72.20-7-00, 77.40-3-00"
+  },
+  {
+    "cod_lc116": "2.01",
+    "cod_erp": "822710",
+    "descricao": "SERVIÇO; PESQUISA E DESENV DE QUALQUER NATUREZA ITEM 2.01",
+    "quando_utilizar": "ANALISE TERCEIRIZADA; LABORATORIAL; REALIZAÇÃO DE ANÁLISES REALIZADAS FORA DA UNIDADE, INCLUINDO ANÁLISES DO SIF, MATERIAIS.",
+    "conta_contabil": "230",
+    "desc_conta": "ANÁLISES LABORATORIAIS TERCEIRIZADAS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "72.20-7-00, 77.40-3-00"
+  },
+  {
+    "cod_lc116": "3.02",
+    "cod_erp": "642295",
+    "descricao": "SERVIÇO;LICENC DIREITOS USO IMAGEM NOME SOM E VOZ",
+    "quando_utilizar": "SERVICO DE LICENCA DIREITOS DE USO IMAGEM NOME SOM E VOZ; DESPESA COM MIDIA DESDE A PRODUÇAO ATE VEICULAÇAO EM JORNAIS, REVISTAS, RADIO, TV, OUTDOORS",
+    "conta_contabil": "20031",
+    "desc_conta": "PROPAGANDA E PUBLICIDADE (DESPESAS COM MÍDIA, DESDE A PRODUÇÃO ATÉ A VEICULAÇÃO EM JORNAIS, REVISTAS, RÁDIO)",
+    "impostos": "Não Retém",
+    "cnaes": "82.11-3-00, 82.30-0-02"
+  },
+  {
+    "cod_lc116": "3.03",
+    "cod_erp": "84397",
+    "descricao": "SERVIÇO LOCAÇAO ESPAÇOS PARA FEIRA E EVENTOS",
+    "quando_utilizar": "LOCAÇÃO DE ESPAÇOS PARA FEIRAS E EVENTOS (BEM IMÓVEL)",
+    "conta_contabil": "20037",
+    "desc_conta": "TV, OUTDOORS.",
+    "impostos": "Não Retém",
+    "cnaes": "35.14-0-00, 35.20-4-02, 90.03-5-00, 93.11-5-00"
+  },
+  {
+    "cod_lc116": "3.03",
+    "cod_erp": "824821",
+    "descricao": "SERVIÇO;EXPLORACAO;SALOES;CONVENV;ESCRIT ITEM 3.3",
+    "quando_utilizar": "MONTAGEM / DESMONTAGEM DE ESTRUTURA PARA FEIRAS E EVENTOS NO USO TEMPORARIO; DESP C/PARTICIPAÇAO EM FEIRAS E EVENTOS NACIONAIS / INTERNACIONAIS",
+    "conta_contabil": "20037",
+    "desc_conta": "FEIRAS E EVENTOS",
+    "impostos": "Não Retém",
+    "cnaes": "35.14-0-00, 35.20-4-02, 90.03-5-00, 93.11-5-00"
+  },
+  {
+    "cod_lc116": "3.05",
+    "cod_erp": "845569",
+    "descricao": "SERVIÇO;MONTAGEM/DESMONTAGEM;FEIRA E EVENTOS ITEM 3.05",
+    "quando_utilizar": "MONTAGEM / DESMONTAGEM DE ESTRUTURA PARA FEIRAS E EVENTOS NO USO TEMPORARIO; DESP C/PARTICIPAÇAO EM FEIRAS E EVENTOS NACIONAIS / INTERNACIONAIS",
+    "conta_contabil": "20037",
+    "desc_conta": "FEIRAS E EVENTOS",
+    "impostos": "Não Retém",
+    "cnaes": "43.99-1-04, 77.32-2-02, 77.39-0-03, 86.30-5-02, 86.30-5-03"
+  },
+  {
+    "cod_lc116": "4.01",
+    "cod_erp": "40849",
+    "descricao": "SERVIÇO EXAME MEDICO ADMISSIONAL/DEMISSIONAL",
+    "quando_utilizar": "EXAMES MÉDICOS CONTRATAÇÃO E DESLIGAMENTO DE FUNCIONÁRIOS",
+    "conta_contabil": "67979",
+    "desc_conta": "EXAMES ADMISSIONAIS/DEMISSIONAIS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "86.30-5-99, 86.40-2-01, 86.40-2-02, 86.40-2-04, 86.40-2-05, 86.40-2-06, 86.40-2-07"
+  },
+  {
+    "cod_lc116": "4.01",
+    "cod_erp": "84329",
+    "descricao": "SERVIÇO EXAME MEDICO PERIODICO",
+    "quando_utilizar": "GASTOS COM EXAME MEDICO PERIODICO PARA O DESLOCAMENTO DO FUNCIONARIO AO CONSULTORIO",
+    "conta_contabil": "67980",
+    "desc_conta": "EXAMES PERIÓDICOS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "86.30-5-99, 86.40-2-01, 86.40-2-02, 86.40-2-04, 86.40-2-05, 86.40-2-06, 86.40-2-07"
+  },
+  {
+    "cod_lc116": "4.01",
+    "cod_erp": "824835",
+    "descricao": "SERVIÇO;MEDICINA E BIOMEDICINA ITEM 4.01",
+    "quando_utilizar": "SERVIÇO COM ATENDIMENTOS MEDICO E HOSPITALAR, SESSOES DE FISIOTERAPIA,EXAMES, MEDICAMENTOS E INTERNAÇOES DE FUNCIONARIOS QUE SE ACIDENTAREM NO TRABALHO OU TRAJETO,FUNCIONARIOS QUE SE ENCONTRAM COM DOENÇAS OCUPACIONAIS TAIS COMO CONTAMINAÇOES E PNEUMONIAS - PERICIA MEDICA",
+    "conta_contabil": "157835",
+    "desc_conta": "SERVIÇOS DE TERCEIROS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "86.30-5-99, 86.40-2-01, 86.40-2-02, 86.40-2-04, 86.40-2-05, 86.40-2-06, 86.40-2-07"
+  },
+  {
+    "cod_lc116": "4.01",
+    "cod_erp": "824839",
+    "descricao": "SERVIÇO;MEDICINA E BIOMEDICINA ITEM 4.01",
+    "quando_utilizar": "SERVIÇO DE AVALIAÇÃO E PERICIA MEDICA PESSOA JURIDICA",
+    "conta_contabil": "157835",
+    "desc_conta": "SERVIÇOS DE TERCEIROS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "86.30-5-99, 86.40-2-01, 86.40-2-02, 86.40-2-04, 86.40-2-05, 86.40-2-06, 86.40-2-07"
+  },
+  {
+    "cod_lc116": "4.03",
+    "cod_erp": "825069",
+    "descricao": "SERVIÇO;LAB;HOSP;CLINICAS AMBULA; PRONTO SOCORRO ITEM 4.03",
+    "quando_utilizar": "SERVIÇO COM ATENDIMENTOS MEDICO E HOSPITALAR, SESSOES DE FISIOTERAPIA,EXAMES, MEDICAMENTOS E INTERNAÇOES DE FUNCIONARIOS QUE SE ACIDENTAREM NO TRABALHO OU TRAJETO,FUNCIONARIOS QUE SE ENCONTRAM COM DOENÇAS OCUPACIONAIS TAIS COMO CONTAMINAÇOES E PNEUMONIAS - PERICIA MEDICA",
+    "conta_contabil": "157835",
+    "desc_conta": "SERVIÇOS DE TERCEIROS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "86.30-5-02, 86.30-5-06, 86.40-2-01, 86.40-2-02, 86.40-2-03, 86.40-2-13"
+  },
+  {
+    "cod_lc116": "4.03",
+    "cod_erp": "825076",
+    "descricao": "SERVIÇO;LAB; HOSP; CLINICAS AMBULA; PRONTO SOCORRO ITEM 4.03",
+    "quando_utilizar": "APLICAÇÃO DE VACINAS; TODAS AS DESPESAS COM MEDICAMENTOS E MATERIAS ADQUIRIDOS PARA SEREM UTILIZADOS NO AMBULATÓRIO E EM ACIDENTES DE TRABALHO.",
+    "conta_contabil": "240",
+    "desc_conta": "MEDICAMENTOS E MATERIAIS",
+    "impostos": "Não Retém",
+    "cnaes": "86.30-5-02, 86.30-5-06, 86.40-2-01, 86.40-2-02, 86.40-2-03, 86.40-2-13"
+  },
+  {
+    "cod_lc116": "4.06",
+    "cod_erp": "756120",
+    "descricao": "SERVIÇO;ENFERMAGEM;P/COLABORADORES/TERCEIROS",
+    "quando_utilizar": "SERVICO DE ENFERMAGEM PARA COLABORADORES/TERCEIROS; ATENDIMENTO EM AMBULATORIOS; PRONTO SOCORRO; C/ CESSAO DE FUNCIONARIOS; MEDIÇÃO DE TEMPERATURA NAS DEPENDENCIAS DA CONTRATANTE.",
+    "conta_contabil": "157835",
+    "desc_conta": "SERVIÇOS DE TERCEIROS",
+    "impostos": "Retém INSS",
+    "cnaes": "47.71-7-02"
+  },
+  {
+    "cod_lc116": "4.06",
+    "cod_erp": "825079",
+    "descricao": "SERVIÇO;ENFERMAGEM; INCLUSIVE SERV AUXILIARES ITEM 4.06",
+    "quando_utilizar": "APLICAÇÃO DE VACINAS; TODAS AS DESPESAS COM MEDICAMENTOS E MATERIAS ADQUIRIDOS PARA SEREM UTILIZADOS NO AMBULATÓRIO E EM ACIDENTES DE TRABALHO.",
+    "conta_contabil": "240",
+    "desc_conta": "MEDICAMENTOS E MATERIAIS",
+    "impostos": "Não Retém",
+    "cnaes": "47.71-7-02"
+  },
+  {
+    "cod_lc116": "4.07",
+    "cod_erp": "73235",
+    "descricao": "SERVIÇO DESPESA MEDICAMENTOS ACIDENTES DE TRABALHO",
+    "quando_utilizar": "DESPESA COM PRODUTOS FARMACEUTICOS EM ACIDENTES DE TRABALHO",
+    "conta_contabil": "67981",
+    "desc_conta": "ACIDENTES DE TRABALHO",
+    "impostos": "Não Retém",
+    "cnaes": "47.71-7-03, 86.50-0-04, 86.50-0-05"
+  },
+  {
+    "cod_lc116": "4.07",
+    "cod_erp": "678980",
+    "descricao": "SERVIÇO;CAMPANHA;VACINAÇAO",
+    "quando_utilizar": "APLICAÇÃO DE VACINAS; TODAS AS DESPESAS COM MEDICAMENTOS E MATERIAS ADQUIRIDOS PARA SEREM UTILIZADOS NO AMBULATÓRIO E EM ACIDENTES DE TRABALHO.",
+    "conta_contabil": "240",
+    "desc_conta": "MEDICAMENTOS E MATERIAIS",
+    "impostos": "Não Retém",
+    "cnaes": "47.71-7-03, 86.50-0-04, 86.50-0-05"
+  },
+  {
+    "cod_lc116": "4.08",
+    "cod_erp": "84702",
+    "descricao": "SERVIÇO PROFISSIONAIS DE FISIOTERAPIA",
+    "quando_utilizar": "SERVIÇO PROFISSIONAIS DE FISIOTERAPIA AUTONOMO",
+    "conta_contabil": "68002",
+    "desc_conta": "PROFISSIONAIS AUTÔNOMOS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "86.40-2-12, 86.40-2-99, 86.50-0-06, 86.50-0-07"
+  },
+  {
+    "cod_lc116": "4.08",
+    "cod_erp": "34315",
+    "descricao": "SERVIÇO;ATEND MEDICO/HOSPIT/EXAMES;FUNC ACID TRAB/TRAJ",
+    "quando_utilizar": "SERVIÇO COM ATENDIMENTOS MEDICO E HOSPITALAR, SESSOES DE FISIOTERAPIA,EXAMES, MEDICAMENTOS E INTERNAÇOES DE FUNCIONARIOS QUE SE ACIDENTAREM NO TRABALHO OU TRAJETO,FUNCIONARIOS QUE SE ENCONTRAM COM DOENÇAS OCUPACIONAIS TAIS COMO CONTAMINAÇOES E PNEUMONIAS - PERICIA MEDICA",
+    "conta_contabil": "157835",
+    "desc_conta": "SERVIÇOS DE TERCEIROS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "86.40-2-12, 86.40-2-99, 86.50-0-06, 86.50-0-07"
+  },
+  {
+    "cod_lc116": "4.09",
+    "cod_erp": "969043",
+    "descricao": "Terapias de qualquer espécie destinadas ao tratamento físico, orgânico e mental.",
+    "quando_utilizar": "SERVIÇO;TERAPIAS DE QUALQUER ESPECIE;TRATAMENTO FISICO;ORGANICO;MENTAL;GASTOS COM PAGAMENTOS PARCIAIS DE CONSULTAS MÉDICAS E ODONTOLÓGICAS A FUNCIONÁRIOS DA EMPRESA;CONTA CONTABIL: 67996",
+    "conta_contabil": "67996",
+    "desc_conta": "DESPESAS MÉDICAS/HOSPITALARES/ODONTOLÓGICAS",
+    "impostos": "Não Retém",
+    "cnaes": "86.50-0-02, 86.90-9-01, 86.90-9-99"
+  },
+  {
+    "cod_lc116": "4.10",
+    "cod_erp": "84744",
+    "descricao": "SERVIÇO PROFISSIONAIS DE NUTRICIONISTA",
+    "quando_utilizar": "SERVIÇO PROFISSIONAL DE NUTRICIONISTA AUTONOMO",
+    "conta_contabil": "68002",
+    "desc_conta": "PROFISSIONAIS AUTÔNOMOS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": ""
+  },
+  {
+    "cod_lc116": "4.10",
+    "cod_erp": "825081",
+    "descricao": "SERVIÇO;NUTRICAO ITEM 4.10",
+    "quando_utilizar": "SERVIÇO DE ENDOMARKETING – INTEGRAÇÃO E RELACIONAMENTO DA EMPRESA COM OS FUNCIONARIOS. PALESTRAS SIPAT, WORKSHOPS, OFICINAS, SEMINARIOS; ANIVERSARIANTES DO MÊS / ENTRETENIMENTO / CONFRATERNIZAÇÕES / SHOWS / ÉPOCAS COMEMORATIVAS – EXEMPLO: DIA DAS MULHERES, PAIS OU CRIANÇAS.",
+    "conta_contabil": "105278",
+    "desc_conta": "ENDOMARKETING",
+    "impostos": "Retém IR e PCC",
+    "cnaes": ""
+  },
+  {
+    "cod_lc116": "4.21",
+    "cod_erp": "670929",
+    "descricao": "SERVIÇO;UNIDADE MOVEL MEDICA;FUNCIONARIO - (Com Retenção de Impostos)",
+    "quando_utilizar": "APENAS PARA TRANSPORTE EMPRESA x HOSPITAL - ATENDIMENTO PRÉ HOSPITALAR",
+    "conta_contabil": "248",
+    "desc_conta": "DESPESAS EVENTUAIS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "86.22-4-00, 87.12-3-00"
+  },
+  {
+    "cod_lc116": "4.21",
+    "cod_erp": "759520",
+    "descricao": "SERVIÇO;REMOCAO;DE PACIENTES EM AMBULANCIA - (Sem retenção de impostos)",
+    "quando_utilizar": "ATENDIMENTO AMBULATÓRIAL MÓVEL",
+    "conta_contabil": "67996",
+    "desc_conta": "DESPESAS MÉDICAS/HOSPITALARES/ODONTOLÓGICAS",
+    "impostos": "Não Retém",
+    "cnaes": "86.22-4-00, 87.12-3-00"
+  },
+  {
+    "cod_lc116": "4.21",
+    "cod_erp": "825119",
+    "descricao": "SERVIÇO;UNI DE ATEND;ASSIST; TRATAMENTO MOV E CONG ITEM 4.21",
+    "quando_utilizar": "CAMPANHA VACINAÇÃO, APLICAÇÃO DE VACINAS; DESPESAS COM MEDICAMENTOS E MATERIAS ADQUIRIDOS PARA SEREM UTILIZADOS NO AMBULATÓRIO E EM ACIDENTES DE TRABALHO.",
+    "conta_contabil": "240",
+    "desc_conta": "MEDICAMENTOS E MATERIAIS",
+    "impostos": "Não Retém",
+    "cnaes": "86.22-4-00, 87.12-3-00"
+  },
+  {
+    "cod_lc116": "4.22",
+    "cod_erp": "75400",
+    "descricao": "SERVIÇO;ADIANT CONV SAUDE;CONS MED E ODONT;PESSOA FISICA (sem retenção)",
+    "quando_utilizar": "GASTOS COM PAGAMENTOS PARCIAIS DE CONVÊNIO MÉDICO CO-PARTICIPAÇÃO (UNIMED)",
+    "conta_contabil": "67996",
+    "desc_conta": "DESPESAS MÉDICAS/HOSPITALARES/ODONTOLÓGICAS",
+    "impostos": "Não Retém",
+    "cnaes": "65.50-2-00"
+  },
+  {
+    "cod_lc116": "4.22",
+    "cod_erp": "88835",
+    "descricao": "SERVIÇO;ADIANT CONV SAUDE;CONS MED E ODONT;PLANO SAUDE",
+    "quando_utilizar": "DESPESA COM ADIANTAMENTO CONVENIO SAUDE; CONSULTAS MEDICAS E ODONTOLOGICAS A FUNCIONARIOS DA EMPRESA; PLANO DE SAUDE",
+    "conta_contabil": "42102",
+    "desc_conta": "ADIANTAMENTO CONVENIO DE SAUDE",
+    "impostos": "Não Retém",
+    "cnaes": "65.50-2-00, 75.00-1-00"
+  },
+  {
+    "cod_lc116": "4.22",
+    "cod_erp": "189997",
+    "descricao": "SERVIÇO ADIANTAMENTO CONVÊNIO DE SAÚDE - ODONTOLÓGICO",
+    "quando_utilizar": "DESPESA COM PAGAMENTO PARCIAL CONSULTA MEDICA HOSPITALAR E ODONTOLOGICA (NAO COOPERADAS ); SERVIÇO ADIANTAMENTO CONVÊNIO DE SAÚDE - ODONTOLÓGICO. (Conta utilizada para registro do adiantamento feito ao convênio Odontológico, para desconto em folha de funcionários)",
+    "conta_contabil": "1705648",
+    "desc_conta": "ADIANTAMENTO CONVENIO DE SAÚDE - ODONTOLÓGICO",
+    "impostos": "Não Retém",
+    "cnaes": "65.50-2-00"
+  },
+  {
+    "cod_lc116": "4.22",
+    "cod_erp": "184027",
+    "descricao": "SERVIÇO;PGTO PARCIAL;CONS MED E ODONT;PLANO SAUDE",
+    "quando_utilizar": "DESPESA COM PAGAMENTO PARCIAL DE CONSULTAS MEDICAS E ODONTOLOGICAS A FUNCIONARIOS DA EMPRESA; PLANO SAUDE",
+    "conta_contabil": "67996",
+    "desc_conta": "DESPESAS MÉDICAS/HOSPITALARES/ODONTOLÓGICAS",
+    "impostos": "Não Retém",
+    "cnaes": "65.50-2-00"
+  },
+  {
+    "cod_lc116": "4.23",
+    "cod_erp": "825128",
+    "descricao": "SERVIÇO;OUT PLANOS DE SAUDE; SEVIÇOS DE TERC CONTR ITEM 4.23 (sem retenção)",
+    "quando_utilizar": "GASTOS COM PAGAMENTOS PARCIAIS DE CONVÊNIO MÉDICO CO-PARTICIPAÇÃO (UNIMED)",
+    "conta_contabil": "67996",
+    "desc_conta": "DESPESAS MÉDICAS/HOSPITALARES/ODONTOLÓGICAS",
+    "impostos": "Não Retém",
+    "cnaes": "65.50-2-00, 75.00-1-00"
+  },
+  {
+    "cod_lc116": "6.01",
+    "cod_erp": "825129",
+    "descricao": "SERVIÇO;BARBEARIA;CABELEIREIROS;MANICURE;PEDICURE E CONGENE ITEM 6.01",
+    "quando_utilizar": "SERVICO DE ENDOMARKETING – INTEGRAÇÃO E RELACIONAMENTO DA EMPRESA COM OS FUNCIONARIOS. ANIVERSARIANTES DO MÊS / ENTRETENIMENTO / CONFRATERNIZAÇÕES / SHOWS / ÉPOCAS COMEMORATIVAS – EXEMPLO: DIA DAS MULHERES, PAIS OU CRIANÇAS - PROFISSIONAL DE FOTOGRAFIA, MASSAGEM, CABELEIREIRO, MANICURE, EDUCADORES PARA ENTRETENIMENTO DAS CRIANÇAS.",
+    "conta_contabil": "105278",
+    "desc_conta": "ENDOMARKETING",
+    "impostos": "Não Retém",
+    "cnaes": "86.90-9-04, 96.02-5-02, 96.09-2-01, 96.09-2-06"
+  },
+  {
+    "cod_lc116": "6.01",
+    "cod_erp": "825137",
+    "descricao": "SERVIÇO BARBEARIA;CABELEIREIROS;MANICURE;PEDICURE E CONGENERES 6.01",
+    "quando_utilizar": "SERVIÇO DE PATROCINIO PARA FEIRAS E EVENTOS - CONTRATADO PARA EVENTOS DO MARKETING",
+    "conta_contabil": "20037",
+    "desc_conta": "FEIRAS E EVENTOS",
+    "impostos": "Não Retém",
+    "cnaes": "86.90-9-04, 96.02-5-02, 96.09-2-01, 96.09-2-06"
+  },
+  {
+    "cod_lc116": "6.02",
+    "cod_erp": "825153",
+    "descricao": "SERVIÇO;ESTETICISTAS;TRATAMENTO DE PELE;DEPILACAO E CONG ITEM 6.02",
+    "quando_utilizar": "SERVICO DE ENDOMARKETING – INTEGRAÇÃO E RELACIONAMENTO DA EMPRESA COM OS FUNCIONARIOS. ANIVERSARIANTES DO MÊS / ENTRETENIMENTO / CONFRATERNIZAÇÕES / SHOWS / ÉPOCAS COMEMORATIVAS – EXEMPLO: DIA DAS MULHERES, PAIS OU CRIANÇAS - PROFISSIONAL DE FOTOGRAFIA, MASSAGEM, CABELEIREIRO, MANICURE, EDUCADORES PARA ENTRETENIMENTO DAS CRIANÇAS.",
+    "conta_contabil": "105278",
+    "desc_conta": "ENDOMARKETING",
+    "impostos": "Não Retém",
+    "cnaes": "96.09-2-01, 96.09-2-99"
+  },
+  {
+    "cod_lc116": "6.03",
+    "cod_erp": "825154",
+    "descricao": "SERVIÇO;BANHOS;DUCHAS;SAUNA;MASSAGEM E CONG ITEM 6.03",
+    "quando_utilizar": "SERVICO DE ENDOMARKETING – INTEGRAÇÃO E RELACIONAMENTO DA EMPRESA COM OS FUNCIONARIOS. ANIVERSARIANTES DO MÊS / ENTRETENIMENTO / CONFRATERNIZAÇÕES / SHOWS / ÉPOCAS COMEMORATIVAS – EXEMPLO: DIA DAS MULHERES, PAIS OU CRIANÇAS - PROFISSIONAL DE FOTOGRAFIA, MASSAGEM, CABELEIREIRO, MANICURE, EDUCADORES PARA ENTRETENIMENTO DAS CRIANÇAS.",
+    "conta_contabil": "105278",
+    "desc_conta": "ENDOMARKETING",
+    "impostos": "Não Retém",
+    "cnaes": "85.91-1-00, 85.92-9-01, 96.09-2-05"
+  },
+  {
+    "cod_lc116": "6.04",
+    "cod_erp": "825165",
+    "descricao": "SERVIÇO;GINASTICA;DANÇA;ESPORTES;NATAÇÃO;ARTES MARCIAIS;DEMAIS ATIVIDADES FISICAS - ITEM 6.04",
+    "quando_utilizar": "SERVICO DE ENDOMARKETING – INTEGRAÇÃO E RELACIONAMENTO DA EMPRESA COM OS FUNCIONARIOS. ANIVERSARIANTES DO MÊS / ENTRETENIMENTO / CONFRATERNIZAÇÕES / SHOWS / ÉPOCAS COMEMORATIVAS – EXEMPLO: DIA DAS MULHERES, PAIS OU CRIANÇAS - PROFISSIONAL DE FOTOGRAFIA, MASSAGEM, CABELEIREIRO, MANICURE, EDUCADORES PARA ENTRETENIMENTO DAS CRIANÇAS.",
+    "conta_contabil": "105278",
+    "desc_conta": "ENDOMARKETING",
+    "impostos": "Não Retém",
+    "cnaes": "93.13-1-00, 96.09-2-01"
+  },
+  {
+    "cod_lc116": "6.04",
+    "cod_erp": "832139",
+    "descricao": "SERVIÇO;GINASTICA, DANÇA E ATIVIDADES FISICAS ITEM 6.04",
+    "quando_utilizar": "SERVIÇO DE PATROCINIO PARA FEIRAS E EVENTOS - CONTRATADO PARA EVENTOS DO MARKETING",
+    "conta_contabil": "20037",
+    "desc_conta": "FEIRAS E EVENTOS",
+    "impostos": "Não Retém",
+    "cnaes": "93.13-1-00, 96.09-2-01"
+  },
+  {
+    "cod_lc116": "7.01",
+    "cod_erp": "84338",
+    "descricao": "SERVIÇO ENGENHARIA",
+    "quando_utilizar": "SERVIÇO ENGENHARIA; ACOMPANHAMENTO DE PROFISSIONAL NOS SERVIÇOS DE CONSERTAR, INSTALAR, MONTAR, OPERAR, DEMOLIR; DESPESA COM MANUTENÇAO PREDIAL; SERVIÇOS DE PROJETOS, PLANEJAMENTO, ESTUDOS TÉCNICOS, PARECERES, PERÍCIAS, AVALIAÇÕES, ASSESSORIAS, CONSULTORIA, AUDITORIA, FISCALIZAÇÃO, SUPERVISÃO, GERENCIAMENTO.",
+    "conta_contabil": "224",
+    "desc_conta": "MANUTENÇÃO PREDIAL",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "23.30-3-05, 33.21-0-00, 41.20-4-00, 42.11-1-01, 42.11-1-02, 42.12-0-00, 42.13-8-00, 42.21-9-01, 42.21-9-02, 42.21-9-04, 42.22-7-01, 42.22-7-02, 42.23-5-00, 42.92-8-01, 42.92-8-02, 42.99-5-01, 42.99-5-99, 43.11-8-02, 43.12-6-00, 71.19-7-01, 71.19-7-02"
+  },
+  {
+    "cod_lc116": "7.01",
+    "cod_erp": "690044",
+    "descricao": "SERVIÇO;DESIGN;INTERIORES",
+    "quando_utilizar": "SERVIÇO DE DECORAÇÃO DE AMBIENTES INTERIORES; GASTOS COM EMPRESAS DE AUDITORIA OU CONSULTORIA CONTRATADOS PARA REALIZAÇAO DE TRABALHOS NA UNIDADE;",
+    "conta_contabil": "253",
+    "desc_conta": "AUDITORIAS/CONSULTORIAS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "23.30-3-05, 33.21-0-00, 41.20-4-00, 42.11-1-01, 42.11-1-02, 42.12-0-00, 42.13-8-00, 42.21-9-01, 42.21-9-02, 42.21-9-04, 42.22-7-01, 42.22-7-02, 42.23-5-00, 42.92-8-01, 42.92-8-02, 42.99-5-01, 42.99-5-99, 43.11-8-02, 43.12-6-00, 71.19-7-01, 71.19-7-02"
+  },
+  {
+    "cod_lc116": "7.01",
+    "cod_erp": "29460",
+    "descricao": "SERVIÇO DESENHO PLANTA CIVIL",
+    "quando_utilizar": "SERVIÇOS DE DESENHO TÉCNICO ESPECIALIZADO RELACIONADAS À ARQUITETURA E ENGENHARIA",
+    "conta_contabil": "253",
+    "desc_conta": "AUDITORIAS/CONSULTORIAS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "23.30-3-05, 33.21-0-00, 41.20-4-00, 42.11-1-01, 42.11-1-02, 42.12-0-00, 42.13-8-00, 42.21-9-01, 42.21-9-02, 42.21-9-04, 42.22-7-01, 42.22-7-02, 42.23-5-00, 42.92-8-01, 42.92-8-02, 42.99-5-01, 42.99-5-99, 43.11-8-02, 43.12-6-00, 71.19-7-01, 71.19-7-02"
+  },
+  {
+    "cod_lc116": "7.02",
+    "cod_erp": "85514",
+    "descricao": "SERVIÇO MONTAGEM ELETRICA CESSAO FUNCIONARIOS",
+    "quando_utilizar": "SERVIÇO DE MONTAGEM ELETRICA COM CESSAO DE FUNCIONARIOS E CONTINUOS",
+    "conta_contabil": "67958",
+    "desc_conta": "MANUTENÇÃO DE EQUIPAMENTOS",
+    "impostos": "Retém INSS",
+    "cnaes": "43.13-4-00, 43.19-3-00, 43.21-5-00, 43.22-3-01, 43.22-3-02, 43.22-3-03, 43.29-1-03, 43.29-1-99, 43.30-4-01, 43.30-4-03, 43.30-4-04, 43.30-4-05, 43.30-4-99, 43.91-6-00, 43.99-1-01, 43.99-1-03, 43.99-1-05, 43.99-1-99"
+  },
+  {
+    "cod_lc116": "7.02",
+    "cod_erp": "34314",
+    "descricao": "SERVIÇO CONSTRUÇAO CIVIL",
+    "quando_utilizar": "SERVIÇO DE CONSTRUÇAO CIVIL; DESPESA COM MANUTENÇAO PREDIAL",
+    "conta_contabil": "224",
+    "desc_conta": "MANUTENÇÃO PREDIAL",
+    "impostos": "Retém INSS",
+    "cnaes": "43.13-4-00, 43.19-3-00, 43.21-5-00, 43.22-3-01, 43.22-3-02, 43.22-3-03, 43.29-1-03, 43.29-1-99, 43.30-4-01, 43.30-4-03, 43.30-4-04, 43.30-4-05, 43.30-4-99, 43.91-6-00, 43.99-1-01, 43.99-1-03, 43.99-1-05, 43.99-1-99"
+  },
+  {
+    "cod_lc116": "7.02",
+    "cod_erp": "23869",
+    "descricao": "SERVIÇO MANUTENÇAO CIVIL PREDIAL",
+    "quando_utilizar": "TODAS AS DESPESAS DESTINADAS A MANUTENÇÃO PREDIAL._x000D_",
+    "conta_contabil": "224",
+    "desc_conta": "MANUTENÇÃO PREDIAL",
+    "impostos": "Retém INSS",
+    "cnaes": "43.13-4-00, 43.19-3-00, 43.21-5-00, 43.22-3-01, 43.22-3-02, 43.22-3-03, 43.29-1-03, 43.29-1-99, 43.30-4-01, 43.30-4-03, 43.30-4-04, 43.30-4-05, 43.30-4-99, 43.91-6-00, 43.99-1-01, 43.99-1-03, 43.99-1-05, 43.99-1-99"
+  },
+  {
+    "cod_lc116": "7.02",
+    "cod_erp": "29673",
+    "descricao": "SERVIÇO MANUTENÇAO ELETRICA PREDIAL",
+    "quando_utilizar": "SERVIÇO MANUTENÇAO ELETRICA PREDIAL",
+    "conta_contabil": "224",
+    "desc_conta": "MANUTENÇÃO PREDIAL",
+    "impostos": "Retém INSS",
+    "cnaes": "43.13-4-00, 43.19-3-00, 43.21-5-00, 43.22-3-01, 43.22-3-02, 43.22-3-03, 43.29-1-03, 43.29-1-99, 43.30-4-01, 43.30-4-03, 43.30-4-04, 43.30-4-05, 43.30-4-99, 43.91-6-00, 43.99-1-01, 43.99-1-03, 43.99-1-05, 43.99-1-99"
+  },
+  {
+    "cod_lc116": "7.02",
+    "cod_erp": "832141",
+    "descricao": "SERVIÇO EXECUÇÃO POR ADMINISTRAÇÃO OU EMPREITADA, OBRAS DA CONSTRUÇÃO CIVIL ITEM 7.02",
+    "quando_utilizar": "MANUTENÇÃO EM CARATER ISOLADO (SEM CONTRATO)",
+    "conta_contabil": "1279438",
+    "desc_conta": "MANUTENÇÃO INDUSTRIAL - SERVIÇOS TEMPORÁRIO",
+    "impostos": "Não Retém",
+    "cnaes": "43.13-4-00, 43.19-3-00, 43.21-5-00, 43.22-3-01, 43.22-3-02, 43.22-3-03, 43.29-1-03, 43.29-1-99, 43.30-4-01, 43.30-4-03, 43.30-4-04, 43.30-4-05, 43.30-4-99, 43.91-6-00, 43.99-1-01, 43.99-1-03, 43.99-1-05, 43.99-1-99"
+  },
+  {
+    "cod_lc116": "7.02",
+    "cod_erp": "833449",
+    "descricao": "SERVIÇO;EXECUÇÃO POR ADMINISTRAÇÃO;EMPREITADA e SUBEMPREITADA; OBRAS DE CONSTRUÇÃO CIVIL; ITEM 7.02",
+    "quando_utilizar": "SERVIÇO DE MONTAGEM E/OU DESMONTAGEM MECANICA COM CESSAO DE FUNCIONARIOS E SERVIÇO CONTÍNUO",
+    "conta_contabil": "67958",
+    "desc_conta": "MANUTENÇÃO DE EQUIPAMENTOS",
+    "impostos": "Retém INSS",
+    "cnaes": "43.13-4-00, 43.19-3-00, 43.21-5-00, 43.22-3-01, 43.22-3-02, 43.22-3-03, 43.29-1-03, 43.29-1-99, 43.30-4-01, 43.30-4-03, 43.30-4-04, 43.30-4-05, 43.30-4-99, 43.91-6-00, 43.99-1-01, 43.99-1-03, 43.99-1-05, 43.99-1-99"
+  },
+  {
+    "cod_lc116": "7.02",
+    "cod_erp": "630381",
+    "descricao": "SERVIÇO;ALVENARIA;PREDIAL",
+    "quando_utilizar": "SERVICO DE ALVENARIA PREDIAL; (Obra executada com tijolos, pedras brutas, cantaria etc., unidos por meio de argamassa, cimento, gesso ) DESPESA COM MANUTENÇAO PREDIAL;",
+    "conta_contabil": "224",
+    "desc_conta": "MANUTENÇÃO PREDIAL",
+    "impostos": "Retém INSS",
+    "cnaes": "43.13-4-00, 43.19-3-00, 43.21-5-00, 43.22-3-01, 43.22-3-02, 43.22-3-03, 43.29-1-03, 43.29-1-99, 43.30-4-01, 43.30-4-03, 43.30-4-04, 43.30-4-05, 43.30-4-99, 43.91-6-00, 43.99-1-01, 43.99-1-03, 43.99-1-05, 43.99-1-99"
+  },
+  {
+    "cod_lc116": "7.02",
+    "cod_erp": "31554",
+    "descricao": "SERVIÇO MANUTENÇAO HIDRAULICA PREDIAL",
+    "quando_utilizar": "SERVIÇO MANUTENÇAO HIDRAULICA PREDIAL - CARATER ISOLADO (SEM CONTRATO)",
+    "conta_contabil": "224",
+    "desc_conta": "MANUTENÇÃO PREDIAL",
+    "impostos": "Não Retém",
+    "cnaes": "43.13-4-00, 43.19-3-00, 43.21-5-00, 43.22-3-01, 43.22-3-02, 43.22-3-03, 43.29-1-03, 43.29-1-99, 43.30-4-01, 43.30-4-03, 43.30-4-04, 43.30-4-05, 43.30-4-99, 43.91-6-00, 43.99-1-01, 43.99-1-03, 43.99-1-05, 43.99-1-99"
+  },
+  {
+    "cod_lc116": "7.03",
+    "cod_erp": "159863",
+    "descricao": "SERVIÇO ELABORAÇÃO DE PROJETOS",
+    "quando_utilizar": "SERVICO DE ELABORAÇAO DE PROJETOS / TECNICOS / PAISAGISTICOS; DESPESAS COM CONSULTORES EXTERNOS DE SERVIÇOS DE CONSULTORIA EM PROJETOS.",
+    "conta_contabil": "253",
+    "desc_conta": "AUDITORIAS/CONSULTORIAS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "43.11-8-01, 71.12-0-00"
+  },
+  {
+    "cod_lc116": "7.04",
+    "cod_erp": "1001437",
+    "descricao": "SERVIÇO;SERVIÇOS DE DEMOLIÇÃO DE AMBIENTES;ITEM 7.04",
+    "quando_utilizar": "SERVIÇO;SERVIÇOS DE DEMOLIÇÃO;DE AMBIENTES;TODAS AS DESPESAS DESTINADAS A MANUTENÇAO PREDIAL;",
+    "conta_contabil": "224",
+    "desc_conta": "MANUTENÇÃO PREDIAL",
+    "impostos": "Retém INSS",
+    "cnaes": "41.20-4-00, 42.11-1-01, 42.11-1-02, 42.12-0-00, 42.21-9-03, 42.21-9-05, 42.22-7-01, 43.21-5-00"
+  },
+  {
+    "cod_lc116": "7.05",
+    "cod_erp": "1002063",
+    "descricao": "SERVIÇO;SERVIÇOS DE REPAR CONSERV REFORMA DE EDIF;ITEM 7.05",
+    "quando_utilizar": "SERVIÇO;SERVIÇOS DE REPARAÇÃO;CONSERVAÇÃO, REFORMA DE EDIFÍCIOS E CONGÊNERES",
+    "conta_contabil": "224",
+    "desc_conta": "MANUTENÇÃO PREDIAL",
+    "impostos": "Retém INSS",
+    "cnaes": "43.22-3-01, 43.30-4-02, 43.30-4-03, 43.30-4-04, 43.30-4-05, 43.30-4-99, 43.99-1-03, 43.99-1-99, 91.02-3-02"
+  },
+  {
+    "cod_lc116": "7.06",
+    "cod_erp": "24169",
+    "descricao": "SERVIÇO PINTURA CIVIL PREDIAL",
+    "quando_utilizar": "SERVIÇO DE PINTURA PREDIAL - MANUTENÇÃO PREDIAL",
+    "conta_contabil": "224",
+    "desc_conta": "MANUTENÇÃO PREDIAL",
+    "impostos": "Retém INSS",
+    "cnaes": "43.30-4-05, 43.30-4-99"
+  },
+  {
+    "cod_lc116": "7.06",
+    "cod_erp": "687629",
+    "descricao": "SERVIÇO;INSTALAÇAO/MANUTENÇAO;INSULFILME",
+    "quando_utilizar": "SERVICO;INSTALAÇAO/MANUTENÇAO;INSULFILME;TODAS AS DESPESAS DESTNADAS A MANUTENÇAO PREDIAL",
+    "conta_contabil": "224",
+    "desc_conta": "MANUTENÇÃO PREDIAL",
+    "impostos": "Não Retém",
+    "cnaes": "43.30-4-05, 43.30-4-99"
+  },
+  {
+    "cod_lc116": "7.06",
+    "cod_erp": "69247",
+    "descricao": "SERVIÇO MONT/DESMONTAGEM DIVISORIAS C/ CESSAO FUNC E CONT",
+    "quando_utilizar": "SERVIÇO MONTAGEM/DESMONTAGEM DIVISORIAS C/ CESSAO DE FUNCIONARIOS E CONTINUO",
+    "conta_contabil": "224",
+    "desc_conta": "MANUTENÇÃO PREDIAL",
+    "impostos": "Retém INSS",
+    "cnaes": "43.30-4-05, 43.30-4-99"
+  },
+  {
+    "cod_lc116": "7.09",
+    "cod_erp": "149387",
+    "descricao": "SERVIÇO;INUTIL DESTIN FINAL RESID;MEIO ABM/FABRI NAO PRODUT;",
+    "quando_utilizar": "SERVIÇO DE INUTILIZAÇAO E DESTIN FINAL DE RESIDUOS; MEIO AMBIENTE NAO PRODUTIVO",
+    "conta_contabil": "252",
+    "desc_conta": "CONTRATOS DE LIMPEZA INDUSTRIAL/ADMINISTRATIVA",
+    "impostos": "Não Retém",
+    "cnaes": "37.01-1-00, 37.02-9-00, 38.31-9-99, 38.32-7-00, 38.39-4-01, 38.39-4-99, 81.29-0-00"
+  },
+  {
+    "cod_lc116": "7.09",
+    "cod_erp": "104805",
+    "descricao": "SERVIÇO;INUTIL DESTIN FINAL RESID;MEIO ABM/FABRI NAO PRODUT; CESSAO FUNC.",
+    "quando_utilizar": "SERVIÇO DE INUTILIZAÇAO E DESTIN FINAL DE RESIDUOS; MEIO AMBIENTE NAO PRODUTIVO - COM CESSAO DE FUNCIONARIOS.",
+    "conta_contabil": "232",
+    "desc_conta": "LIMPEZA E DESINFECÇÃO INDUSTRIAL/ADMINISTRATIVA",
+    "impostos": "Retém INSS",
+    "cnaes": "37.01-1-00, 37.02-9-00, 38.31-9-99, 38.32-7-00, 38.39-4-01, 38.39-4-99, 81.29-0-00"
+  },
+  {
+    "cod_lc116": "7.09",
+    "cod_erp": "28685",
+    "descricao": "SERVIÇO RETIRADA ENTULHOS MANUTENÇAO CIVIL",
+    "quando_utilizar": "SERVIÇO DE RETIRADA DE ENTULHOS - MANUTENÇAO CIVIL",
+    "conta_contabil": "224",
+    "desc_conta": "MANUTENÇÃO PREDIAL",
+    "impostos": "Retém INSS",
+    "cnaes": "37.01-1-00, 37.02-9-00, 38.31-9-99, 38.32-7-00, 38.39-4-01, 38.39-4-99, 81.29-0-00"
+  },
+  {
+    "cod_lc116": "7.09",
+    "cod_erp": "87145",
+    "descricao": "SERVIÇO RETIRADA DE CAÇAMBAS/CONTAINERS",
+    "quando_utilizar": "SERVICO DE RETIRADA DE CAÇAMBA, CONTAINERS; SERVIÇOS DE LIMPEZA E HIGIENIZAÇÃO DE ÁREAS INTERNAS DO COMPLEXO INDUSTRIAL E ADMINISTRATIVA",
+    "conta_contabil": "252",
+    "desc_conta": "CONTRATOS DE LIMPEZA INDUSTRIAL/ADMINISTRATIVA",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "37.01-1-00, 37.02-9-00, 38.31-9-99, 38.32-7-00, 38.39-4-01, 38.39-4-99, 81.29-0-00"
+  },
+  {
+    "cod_lc116": "7.10",
+    "cod_erp": "25465",
+    "descricao": "SERVIÇO MANUTENÇAO PATIOS E JARDINS",
+    "quando_utilizar": "SERVICO DE MANUTENÇÃO E LIMPEZA DE PATIOS E JARDINS, AREAS EXTERNAS",
+    "conta_contabil": "67998",
+    "desc_conta": "CONTRATOS DE PÁTIOS E JARDINS",
+    "impostos": "Retém IR, PCC e INSS",
+    "cnaes": "81.21-4-00, 81.29-0-00, 97.00-5-00"
+  },
+  {
+    "cod_lc116": "7.10",
+    "cod_erp": "69242",
+    "descricao": "SERVIÇO MANUTENÇAO FOSSA / ESGOTO",
+    "quando_utilizar": "SERVIÇO DE MANUTENÇAO DE FOSSA / ESGOTO; SERVIÇOS DE LIMPEZA / HIGIENIZAÇAO; INCLUSIVE CAMINHOES LIMPA-FOSSA",
+    "conta_contabil": "232",
+    "desc_conta": "LIMPEZA E DESINFECÇÃO INDUSTRIAL/ADMINISTRATIVA",
+    "impostos": "Retém IR, PCC e INSS",
+    "cnaes": "81.21-4-00, 81.29-0-00, 97.00-5-00"
+  },
+  {
+    "cod_lc116": "7.10",
+    "cod_erp": "825187",
+    "descricao": "SERVIÇO LIMPEZA ;MANUTENÇÃO; CONSERVAÇÃO; VIAS E LOGRADOUROS E CONGENERES; ITEM 7.10",
+    "quando_utilizar": "GASTOS COM EMPRESAS CONTRATADAS PARA A LIMPEZA E HIGIENIZAÇÃO DE ÁREAS INTERNAS DO COMPLEXO INDUSTRIAL E ADMINISTRATIVA",
+    "conta_contabil": "252",
+    "desc_conta": "CONTRATOS DE LIMPEZA INDUSTRIAL/ADMINISTRATIVA",
+    "impostos": "Retém IR, PCC e INSS",
+    "cnaes": "81.21-4-00, 81.29-0-00, 97.00-5-00"
+  },
+  {
+    "cod_lc116": "7.11",
+    "cod_erp": "768021",
+    "descricao": "SERVICO;CONFECCAO DE ARRANJO DE FLORES;DECORACAO",
+    "quando_utilizar": "SERVIÇO DE CONFECCAO DE ARRANJO DE FLORES / DECORACAO EM EVENTOS E CONFRATERNIZACOES (NÃO COMPREENDE A CONSERVAÇÃO DE JARDINS, PODA E CORTE DE ARVORES POIS ESTE ESTÁ RELACIONADO À MANUTENÇÃO PREDIAL E CONSTRUÇÃO CIVIL - UTILIZAR O CÓDIGO 702433)",
+    "conta_contabil": "251",
+    "desc_conta": "CONFRATERNIZAÇÕES",
+    "impostos": "Não Retém",
+    "cnaes": "74.10-2-02, 81.30-3-00"
+  },
+  {
+    "cod_lc116": "7.11",
+    "cod_erp": "702433",
+    "descricao": "SERVIÇO;MANUTENÇAO/CONSERVAÇAO;PREDIAL",
+    "quando_utilizar": "SERVIÇO COM CESSÃO DE FUNCIONARIO NA LIMPEZA E CONSERVAÇÃO DE JARDINS, PODA E CORTE DE ARVORES RELACINADOS À MANUTENÇÃO PREDIAL E CONSTRUÇÃO CIVIL (NÃO COMPREENDE O SERVIÇO DE CONFECCAO DE ARRANJO DE FLORES / DECORACAO EM EVENTOS E CONFRATERNIZACOES PARA ESTE SERVIÇO UTILIZAR O CÓDIGO 768021)",
+    "conta_contabil": "224",
+    "desc_conta": "MANUTENÇÃO PREDIAL",
+    "impostos": "Retém IR, PCC e INSS",
+    "cnaes": "74.10-2-02, 81.30-3-00"
+  },
+  {
+    "cod_lc116": "7.12",
+    "cod_erp": "69184",
+    "descricao": "SERVIÇO ANALISE LABORATORIAL - TRATAMENTO D'AGUA/EFLUENTES",
+    "quando_utilizar": "SERVIÇO DE ANÁLISES REALIZADAS FORA DA UNIDADE, INCLUINDO ANÁLISES DO SIF, MATERIAIS.",
+    "conta_contabil": "230",
+    "desc_conta": "ANÁLISES LABORATORIAIS TERCEIRIZADAS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "01.61-0-01, 38.21-1-00, 38.22-0-00"
+  },
+  {
+    "cod_lc116": "7.13",
+    "cod_erp": "689010",
+    "descricao": "SERVIÇO;DEDETIZAÇAO/CONGENERES;COM CESSAO MAO DE OBRA",
+    "quando_utilizar": "SERVIÇO DE DEDETIZAÇAO; CONTROLE DE PRAGAS E ROEDORES COM CESSAO DE MAO DE OBRA / EMPREITADA",
+    "conta_contabil": "67999",
+    "desc_conta": "CONTRATOS DE CONTROLE DE PRAGAS E ROEDORES",
+    "impostos": "Retém IR, PCC e INSS",
+    "cnaes": "01.61-0-03, 01.62-8-99, 81.22-2-00"
+  },
+  {
+    "cod_lc116": "7.13",
+    "cod_erp": "25705",
+    "descricao": "SERVIÇO LIMPEZA/HIGIENIZAÇAO/DESINFECÇAO (P/CONTRATO)",
+    "quando_utilizar": "GASTOS COM EMPRESAS CONTRATADAS PARA A LIMPEZA E HIGIENIZAÇÃO DE ÁREAS INTERNAS DO COMPLEXO INDUSTRIAL E ADMINISTRATIVA",
+    "conta_contabil": "252",
+    "desc_conta": "CONTRATOS DE LIMPEZA INDUSTRIAL/ADMINISTRATIVA",
+    "impostos": "Retém IR, PCC e INSS",
+    "cnaes": "01.61-0-03, 01.62-8-99, 81.22-2-00"
+  },
+  {
+    "cod_lc116": "7.13",
+    "cod_erp": "79370",
+    "descricao": "SERVIÇO DE LIMPEZA E DESINFECÇAO",
+    "quando_utilizar": "SERVIÇO LIMPEZA E DESTINAÇÃO DE MATERIAIS COMPOSTAVEIS (PINCHE)",
+    "conta_contabil": "232",
+    "desc_conta": "LIMPEZA E DESINFECÇÃO INDUSTRIAL/ADMINISTRATIVA",
+    "impostos": "Retém IR, PCC e INSS",
+    "cnaes": "01.61-0-03, 01.62-8-99, 81.22-2-00"
+  },
+  {
+    "cod_lc116": "7.20",
+    "cod_erp": "842660",
+    "descricao": "SERVIÇO;AEROFOTOGRAMETRIA;CARTOGRAFIA",
+    "quando_utilizar": "SERVIÇO;SERVIÇO;AEROFOTOGRAMETRIA;CARTOGRAFIA;MAPEAMENTO;LEVANTAMENTOS TOPOGRÁFICOS;CONTA CONTABIL: 157835",
+    "conta_contabil": "157835",
+    "desc_conta": "SERVIÇOS DE TERCEIROS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "09.10-6-00, 71.19-7-02, 71.19-7-99"
+  },
+  {
+    "cod_lc116": "7.21",
+    "cod_erp": "1178540",
+    "descricao": "SERVIÇO;PESQ PERFUR;CIMENT;MERG;PERFI;CONCR E CONGENERE 7.21",
+    "quando_utilizar": "SERVIÇO;SERVIÇO DE PESQUISA;PERFURACAO, CIMENTACAO, MERGULHO, PERFILAGEM, CONCRETACAO E CONGENERES;TODOS OS SERVIÇO DE TERCEIROS PESSOA JURIDICA CONTRATADAS QUE NÃO TENHAM CONTA ESPECIFICA",
+    "conta_contabil": "157835",
+    "desc_conta": "SERVIÇOS DE TERCEIROS",
+    "impostos": "Não Retém",
+    "cnaes": "09.90-4-01, 09.90-4-02, 09.90-4-03, 74.90-1-02"
+  },
+  {
+    "cod_lc116": "8.02",
+    "cod_erp": "67981",
+    "descricao": "SERVIÇO COM CURSOS E TREINAMENTOS DE PESSOAL",
+    "quando_utilizar": "CURSOS PARA FUNCIONÁRIOS, AQUISIÇÃO DE MATERIAIS, LIVROS UTILIZADOS NO TREINAMENTO DE PESSOAL E MÃO-DE-OBRA CONTRATADA PARA MINISTRAR CURSOS. INCLUSIVE OS CURSOS DE SIPAT E BRINDES (CAMISETAS, ETC).",
+    "conta_contabil": "246",
+    "desc_conta": "CURSOS E TREINAMENTOS DE PESSOAL",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "55.10-8-01, 55.10-8-02, 55.10-8-03, 85.99-6-01, 85.99-6-02, 85.99-6-03, 85.99-6-04, 85.99-6-05, 85.99-6-99, 93.12-3-00"
+  },
+  {
+    "cod_lc116": "8.02",
+    "cod_erp": "87606",
+    "descricao": "SERVIÇO COM CURSOS E TREINAMENTOS DE PESSOAL C/ CESSAO FUNC",
+    "quando_utilizar": "A EMPRESA CONTRATADA DISPONIBILIZA UM FUNCIONÁRIO PARA APLICAR O TREINAMENTO/CURSO DENTRO DAS DEPENDÊNICAS DA FLORA",
+    "conta_contabil": "246",
+    "desc_conta": "CURSOS E TREINAMENTOS DE PESSOAL",
+    "impostos": "Retém IR, PCC e INSS",
+    "cnaes": "55.10-8-01, 55.10-8-02, 55.10-8-03, 85.99-6-01, 85.99-6-02, 85.99-6-03, 85.99-6-04, 85.99-6-05, 85.99-6-99, 93.12-3-00"
+  },
+  {
+    "cod_lc116": "8.02",
+    "cod_erp": "771029",
+    "descricao": "SERVIÇO;TREINAMENTO;EM INFORMATICA",
+    "quando_utilizar": "TREINAMENTO EM INFORMATICA, DESPESAS COM CURSO / TREINAMENTO DOS FUNCIONARIOS.",
+    "conta_contabil": "246",
+    "desc_conta": "CURSOS E TREINAMENTOS DE PESSOAL",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "55.10-8-01, 55.10-8-02, 55.10-8-03, 85.99-6-01, 85.99-6-02, 85.99-6-03, 85.99-6-04, 85.99-6-05, 85.99-6-99, 93.12-3-00"
+  },
+  {
+    "cod_lc116": "9.01",
+    "cod_erp": "67983",
+    "descricao": "SERVIÇO HOSPEDAGENS / VIAGENS",
+    "quando_utilizar": "DESPESAS COM HOSPEDAGENS E VIAGENS",
+    "conta_contabil": "235",
+    "desc_conta": "HOSPEDAGENS",
+    "impostos": "Não Retém",
+    "cnaes": "49.29-9-03, 55.90-6-01, 55.90-6-02, 55.90-6-03, 55.90-6-99"
+  },
+  {
+    "cod_lc116": "9.02",
+    "cod_erp": "67984",
+    "descricao": "SERVIÇO PASSAGENS AEREAS / VIAGENS",
+    "quando_utilizar": "DESPESAS COM PASSAGENS AEREAS VIAGENS",
+    "conta_contabil": "67971",
+    "desc_conta": "PASSAGENS AÉREAS",
+    "impostos": "Não Retém",
+    "cnaes": "49.29-9-04, 79.11-2-00, 79.12-1-00, 79.90-2-00"
+  },
+  {
+    "cod_lc116": "9.02",
+    "cod_erp": "67985",
+    "descricao": "SERVIÇO PASSAGENS RODOVIARIA E TAXI / VIAGENS",
+    "quando_utilizar": "DESPESAS COM PASSAGENS DE ÔNIBUS E PAGAMENTO DE TÁXIS EM VIAGENS Á SERVIÇO DA EMPRESA.",
+    "conta_contabil": "67970",
+    "desc_conta": "DESPESAS COM PASSAGENS DE ÔNIBUS E PAGAMENTO DE TÁXIS",
+    "impostos": "Não Retém",
+    "cnaes": "49.29-9-04, 79.11-2-00, 79.12-1-00, 79.90-2-00"
+  },
+  {
+    "cod_lc116": "10.01",
+    "cod_erp": "86136",
+    "descricao": "SERVIÇO DESPESAS SEGURO DE VEICULOS",
+    "quando_utilizar": "DESPESAS COM CORRETORES E AGENTES DE SEGURO DE VEICULOS",
+    "conta_contabil": "67983",
+    "desc_conta": "SEGUROS DE VEÍCULOS",
+    "impostos": "Não Retém",
+    "cnaes": "66.12-6-01, 66.12-6-02, 66.12-6-03, 66.12-6-04, 66.12-6-05, 66.19-3-99, 66.22-3-00"
+  },
+  {
+    "cod_lc116": "10.01",
+    "cod_erp": "654193",
+    "descricao": "SERVIÇO;SEGURO DE VIDA;COLABORADOR",
+    "quando_utilizar": "DESPESAS COM CORRETORES E AGENTES DE SEGURO DE VIDA COLABORADOR",
+    "conta_contabil": "78061",
+    "desc_conta": "SEGUROS DE FUNCIONÁRIOS",
+    "impostos": "Não Retém",
+    "cnaes": "66.12-6-01, 66.12-6-02, 66.12-6-03, 66.12-6-04, 66.12-6-05, 66.19-3-99, 66.22-3-00"
+  },
+  {
+    "cod_lc116": "10.02",
+    "cod_erp": "94823",
+    "descricao": "SERVIÇO VALE ALIMENTAÇAO C/CESTAS BASICAS E TICKETS (SEM retenção de IRRF)",
+    "quando_utilizar": "GASTOS COM CESTAS BÁSICAS E VALE-SUPERMERCADO, ORIUNDOS DE DISSÍDIOS TRABALHISTAS.",
+    "conta_contabil": "247",
+    "desc_conta": "CESTAS BÁSICAS/TICKETS",
+    "impostos": "Não Retém",
+    "cnaes": "58.11-5-00, 66.22-3-00, 74.90-1-04, 74.90-1-05, 82.99-7-05, 96.09-2-02"
+  },
+  {
+    "cod_lc116": "10.02",
+    "cod_erp": "162843",
+    "descricao": "SERVIÇO GERENCIAMENTO DOS CARTOES VISA VALE ALIMENTAÇAO (Com retenção de IR)",
+    "quando_utilizar": "DESPESAS COM VALE ALIMENTAÇÃO DE FUNCIONÁRIOS",
+    "conta_contabil": "147478",
+    "desc_conta": "VISA-VALE",
+    "impostos": "Retém IR",
+    "cnaes": "58.11-5-00, 66.22-3-00, 74.90-1-04, 74.90-1-05, 82.99-7-05, 96.09-2-02"
+  },
+  {
+    "cod_lc116": "10.02",
+    "cod_erp": "650263",
+    "descricao": "SERVIÇO;VALE REFEIÇAO;COLABORADORES",
+    "quando_utilizar": "SERVICO;VALE REFEIÇAO;COLABORADOR;DESP C/ CARTAO VALE REFEIÇAO DESTINADO AOS COLABORADORES QUE EXERCEM ATIVIDADES EXTERNAS;OU ESTEJAM ALOCADOS EM ESCRITORIOS EM QUE NAO HAJA ACESSO A RESTAURANTE PROPRIO;CONTA CONTABIL: 1306800",
+    "conta_contabil": "1306800",
+    "desc_conta": "VALE REFEIÇÃO",
+    "impostos": "Não Retém",
+    "cnaes": "58.11-5-00, 66.22-3-00, 74.90-1-04, 74.90-1-05, 82.99-7-05, 96.09-2-02"
+  },
+  {
+    "cod_lc116": "10.02",
+    "cod_erp": "162845",
+    "descricao": "SERVIÇO GERENCIAMENTO DOS CARTOES VISA VALE BENEFICIOS (Com retenção de IRRF)",
+    "quando_utilizar": "DESPESAS COM BENEFICIOS PARA FUNCIONÁRIOS",
+    "conta_contabil": "147478",
+    "desc_conta": "VISA-VALE",
+    "impostos": "Retém IR",
+    "cnaes": "58.11-5-00, 66.22-3-00, 74.90-1-04, 74.90-1-05, 82.99-7-05, 96.09-2-02"
+  },
+  {
+    "cod_lc116": "10.02",
+    "cod_erp": "69527",
+    "descricao": "SERVIÇO VALE TRANSPORTE (SEM retenção de IRRF)",
+    "quando_utilizar": "DESPESAS COM VALE TRANSPORTE A CARGO DA EMPRESA.",
+    "conta_contabil": "236",
+    "desc_conta": "VALE TRANSPORTE",
+    "impostos": "Não Retém",
+    "cnaes": "58.11-5-00, 66.22-3-00, 74.90-1-04, 74.90-1-05, 82.99-7-05, 96.09-2-02"
+  },
+  {
+    "cod_lc116": "10.02",
+    "cod_erp": "176993",
+    "descricao": "SERVIÇO;GERENCIAMENTO;VALE TRANSPORTE (Com retenção de IRRF)",
+    "quando_utilizar": "DESPESAS COM VALE TRANSPORTE A CARGO DA EMPRESA.",
+    "conta_contabil": "236",
+    "desc_conta": "VALE TRANSPORTE",
+    "impostos": "Retém IR",
+    "cnaes": "58.11-5-00, 66.22-3-00, 74.90-1-04, 74.90-1-05, 82.99-7-05, 96.09-2-02"
+  },
+  {
+    "cod_lc116": "10.02",
+    "cod_erp": "938852",
+    "descricao": "SERVIÇO AGENC CORRET INTERM; CONTRATOS QUAISQUER; ITEM 10.02",
+    "quando_utilizar": "SERVIÇO DE AGENCIAMENTO, CORRETAGEM, INTERMEDIAÇÃO DE TITULOS EM GERAL E CONTRATOS POR QUAIQUER MEIOS.",
+    "conta_contabil": "157835",
+    "desc_conta": "SERVIÇOS DE TERCEIROS",
+    "impostos": "Retém IR",
+    "cnaes": "58.11-5-00, 66.22-3-00, 74.90-1-04, 74.90-1-05, 82.99-7-05, 96.09-2-02"
+  },
+  {
+    "cod_lc116": "10.02",
+    "cod_erp": "125864",
+    "descricao": "SERVIÇO GERENCIAMENTO DOS CARTOES TICKET CAR (Com retenção de IRRF)",
+    "quando_utilizar": "DESPESAS COM TICKET CAR DIRECIONADAS PELA FOLHA E SERVIÇO DE GERENCIAMENTO DO CARTÃO.",
+    "conta_contabil": "147479",
+    "desc_conta": "TICKET CAR",
+    "impostos": "Retém IR",
+    "cnaes": "58.11-5-00, 66.22-3-00, 74.90-1-04, 74.90-1-05, 82.99-7-05, 96.09-2-02"
+  },
+  {
+    "cod_lc116": "10.03",
+    "cod_erp": "663224",
+    "descricao": "SERVIÇO;AGENC/CORRET/INTERM;DIREIT PROPRIED IND ART OU LIT",
+    "quando_utilizar": "SERVICO;AGENCIAMENTO/CORRETAGEM/INTERMEDIAÇAO;DIREITOS DE PROPRIEDADE INDUSTRIAL ARTISTICA OU LITEGRAFIA.",
+    "conta_contabil": "157835",
+    "desc_conta": "SERVIÇOS DE TERCEIROS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "60.22-5-02, 69.11-7-03, 74.90-1-05"
+  },
+  {
+    "cod_lc116": "10.03",
+    "cod_erp": "825192",
+    "descricao": "SERVIÇO;CORRETAGEM OU INTERMEDIACAO ITEM 10.03; SERVIÇO;REGISTRO;MARCAS E PATENTES",
+    "quando_utilizar": "SERVIÇO REGISTRO DE MARCAS E PATENTES; DESPESAS RELACIONADAS COM A PROTECÇÃO LEGAL DOS DIREITOS DE MARCA CONFORME DETERMINADO PELO DEPARTAMENTO JURÍDICO, COMO POR EXEMPLO, PATENTES E REGISTRO DE MARCAS, NOMES DE DOMÍNIO E OUTRAS QUESTÕES PROPRIEDADES INTELECTUAIS. INCLUEM PESQUISAS, REGISTROS, RENOVAÇÕES, ANUIDADES, AVERBAÇÃO ATRIBUIÇÃO E AVISOS ASSISTIR RELACIONADAS COM MARCAS, DESENHOS E PATENTES REGISTRADAS.",
+    "conta_contabil": "1279428",
+    "desc_conta": "PROPRIEDADE INTELECTUAL",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "60.22-5-02, 69.11-7-03, 74.90-1-05"
+  },
+  {
+    "cod_lc116": "10.05",
+    "cod_erp": "825193",
+    "descricao": "SERVIÇO;AGENCIAMENTO ;CORRETAGEM;INTERMEDIAÇÃO DE BENS MOVEIS E IMOVEIS;NÃO ABRANGIDOS EM OUTROS ITENS ITENS 10.05",
+    "quando_utilizar": "DESPESAS EFETUADAS A TITULO DE COMISSOES S/VENDAS A SER DEFINIDO PELO DEPARTAMENTO COMERCIAL DE MERCADO INTERNO E REPRESENTANTE COMERCIAL.",
+    "conta_contabil": "1289676",
+    "desc_conta": "COMISSÕES SOBRE VENDAS-MERC.INTERNO",
+    "impostos": "Retém IR",
+    "cnaes": "66.12-6-05, 68.21-8-01, 68.21-8-02, 82.99-7-02"
+  },
+  {
+    "cod_lc116": "10.05",
+    "cod_erp": "804703",
+    "descricao": "SERVIÇO;AGENC/INTERMED DE PREM E SORT FUNCIONA;ENDOMARKETING",
+    "quando_utilizar": "SERVICO DE INTERMEDIACAO DE PREMIAÇÕES, SORTEIOS PARA FUNCIONARIOS (ENDOMARKETING)",
+    "conta_contabil": "105278",
+    "desc_conta": "ENDOMARKETING",
+    "impostos": "Retém IR",
+    "cnaes": "66.12-6-05, 68.21-8-01, 68.21-8-02, 82.99-7-02"
+  },
+  {
+    "cod_lc116": "10.07",
+    "cod_erp": "825194",
+    "descricao": "SERVIÇO;AGENCIAMENTO DE NOTICIAS ITEM 10.07",
+    "quando_utilizar": "SERVIÇO DE REPORTAGEM / JORNALISMO; PRODUÇAO DE CONTEUDO; GASTOS COM AUDITORES; CONSULTORES. NÃO COMPREENDE o serviço de fornecimento e publicação de informações diretamente ao publico em geral em Blogs, Perfis e Redes Sociais). (A Agencia de Noticias é uma empresa Jornalistica especializada em coletar, apurar e distribuir noticias e informações diretamente para os veiculos de comunicação tais como Jornais, Revistas, Rádios e TVs - veículos de mídia que intermedeiam a relação com o público.",
+    "conta_contabil": "253",
+    "desc_conta": "AUDITORIAS/CONSULTORIAS",
+    "impostos": "Não Retém",
+    "cnaes": "63.91-7-00"
+  },
+  {
+    "cod_lc116": "10.08",
+    "cod_erp": "825195",
+    "descricao": "SERVIÇO;AGENCIAMENTO DE PUBLICIDADE E PROPAGANDA; VEICULAÇÃO POR QUAISQUER MEIOS - ITEM 10.08",
+    "quando_utilizar": "INTERMEDIAÇÃO COM TERCEIROS PARA DIVULGAR, ANUNCIAR NOS CANAIS DA MÍDIA (RÁDIO, JORNAL, TV, ETC.). Não compreende como uma empresa de Agencia de Publicidade, estas devem emitir a nota com código 17.06 que presta serviços mais amplos pois estes criam a propaganda, elabora o plano de venda, faz pesquisas de mercado, produção de mídia, veiculação de midia em meios digitais, entre outros serviços.",
+    "conta_contabil": "20031",
+    "desc_conta": "PROPAGANDA E PUBLICIDADE (DESPESAS COM MÍDIA, DESDE A PRODUÇÃO ATÉ A VEICULAÇÃO EM JORNAIS, REVISTAS, RÁDIO)",
+    "impostos": "Não Retém",
+    "cnaes": "45.12-9-01, 45.12-9-02, 45.30-7-06, 45.42-1-01, 46.11-7-00, 46.12-5-00, 46.13-3-00, 73.12-2-00, 74.90-1-04"
+  },
+  {
+    "cod_lc116": "10.08",
+    "cod_erp": "108990",
+    "descricao": "SERVIÇO PATROCINIO DE EVENTOS ESPORTIVOS E/OU CULTURAIS",
+    "quando_utilizar": "DESPESAS REFERENTES AOS PATROCINIOS DE EVENTOS ESPORTIVOS E/OU CULTURAIS",
+    "conta_contabil": "157809",
+    "desc_conta": "DESPESAS COM PATROCINIO",
+    "impostos": "Não Retém",
+    "cnaes": "45.12-9-01, 45.12-9-02, 45.30-7-06, 45.42-1-01, 46.11-7-00, 46.12-5-00, 46.13-3-00, 73.12-2-00, 74.90-1-04"
+  },
+  {
+    "cod_lc116": "10.08",
+    "cod_erp": "825199",
+    "descricao": "SERVIÇO;AGENCIAMENTO DE PUBLICIDADE E PROPAGANDA; VEICULAÇÃO POR QUAISQUER MEIOS - ITEM 10.08",
+    "quando_utilizar": "SERVIÇO DE PATROCINIO PARA FEIRAS E EVENTOS - CONTRATADO PARA EVENTOS DO MARKETING",
+    "conta_contabil": "20037",
+    "desc_conta": "FEIRAS E EVENTOS",
+    "impostos": "Não Retém",
+    "cnaes": "45.12-9-01, 45.12-9-02, 45.30-7-06, 45.42-1-01, 46.11-7-00, 46.12-5-00, 46.13-3-00, 73.12-2-00, 74.90-1-04"
+  },
+  {
+    "cod_lc116": "10.09",
+    "cod_erp": "659555",
+    "descricao": "SERVIÇO;REPRESENTAÇAO COMERCIAL;PREST SERV TERCEIROS",
+    "quando_utilizar": "DESPESAS EFETUADAS A TITULO DE COMISSOES S/VENDAS A SER DEFINIDO PELO DEPARTAMENTO COMERCIAL DE MERCADO INTERNO E REPRESENTANTE COMERCIAL.",
+    "conta_contabil": "191",
+    "desc_conta": "COMISSÕES SOBRE VENDAS-MERC.INTERNO",
+    "impostos": "Retém IR",
+    "cnaes": "46.14-1-00, 46.15-0-00, 46.16-8-00, 46.17-6-00, 46.18-4-01, 46.18-4-02, 46.18-4-03, 46.18-4-99, 46.19-2-00, 66.19-3-03"
+  },
+  {
+    "cod_lc116": "10.09",
+    "cod_erp": "178146",
+    "descricao": "SERVIÇO;COMISSAO;VENDA MERCADO EXTERNO",
+    "quando_utilizar": "COMISSAO DE MERCADO EXTERNO; DESPESA COM COMISSOES SOBRE VENDAS MERCADO EXTERNO; COMISSOES SOBRE VENDAS EFETUADAS POR VENDEDORES.",
+    "conta_contabil": "69348",
+    "desc_conta": "COMISSÕES SOBRE VENDAS-MERC.EXTERNO",
+    "impostos": "Retém IR",
+    "cnaes": "46.14-1-00, 46.15-0-00, 46.16-8-00, 46.17-6-00, 46.18-4-01, 46.18-4-02, 46.18-4-03, 46.18-4-99, 46.19-2-00, 66.19-3-03"
+  },
+  {
+    "cod_lc116": "11.01",
+    "cod_erp": "170717",
+    "descricao": "SERVIÇO;GUARDA;ESTACIONAMENTO;DE VEIC TERRESTRES AUTOMOTORES",
+    "quando_utilizar": "SERVIÇO DE GUARDA, ESTACIONAMENTO DE VEICULOS TERRESTRES E AUTOMOTORES",
+    "conta_contabil": "1291037",
+    "desc_conta": "CONTRATOS DE SERVIÇO DE MANOBRISTA",
+    "impostos": "Não Retém",
+    "cnaes": "52.40-1-99, 80.11-1-01, 93.29-8-99"
+  },
+  {
+    "cod_lc116": "11.02",
+    "cod_erp": "27519",
+    "descricao": "SERVIÇO SEGURANÇA PATRIMONIAL",
+    "quando_utilizar": "GASTOS CONTRATUAIS COM EMPRESAS PRESTADORAS DE SERVIÇOS DE PORTARIA, GUARDA E SEGURANÇA DO PATRIMÔNIO DA EMPRESA.",
+    "conta_contabil": "65747",
+    "desc_conta": "CONTRATOS DE SEGURANÇA PATRIMONIAL",
+    "impostos": "Retém IR, PCC e INSS",
+    "cnaes": "80.20-0-00, 80.20-0-01, 80.20-0-02"
+  },
+  {
+    "cod_lc116": "11.02",
+    "cod_erp": "95515",
+    "descricao": "SERVIÇO MONITORAMENTO PATRIMONIAL",
+    "quando_utilizar": "GASTOS CONTRATUAIS COM EMPRESAS PRESTADORAS DE SERVIÇOS DE MONITORAMENTO COM CAMERA DE SEGURANÇA DO PATRIMÔNIO DA EMPRESA.",
+    "conta_contabil": "65747",
+    "desc_conta": "CONTRATOS DE SEGURANÇA PATRIMONIAL",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "80.20-0-00, 80.20-0-01, 80.20-0-02"
+  },
+  {
+    "cod_lc116": "11.02",
+    "cod_erp": "673301",
+    "descricao": "SERVIÇO;ESCOLTA ARMADA;CARGAS/PRODUTOS",
+    "quando_utilizar": "DESPESA CONTRATUAIS COM EMPRESAS PRESTADORAS DE SERVIÇOS DE PORTARIA;GUARDA E SEGURANÇA DO PATRIMONIO DA EMPRESA",
+    "conta_contabil": "65747",
+    "desc_conta": "CONTRATOS DE SEGURANÇA PATRIMONIAL",
+    "impostos": "Retém IR, PCC e INSS",
+    "cnaes": "80.20-0-00, 80.20-0-01, 80.20-0-02"
+  },
+  {
+    "cod_lc116": "11.02",
+    "cod_erp": "68577",
+    "descricao": "SERVIÇO MONITORAMENTO VEICULOS/CAMINHOES/CONTAINERS",
+    "quando_utilizar": "DESPESAS CONTRATUAIS COM MONITORAMENTO DE VEICULOS/CAMINHOES/CONTAINERS",
+    "conta_contabil": "98155",
+    "desc_conta": "GERENCIAMENTO DE RISCO",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "80.20-0-00, 80.20-0-01, 80.20-0-02"
+  },
+  {
+    "cod_lc116": "11.04",
+    "cod_erp": "163004",
+    "descricao": "SERVIÇO COM ARMAZENAGEM MATERIA-PRIMA",
+    "quando_utilizar": "SERVIÇO COM ARMAZENAGEM DE MATERIA PRIMA",
+    "conta_contabil": "208678",
+    "desc_conta": "DESPESAS COM ARMAZENAGEM MATERIA-PRIMA",
+    "impostos": "Não Retém",
+    "cnaes": "52.11-7-99, 52.12-5-00, 52.31-1-02, 52.50-8-04"
+  },
+  {
+    "cod_lc116": "11.04",
+    "cod_erp": "84472",
+    "descricao": "SERVIÇO DE CARGA E DESCARGA",
+    "quando_utilizar": "SERVIÇO DE CARGA E DESCARGA - TODAS AS DESPESAS DE PROFISSIONAIS INCORRIDAS NO PROCESSO DE ENTRADA DE EMBALAGENS E INSUMOS.",
+    "conta_contabil": "1834175",
+    "desc_conta": "SERVIÇO DE CARGA E DESCARGA DA UNIDADE",
+    "impostos": "Não Retém",
+    "cnaes": "52.11-7-99, 52.12-5-00, 52.31-1-02, 52.50-8-04"
+  },
+  {
+    "cod_lc116": "11.04",
+    "cod_erp": "172129",
+    "descricao": "SERVIÇO;GERAL;PALETES;PALETIZAÇAO MERCADORIAS",
+    "quando_utilizar": "SERVIÇO DE PALETIZAÇÃO QUE O TRANSPORTADOR (TERCEIRO) EXECUTA PARA QUE A MERCADORIA SEJA ENTREGUE PALETIZADA, CONFORME SOLICITAÇÃO DO CLIENTE.",
+    "conta_contabil": "163804",
+    "desc_conta": "SERVIÇO DE PALETIZAÇÃO",
+    "impostos": "Não Retém",
+    "cnaes": "52.11-7-99, 52.12-5-00, 52.31-1-02, 52.50-8-04"
+  },
+  {
+    "cod_lc116": "11.04",
+    "cod_erp": "653108",
+    "descricao": "SERVIÇO;GUARDA;DOCUMENTOS",
+    "quando_utilizar": "SERVICO;GUARDA;DOCUMENTOS;TODOS OS SERVIÇOS DE TERCEIROS PESSOA JURIDICA CONTRATADOS;QUE NAO TENHAM CONTA ESPECIFICA;CONTA CONTABIL: 157835",
+    "conta_contabil": "157835",
+    "desc_conta": "SERVIÇOS DE TERCEIROS",
+    "impostos": "Não Retém",
+    "cnaes": "52.11-7-99, 52.12-5-00, 52.31-1-02, 52.50-8-04"
+  },
+  {
+    "cod_lc116": "11.04",
+    "cod_erp": "157759",
+    "descricao": "SERVIÇO;CUSTO ARMAZENAGEM;CDS E OPERADORES LOGISTICOS FLORA",
+    "quando_utilizar": "NESTA CONTA CONTÁBIL ESTÃO RELACIONADAS AS DESPESAS DE ARMAZENAGEM DE ESTOQUE PARA CDS E OPERADORES LOGÍSTICOS REFERENTE, ESPAÇO E POSIÇÃO PALLET.",
+    "conta_contabil": "1279381",
+    "desc_conta": "CUSTO DE ARMAZENAGEM",
+    "impostos": "Não Retém",
+    "cnaes": "52.11-7-99, 52.12-5-00, 52.31-1-02, 52.50-8-04"
+  },
+  {
+    "cod_lc116": "11.04",
+    "cod_erp": "191713",
+    "descricao": "SERVIÇO;CUSTO ARMAZENAGEM;CDS E OPERADORES LOG C/ADM BENS",
+    "quando_utilizar": "NESTA CONTA CONTÁBIL ESTÃO RELACIONADAS AS DESPESAS DE ARMAZENAGEM DE ESTOQUE PARA CDS E OPERADORES LOGÍSTICOS COM ADMINISTRAÇÃO DE BENS.",
+    "conta_contabil": "1279381",
+    "desc_conta": "CUSTO DE ARMAZENAGEM",
+    "impostos": "Não Retém",
+    "cnaes": "52.11-7-99, 52.12-5-00, 52.31-1-02, 52.50-8-04"
+  },
+  {
+    "cod_lc116": "12.07",
+    "cod_erp": "825200",
+    "descricao": "SERVIÇO SHOWS; DANÇAS; DESFILES; BAILES; OPERAS; CONCERTOS; FESTIVAIS - ITEM 12.07",
+    "quando_utilizar": "SERVICO DE ENDOMARKETING – INTEGRAÇÃO E RELACIONAMENTO DA EMPRESA COM OS FUNCIONARIOS. ANIVERSARIANTES DO MÊS / ENTRETENIMENTO / CONFRATERNIZAÇÕES / SHOWS / ÉPOCAS COMEMORATIVAS – EXEMPLO: DIA DAS MULHERES, PAIS OU CRIANÇAS - PROFISSIONAL DE FOTOGRAFIA, MASSAGEM, CABELEIREIRO, MANICURE, EDUCADORES PARA ENTRETENIMENTO DAS CRIANÇAS.",
+    "conta_contabil": "105278",
+    "desc_conta": "ENDOMARKETING",
+    "impostos": "Não Retém",
+    "cnaes": "90.01-9-02, 90.01-9-03"
+  },
+  {
+    "cod_lc116": "12.07",
+    "cod_erp": "826388",
+    "descricao": "SERVIÇO;EVENTOS; FESTIVAIS E CONGENERES ITEM 12.07",
+    "quando_utilizar": "SERVICO DE DESPESA COM PATROCINIO DE EVENTOS ESPORTIVOS E/ OU CULTURAIS - CONTRATADO PARA EVENTOS DO MARKETING",
+    "conta_contabil": "157809",
+    "desc_conta": "DESPESAS COM PATROCINIO",
+    "impostos": "Não Retém",
+    "cnaes": "90.01-9-02, 90.01-9-03"
+  },
+  {
+    "cod_lc116": "12.07",
+    "cod_erp": "833412",
+    "descricao": "SERVIÇO;PATROCINIO; FEIRAS E EVENTOS; MARKETING - ITEM 12.07",
+    "quando_utilizar": "SERVIÇO DE PATROCINIO PARA FEIRAS E EVENTOS - CONTRATADO PARA EVENTOS DO MARKETING",
+    "conta_contabil": "20037",
+    "desc_conta": "FEIRAS E EVENTOS",
+    "impostos": "Não Retém",
+    "cnaes": "90.01-9-02, 90.01-9-03"
+  },
+  {
+    "cod_lc116": "12.08",
+    "cod_erp": "826391",
+    "descricao": "SERVIÇO;FEIRAS, EXPOSICOES, CONGRESSOS E CONG ITEM 12.08",
+    "quando_utilizar": "SERVIÇO DE BUFFET, FEIRAS E RECEPÇOES; DESPESA COM PARTICIPAÇÃO EM FEIRAS/EVENTOS NACIONAIS/INTERNACIONAIS",
+    "conta_contabil": "20037",
+    "desc_conta": "FEIRAS E EVENTOS",
+    "impostos": "Não Retém",
+    "cnaes": "82.30-0-01, 92.00-3-99"
+  },
+  {
+    "cod_lc116": "12.11",
+    "cod_erp": "826394",
+    "descricao": "SERVIÇO;COMPETICOES ESPORTIVAS - ITEM 12.11",
+    "quando_utilizar": "DESPESAS REFERENTES AOS PATROCINIOS DE EVENTOS ESPORTIVOS E/OU CULTURAIS",
+    "conta_contabil": "157809",
+    "desc_conta": "DESPESAS COM PATROCINIO",
+    "impostos": "Não Retém",
+    "cnaes": "93.19-1-01, 93.19-1-99"
+  },
+  {
+    "cod_lc116": "12.13",
+    "cod_erp": "659293",
+    "descricao": "SERVIÇO;MONTAGEM/DESMONTAGEM;FEIRA E EVENTOS",
+    "quando_utilizar": "MONTAGEM / DESMONTAGEM DE ESTRUTURA PARA FEIRAS E EVENTOS NO USO TEMPORARIO; DESPESA COM PARTICIPAÇAO EM FEIRAS E EVENTOS NACIONAIS / INTERNACIONAIS",
+    "conta_contabil": "20037",
+    "desc_conta": "FEIRAS E EVENTOS",
+    "impostos": "Não Retém",
+    "cnaes": "59.11-1-99, 60.21-7-00, 90.01-9-04"
+  },
+  {
+    "cod_lc116": "12.13",
+    "cod_erp": "826410",
+    "descricao": "SERVIÇO;PRODUCAO DE EVENTOS,ESPETACULOS;SHOWS ITEM 12.13",
+    "quando_utilizar": "TODAS AS DESPESAS COM FOTOGRAFIA FILMAGEM PARA PROPAGANDA E PUBLICIDADE",
+    "conta_contabil": "20031",
+    "desc_conta": "PROPAGANDA E PUBLICIDADE (DESPESAS COM MÍDIA, DESDE A PRODUÇÃO ATÉ A VEICULAÇÃO EM JORNAIS, REVISTAS, RÁDIO)",
+    "impostos": "Não Retém",
+    "cnaes": "59.11-1-99, 60.21-7-00, 90.01-9-04"
+  },
+  {
+    "cod_lc116": "12.13",
+    "cod_erp": "831099",
+    "descricao": "SERVIÇO;PRODUCAO DE EVENTOS, ESPETACULOS,SHOWS - ITEM 12.13",
+    "quando_utilizar": "DESPESAS REFERENTES AOS PATROCINIOS DE EVENTOS ESPORTIVOS E/OU CULTURAIS",
+    "conta_contabil": "157809",
+    "desc_conta": "DESPESAS COM PATROCINIO",
+    "impostos": "Não Retém",
+    "cnaes": "59.11-1-99, 60.21-7-00, 90.01-9-04"
+  },
+  {
+    "cod_lc116": "12.13",
+    "cod_erp": "831100",
+    "descricao": "SERVIÇO; PATROCINIO PARA FEIRAS E EVENTOS DO MARKETING ITEM 12.13",
+    "quando_utilizar": "SERVIÇO DE PATROCINIO PARA FEIRAS E EVENTOS - CONTRATADO PARA EVENTOS DO MARKETING",
+    "conta_contabil": "20037",
+    "desc_conta": "FEIRAS E EVENTOS",
+    "impostos": "Não Retém",
+    "cnaes": "59.11-1-99, 60.21-7-00, 90.01-9-04"
+  },
+  {
+    "cod_lc116": "12.14",
+    "cod_erp": "1311612",
+    "descricao": "SERVIÇO;FORNEC DE MSC PARA AMBIE,MED TRA POR QLQ PROC 12.14",
+    "quando_utilizar": "SERVIÇO;FORNECIMENTO DE MUSICA PARA AMBIENTES;MEDIANTE TRANSMISSAO POR QUALQUER PROCESSO;DESP C/ EVENTOS (INTERNOS OU EXTERNOS) DE INAUGURACAO, WORKSHOPS, PROGRAMAS DE RECONHECIMENTO, DATAS COMEMORATIVAS, TREINAMENTOS NO GERAL, E OUTROS",
+    "conta_contabil": "1306802",
+    "desc_conta": "EVENTOS CORPORATIVOS",
+    "impostos": "Não Retém",
+    "cnaes": "90.01-9-02, 90.01-9-06"
+  },
+  {
+    "cod_lc116": "12.16",
+    "cod_erp": "831103",
+    "descricao": "SERVIÇO;ENTRETENIMENTO;ENDOMARKETING",
+    "quando_utilizar": "SERVICO DE ENDOMARKETING – INTEGRAÇÃO E RELACIONAMENTO DA EMPRESA COM OS FUNCIONARIOS. ANIVERSARIANTES DO MÊS / ENTRETENIMENTO / CONFRATERNIZAÇÕES / SHOWS / ÉPOCAS COMEMORATIVAS – EXEMPLO: DIA DAS MULHERES, PAIS OU CRIANÇAS - PROFISSIONAL DE FOTOGRAFIA, MASSAGEM, CABELEIREIRO, MANICURE, EDUCADORES PARA ENTRETENIMENTO DAS CRIANÇAS.",
+    "conta_contabil": "105278",
+    "desc_conta": "ENDOMARKETING",
+    "impostos": "Não Retém",
+    "cnaes": "59.14-6-00, 90.01-9-02"
+  },
+  {
+    "cod_lc116": "12.16",
+    "cod_erp": "831111",
+    "descricao": "SERVIÇO PATROCINIO DE EVENTOS ESPORTIVOS E/OU CULTURAIS",
+    "quando_utilizar": "SERVICO DE DESPESA COM PATROCINIO DE EVENTOS ESPORTIVOS E/ OU CULTURAIS - CONTRATADO PARA EVENTOS DO MARKETING",
+    "conta_contabil": "157809",
+    "desc_conta": "DESPESAS COM PATROCINIO",
+    "impostos": "Não Retém",
+    "cnaes": "59.14-6-00, 90.01-9-02"
+  },
+  {
+    "cod_lc116": "12.16",
+    "cod_erp": "79570",
+    "descricao": "SERVIÇO PATROCINIO PARA FEIRAS E EVENTOS",
+    "quando_utilizar": "SERVIÇO DE PATROCINIO PARA FEIRAS E EVENTOS - CONTRATADO PARA EVENTOS DO MARKETING",
+    "conta_contabil": "20037",
+    "desc_conta": "FEIRAS E EVENTOS",
+    "impostos": "Não Retém",
+    "cnaes": "59.14-6-00, 90.01-9-02"
+  },
+  {
+    "cod_lc116": "12.17",
+    "cod_erp": "831122",
+    "descricao": "SERVIÇO;RECREACAO EVENTOS QUALQUER NATUREZA ITEM 12.17",
+    "quando_utilizar": "SERVICO DE ENDOMARKETING – INTEGRAÇÃO E RELACIONAMENTO DA EMPRESA COM OS FUNCIONARIOS. ANIVERSARIANTES DO MÊS / ENTRETENIMENTO / CONFRATERNIZAÇÕES / EM ÉPOCAS COMEMORATIVAS – EXEMPLO: DIA DAS MULHERES, PAIS OU CRIANÇAS - PROFISSIONAL DE FOTOGRAFIA, MASSAGEM, CABELEIREIRO, MANICURE, EDUCADORES PARA ENTRETENIMENTO DAS CRIANÇAS.",
+    "conta_contabil": "105278",
+    "desc_conta": "ENDOMARKETING",
+    "impostos": "Não Retém",
+    "cnaes": "18.30-0-01, 93.29-8-99"
+  },
+  {
+    "cod_lc116": "13.02",
+    "cod_erp": "84894",
+    "descricao": "SERVIÇO FONOGRAFICOS GRAVAÇOES/REGRAVAÇOES MENSAGENS",
+    "quando_utilizar": "SERVIÇO FONOGRAFICOS GRAVAÇOES/REGRAVAÇOES MENSAGENS",
+    "conta_contabil": "105276",
+    "desc_conta": "VEICULOS INTERNOS",
+    "impostos": "Não Retém",
+    "cnaes": "18.30-0-02, 59.11-1-01, 59.12-0-01, 59.12-0-02, 59.12-0-99, 59.20-1-00"
+  },
+  {
+    "cod_lc116": "13.02",
+    "cod_erp": "756202",
+    "descricao": "SERVIÇO;FONOGRAFIA;EDIÇÃO/GRAVAÇÃO DE SONS/VIDEO",
+    "quando_utilizar": "SERVICO;FONOGRAFIA;INTELIGENCIA E MARKETING;TODAS AS DESPESAS COM MÍDIA, DESDE A PRODUÇÃO ATÉ A VEICULAÇÃO EM JORNAIS, REVISTAS, RÁDIO, TV, OUTDOORS.;RELACIONADO A GESTÃO DA MARCA ORIGINAL",
+    "conta_contabil": "20031",
+    "desc_conta": "PROPAGANDA E PUBLICIDADE (DESPESAS COM MÍDIA, DESDE A PRODUÇÃO ATÉ A VEICULAÇÃO EM JORNAIS, REVISTAS, RÁDIO)",
+    "impostos": "Não Retém",
+    "cnaes": "18.30-0-02, 59.11-1-01, 59.12-0-01, 59.12-0-02, 59.12-0-99, 59.20-1-00"
+  },
+  {
+    "cod_lc116": "13.03",
+    "cod_erp": "122758",
+    "descricao": "SERVIÇO FILMAGEM;FOTOS;MATERIAS;P/CURSOS E TREINAMENTOS",
+    "quando_utilizar": "SERVIÇO FILMAGEM; FOTOS; MATERIAS; PARA CURSOS E TREINAMENTOS",
+    "conta_contabil": "246",
+    "desc_conta": "CURSOS E TREINAMENTOS DE PESSOAL",
+    "impostos": "Não Retém",
+    "cnaes": "74.20-0-01, 74.20-0-02, 74.20-0-03, 74.20-0-04, 96.09-2-04"
+  },
+  {
+    "cod_lc116": "13.03",
+    "cod_erp": "69496",
+    "descricao": "SERVIÇO FILMAGEM E FOTOS P/PROPAGANDA E PUBLICIDADE",
+    "quando_utilizar": "TODAS AS DESPESAS COM FOTOGRAFIA FILMAGEM PARA PROPAGANDA E PUBLICIDADE",
+    "conta_contabil": "20031",
+    "desc_conta": "PROPAGANDA E PUBLICIDADE (DESPESAS COM MÍDIA, DESDE A PRODUÇÃO ATÉ A VEICULAÇÃO EM JORNAIS, REVISTAS, RÁDIO)",
+    "impostos": "Não Retém",
+    "cnaes": "74.20-0-01, 74.20-0-02, 74.20-0-03, 74.20-0-04, 96.09-2-04"
+  },
+  {
+    "cod_lc116": "13.03",
+    "cod_erp": "831123",
+    "descricao": "SERVIÇO;FOTOGRAFIA E CINEMATOGRAFIA ITEM 13.03",
+    "quando_utilizar": "SERVICO DE ENDOMARKETING – INTEGRAÇÃO E RELACIONAMENTO DA EMPRESA COM OS FUNCIONARIOS. ANIVERSARIANTES DO MÊS / ENTRETENIMENTO / CONFRATERNIZAÇÕES / ÉPOCAS COMEMORATIVAS – EXEMPLO: DIA DAS MULHERES, PAIS OU CRIANÇAS - PROFISSIONAL DE FOTOGRAFIA, MASSAGEM, CABELEIREIRO, MANICURE, EDUCADORES PARA ENTRETENIMENTO DAS CRIANÇAS.",
+    "conta_contabil": "105278",
+    "desc_conta": "ENDOMARKETING",
+    "impostos": "Não Retém",
+    "cnaes": "74.20-0-01, 74.20-0-02, 74.20-0-03, 74.20-0-04, 96.09-2-04"
+  },
+  {
+    "cod_lc116": "13.04",
+    "cod_erp": "698743",
+    "descricao": "SERVIÇO;REPROGRAFIA;MICROFILM;DIG E OUT;IMPRESSAO/COPIADORAS",
+    "quando_utilizar": "SERVICO DE REPROGRAFIA, MICROFILMAGEM, DIGITALIZAÇAO, OUTSOURCING, IMPRESSAO/COPIADORAS, DESPESA COM IMPRESSOS EM GERAL; MATERIAIS DE ESCRITORIO E PAPELARIA; FOTOCOPIA",
+    "conta_contabil": "256",
+    "desc_conta": "MATERIAL DE EXPEDIENTE",
+    "impostos": "Não Retém",
+    "cnaes": "17.41-9-01, 18.11-3-01, 18.11-3-02, 74.20-0-05, 82.19-9-01"
+  },
+  {
+    "cod_lc116": "13.05",
+    "cod_erp": "69433",
+    "descricao": "SERVIÇO IMPRESSOS GRAFICOS/SERIGRAFIA (Mat. Expediente)",
+    "quando_utilizar": "DESPESAS COM IMPRESSOS EM GERAL, MATERIAIS DE ESCRITÓRIO E PAPELARIA, FOTOCÓPIAS, ENCADERNAÇÕES, CONFECÇÃO DE CRACHÁS E AQUISIÇÃO DE APARELHOS TELEFÔNICOS E LACRES DO SIF.",
+    "conta_contabil": "256",
+    "desc_conta": "MATERIAL DE EXPEDIENTE",
+    "impostos": "Não Retém",
+    "cnaes": "18.12-1-00, 18.13-0-01, 18.13-0-99, 18.21-1-00, 18.22-9-01, 29.30-1-03, 33.11-2-00, 33.12-1-02, 33.12-1-03, 33.12-1-04, 33.13-9-01, 33.13-9-02, 33.13-9-99, 33.14-7-01, 33.14-7-02, 33.14-7-03, 33.14-7-04, 33.14-7-05, 33.14-7-06, 33.14-7-07, 33.14-7-08, 33.14-7-09, 33.14-7-10, 33.14-7-11, 33.14-7-12, 33.14-7-13, 33.14-7-14, 33.14-7-15, 33.14-7-16, 33.14-7-17, 33.14-7-18"
+  },
+  {
+    "cod_lc116": "13.05",
+    "cod_erp": "165017",
+    "descricao": "SERVIÇO IMPRESSOS GRAFICOS DEST PROM MERCHANDISING",
+    "quando_utilizar": "DESPESAS COM MATERIAL IMPRESSO UTILIZADO PARA PROMOVER NOSSOS PRODUTOS JUNTO AO CLIENTE. EXEMPLO: FOLDERS, CALENDARIOS, FOLHETOS, PANFLETOS, CATÁLOGOS, TABLOIDES, FAIXAS, FOLDERS E BANNERS EM SUPERMERCADOS, DISPLAYS, IMPRESSOS NA GRAFICA",
+    "conta_contabil": "20032",
+    "desc_conta": "MATERIAL PROMOCIONAL/MERCHANDISING",
+    "impostos": "Não Retém",
+    "cnaes": "18.12-1-00, 18.13-0-01, 18.13-0-99, 18.21-1-00, 18.22-9-01, 29.30-1-03, 33.11-2-00, 33.12-1-02, 33.12-1-03, 33.12-1-04, 33.13-9-01, 33.13-9-02, 33.13-9-99, 33.14-7-01, 33.14-7-02, 33.14-7-03, 33.14-7-04, 33.14-7-05, 33.14-7-06, 33.14-7-07, 33.14-7-08, 33.14-7-09, 33.14-7-10, 33.14-7-11, 33.14-7-12, 33.14-7-13, 33.14-7-14, 33.14-7-15, 33.14-7-16, 33.14-7-17, 33.14-7-18"
+  },
+  {
+    "cod_lc116": "13.05",
+    "cod_erp": "90577",
+    "descricao": "SERVIÇO IMPRESSOS GRAFICOS DEST A PROP E PUBLICIDADE",
+    "quando_utilizar": "DESPESAS COM MATERIAL IMPRESSO UTILIZADO PARA PROMOVER NOSSOS PRODUTOS JUNTO AO CLIENTE. EXEMPLO: FOLDERS, CALENDARIOS, FOLHETOS, PANFLETOS, CATÁLOGOS, TABLOIDES, FAIXAS, FOLDERS E BANNERS EM SUPERMERCADOS, DISPLAYS, IMPRESSOS NA GRAFICA",
+    "conta_contabil": "20031",
+    "desc_conta": "PROPAGANDA E PUBLICIDADE (DESPESAS COM MÍDIA, DESDE A PRODUÇÃO ATÉ A VEICULAÇÃO EM JORNAIS, REVISTAS, RÁDIO)",
+    "impostos": "Não Retém",
+    "cnaes": "18.12-1-00, 18.13-0-01, 18.13-0-99, 18.21-1-00, 18.22-9-01, 29.30-1-03, 33.11-2-00, 33.12-1-02, 33.12-1-03, 33.12-1-04, 33.13-9-01, 33.13-9-02, 33.13-9-99, 33.14-7-01, 33.14-7-02, 33.14-7-03, 33.14-7-04, 33.14-7-05, 33.14-7-06, 33.14-7-07, 33.14-7-08, 33.14-7-09, 33.14-7-10, 33.14-7-11, 33.14-7-12, 33.14-7-13, 33.14-7-14, 33.14-7-15, 33.14-7-16, 33.14-7-17, 33.14-7-18"
+  },
+  {
+    "cod_lc116": "13.05",
+    "cod_erp": "629650",
+    "descricao": "SERVIÇO;ENTRETENIMENTO;ENDOMARKETING",
+    "quando_utilizar": "SERVICO DE ENDOMARKETING – INTEGRAÇÃO E RELACIONAMENTO DA EMPRESA COM OS FUNCIONARIOS. ANIVERSARIANTES DO MÊS / ENTRETENIMENTO / CONFRATERNIZAÇÕES / ÉPOCAS COMEMORATIVAS – EXEMPLO: DIA DAS MULHERES, PAIS OU CRIANÇAS - PROFISSIONAL DE FOTOGRAFIA, MASSAGEM, CABELEIREIRO, MANICURE, EDUCADORES PARA ENTRETENIMENTO DAS CRIANÇAS.",
+    "conta_contabil": "105278",
+    "desc_conta": "ENDOMARKETING",
+    "impostos": "Não Retém",
+    "cnaes": "18.12-1-00, 18.13-0-01, 18.13-0-99, 18.21-1-00, 18.22-9-01, 29.30-1-03, 33.11-2-00, 33.12-1-02, 33.12-1-03, 33.12-1-04, 33.13-9-01, 33.13-9-02, 33.13-9-99, 33.14-7-01, 33.14-7-02, 33.14-7-03, 33.14-7-04, 33.14-7-05, 33.14-7-06, 33.14-7-07, 33.14-7-08, 33.14-7-09, 33.14-7-10, 33.14-7-11, 33.14-7-12, 33.14-7-13, 33.14-7-14, 33.14-7-15, 33.14-7-16, 33.14-7-17, 33.14-7-18"
+  },
+  {
+    "cod_lc116": "13.05",
+    "cod_erp": "845575",
+    "descricao": "SERVIÇO DE CRIACAO DE ARTE DE MATERIAL - ITEM 13.05",
+    "quando_utilizar": "SERVIÇO DE CRIAÇÃO, ADAPTAÇÃO, FINALIZAÇÃO DE ARTE, LÂMINAS, MOCKUPS. DESENVOLVIDOS POR GRÁFICA. (EXCLUEM-SE PARA DESENVOLVIMENTO DE NOSSOS PRODUTOS E MOCKUPS ONDE DEVEM SER LANÇADOS NO CÓDIGO DE PRODUTO 70533; EXCLUE-SE TAMBÉM PARA IMPRESSOS GRAFICOS CONFECCIONADOS POR GRAFICA ONDE DEVE SER UTILIZADO O CÓDIGO 165017 DO ITEM 13.05. EXCLUE-SE PARA \"CRIAÇÃO DE MATERIAL DE PROPAGANDA E PUBLICIDADE DESENVOLVIDOS POR \"AGENCIA\" ESTES DEVEM SER LANÇADOS NO CÓDIGO 150378 NO ITEM 17.06).",
+    "conta_contabil": "20036",
+    "desc_conta": "DESENVOLVIMENTO DE PRODUTOS",
+    "impostos": "Não Retém",
+    "cnaes": "18.12-1-00, 18.13-0-01, 18.13-0-99, 18.21-1-00, 18.22-9-01, 29.30-1-03, 33.11-2-00, 33.12-1-02, 33.12-1-03, 33.12-1-04, 33.13-9-01, 33.13-9-02, 33.13-9-99, 33.14-7-01, 33.14-7-02, 33.14-7-03, 33.14-7-04, 33.14-7-05, 33.14-7-06, 33.14-7-07, 33.14-7-08, 33.14-7-09, 33.14-7-10, 33.14-7-11, 33.14-7-12, 33.14-7-13, 33.14-7-14, 33.14-7-15, 33.14-7-16, 33.14-7-17, 33.14-7-18"
+  },
+  {
+    "cod_lc116": "14.01",
+    "cod_erp": "668079",
+    "descricao": "SERVIÇO;MANUT CORRETIVA;MAQUINAS E EQUIPAMENTOS",
+    "quando_utilizar": "MANUTENÇÃO CORRETIVA - CARATER ISOLADO - Exemplo: CONSERTO OU TROCA DE PEÇA DANIFICADA (Retém INSS. Utilizar este quando for no local da contratante)",
+    "conta_contabil": "67958",
+    "desc_conta": "MANUTENÇÃO DE EQUIPAMENTOS",
+    "impostos": "Retém INSS (Empresas do Simples Nacional não retém na forma do Anexo III)",
+    "cnaes": "33.14-7-19, 33.14-7-20, 33.14-7-21, 33.14-7-22, 33.14-7-99, 33.15-5-00, 33.16-3-01, 33.16-3-02, 33.17-1-01, 33.17-1-02, 33.19-8-00, 43.22-3-02, 43.22-3-03, 43.29-1-03, 43.29-1-04, 43.29-1-05, 45.20-0-01, 45.20-0-03, 45.20-0-04, 45.20-0-05, 45.20-0-07, 45.43-9-00, 47.51-2-02, 61.90-6-99, 74.90-1-02, 95.12-6-00, 95.21-5-00, 95.29-1-01, 95.29-1-03, 95.29-1-04, 95.29-1-05, 95.29-1-06, 95.29-1-99, 96.09-2-99"
+  },
+  {
+    "cod_lc116": "14.01",
+    "cod_erp": "24165",
+    "descricao": "SERVIÇO MANUTENÇAO MAQUINAS E FERRAMENTAS DE MANUTENÇAO",
+    "quando_utilizar": "MANUTENÇÃO CORRETIVA - CARATER ISOLADO - Exemplo: CONSERTO OU TROCA DE PEÇA DANIFICADA (Não Retém INSS. - Utilizar este quando NÃO for no local da contratante)",
+    "conta_contabil": "67958",
+    "desc_conta": "MANUTENÇÃO DE EQUIPAMENTOS",
+    "impostos": "Não Retém",
+    "cnaes": "33.14-7-19, 33.14-7-20, 33.14-7-21, 33.14-7-22, 33.14-7-99, 33.15-5-00, 33.16-3-01, 33.16-3-02, 33.17-1-01, 33.17-1-02, 33.19-8-00, 43.22-3-02, 43.22-3-03, 43.29-1-03, 43.29-1-04, 43.29-1-05, 45.20-0-01, 45.20-0-03, 45.20-0-04, 45.20-0-05, 45.20-0-07, 45.43-9-00, 47.51-2-02, 61.90-6-99, 74.90-1-02, 95.12-6-00, 95.21-5-00, 95.29-1-01, 95.29-1-03, 95.29-1-04, 95.29-1-05, 95.29-1-06, 95.29-1-99, 96.09-2-99"
+  },
+  {
+    "cod_lc116": "14.01",
+    "cod_erp": "628396",
+    "descricao": "SERVIÇO;MANUTENÇAO PREVENT CONTR;MAQ EQUIP;C/ CESSAO FUNC",
+    "quando_utilizar": "MANUTENÇÃO PREVENTIVA - CARATER PERIÓDICO - POSSUI CONTRATO PARA REDUZIR FALHAS E MAL FUNCIONAMENTO (Retém IR, PCC. Retém INSS. Utilizar este quando for no local da contratante)",
+    "conta_contabil": "99265",
+    "desc_conta": "CONTRATOS DE MANUTENÇAO INDUSTRIAL/ADMINISTRATIVA",
+    "impostos": "Retém PCC e INSS (Empresas do Simples Nacional não retém na forma do Anexo III)",
+    "cnaes": "33.14-7-19, 33.14-7-20, 33.14-7-21, 33.14-7-22, 33.14-7-99, 33.15-5-00, 33.16-3-01, 33.16-3-02, 33.17-1-01, 33.17-1-02, 33.19-8-00, 43.22-3-02, 43.22-3-03, 43.29-1-03, 43.29-1-04, 43.29-1-05, 45.20-0-01, 45.20-0-03, 45.20-0-04, 45.20-0-05, 45.20-0-07, 45.43-9-00, 47.51-2-02, 61.90-6-99, 74.90-1-02, 95.12-6-00, 95.21-5-00, 95.29-1-01, 95.29-1-03, 95.29-1-04, 95.29-1-05, 95.29-1-06, 95.29-1-99, 96.09-2-99"
+  },
+  {
+    "cod_lc116": "14.01",
+    "cod_erp": "78460",
+    "descricao": "SERVIÇO MANUTENÇAO INST.MAQ.E EQUIP.CONTINUO (P/CONTRATO) PREVENTIVA",
+    "quando_utilizar": "MANUTENÇÃO PREVENTIVA - CARATER PERIÓDICO - POSSUI CONTRATO PARA REDUZIR FALHAS E MAL FUNCIONAMENTO (Retém IR, PCC) - Utilizar este quando NÃO for no local da contratante)",
+    "conta_contabil": "67958",
+    "desc_conta": "MANUTENÇÃO DE EQUIPAMENTOS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "33.14-7-19, 33.14-7-20, 33.14-7-21, 33.14-7-22, 33.14-7-99, 33.15-5-00, 33.16-3-01, 33.16-3-02, 33.17-1-01, 33.17-1-02, 33.19-8-00, 43.22-3-02, 43.22-3-03, 43.29-1-03, 43.29-1-04, 43.29-1-05, 45.20-0-01, 45.20-0-03, 45.20-0-04, 45.20-0-05, 45.20-0-07, 45.43-9-00, 47.51-2-02, 61.90-6-99, 74.90-1-02, 95.12-6-00, 95.21-5-00, 95.29-1-01, 95.29-1-03, 95.29-1-04, 95.29-1-05, 95.29-1-06, 95.29-1-99, 96.09-2-99"
+  },
+  {
+    "cod_lc116": "14.01",
+    "cod_erp": "67975",
+    "descricao": "SERVIÇO MANUTENÇAO MOVEIS E UTENSILIOS",
+    "quando_utilizar": "CORTE E DOBRA DE METAIS; REPARAÇÃO DE ARTIGOS DO MOBILIÁRIO",
+    "conta_contabil": "67958",
+    "desc_conta": "MANUTENÇÃO DE EQUIPAMENTOS",
+    "impostos": "Não Retém",
+    "cnaes": "33.14-7-19, 33.14-7-20, 33.14-7-21, 33.14-7-22, 33.14-7-99, 33.15-5-00, 33.16-3-01, 33.16-3-02, 33.17-1-01, 33.17-1-02, 33.19-8-00, 43.22-3-02, 43.22-3-03, 43.29-1-03, 43.29-1-04, 43.29-1-05, 45.20-0-01, 45.20-0-03, 45.20-0-04, 45.20-0-05, 45.20-0-07, 45.43-9-00, 47.51-2-02, 61.90-6-99, 74.90-1-02, 95.12-6-00, 95.21-5-00, 95.29-1-01, 95.29-1-03, 95.29-1-04, 95.29-1-05, 95.29-1-06, 95.29-1-99, 96.09-2-99"
+  },
+  {
+    "cod_lc116": "14.01",
+    "cod_erp": "67979",
+    "descricao": "SERVIÇO MANUTENÇAO E RECARGAS DE EXTINTORES",
+    "quando_utilizar": "SERVICO DE MANUTENÇAO E RECARGA DE EXTINTORES",
+    "conta_contabil": "1279439",
+    "desc_conta": "MATERIAL DE SEGURANÇA",
+    "impostos": "Não Retém",
+    "cnaes": "33.14-7-19, 33.14-7-20, 33.14-7-21, 33.14-7-22, 33.14-7-99, 33.15-5-00, 33.16-3-01, 33.16-3-02, 33.17-1-01, 33.17-1-02, 33.19-8-00, 43.22-3-02, 43.22-3-03, 43.29-1-03, 43.29-1-04, 43.29-1-05, 45.20-0-01, 45.20-0-03, 45.20-0-04, 45.20-0-05, 45.20-0-07, 45.43-9-00, 47.51-2-02, 61.90-6-99, 74.90-1-02, 95.12-6-00, 95.21-5-00, 95.29-1-01, 95.29-1-03, 95.29-1-04, 95.29-1-05, 95.29-1-06, 95.29-1-99, 96.09-2-99"
+  },
+  {
+    "cod_lc116": "14.01",
+    "cod_erp": "25642",
+    "descricao": "SERVIÇO MANUTENÇAO EQUIPAMENTOS INFORMATICA",
+    "quando_utilizar": "SERVIÇO DE MANUTENÇÃO DE EQUIPAMENTOS DE INFORMATICA, IMPRESSORAS, SCANNER, MONITORES, MOUSES. (SERVIÇO DE CARÁTER ISOLADO) (Não utilizar este código para Manutenção de Software - utilizar códigos do item 1.07)",
+    "conta_contabil": "67958",
+    "desc_conta": "MANUTENÇÃO DE EQUIPAMENTOS",
+    "impostos": "Não Retém",
+    "cnaes": "33.14-7-19, 33.14-7-20, 33.14-7-21, 33.14-7-22, 33.14-7-99, 33.15-5-00, 33.16-3-01, 33.16-3-02, 33.17-1-01, 33.17-1-02, 33.19-8-00, 43.22-3-02, 43.22-3-03, 43.29-1-03, 43.29-1-04, 43.29-1-05, 45.20-0-01, 45.20-0-03, 45.20-0-04, 45.20-0-05, 45.20-0-07, 45.43-9-00, 47.51-2-02, 61.90-6-99, 74.90-1-02, 95.12-6-00, 95.21-5-00, 95.29-1-01, 95.29-1-03, 95.29-1-04, 95.29-1-05, 95.29-1-06, 95.29-1-99, 96.09-2-99"
+  },
+  {
+    "cod_lc116": "14.01",
+    "cod_erp": "84807",
+    "descricao": "SERVIÇO;MANUT;VEIC;CAMINHOES;AERONAVES (UNDS)",
+    "quando_utilizar": "MANUTENÇÃO CORRETIVA DE VEICULOS DA EMPRESA - CARATER ISOLADO - UM MERO CONSERTO DE UM BEM DEFEITUOSO. EX. TROCA DE OLEO, TROCA DE PNEUS, ALINHAMENTO, BALANCEAMENTO, ETC. (Não Retém INSS. - Utilizar este quando NÃO for no local da contratante)",
+    "conta_contabil": "67989",
+    "desc_conta": "DESPESAS COM VEÍCULOS/MANUTENÇÃO",
+    "impostos": "Não Retém",
+    "cnaes": "33.14-7-19, 33.14-7-20, 33.14-7-21, 33.14-7-22, 33.14-7-99, 33.15-5-00, 33.16-3-01, 33.16-3-02, 33.17-1-01, 33.17-1-02, 33.19-8-00, 43.22-3-02, 43.22-3-03, 43.29-1-03, 43.29-1-04, 43.29-1-05, 45.20-0-01, 45.20-0-03, 45.20-0-04, 45.20-0-05, 45.20-0-07, 45.43-9-00, 47.51-2-02, 61.90-6-99, 74.90-1-02, 95.12-6-00, 95.21-5-00, 95.29-1-01, 95.29-1-03, 95.29-1-04, 95.29-1-05, 95.29-1-06, 95.29-1-99, 96.09-2-99"
+  },
+  {
+    "cod_lc116": "14.01",
+    "cod_erp": "100350",
+    "descricao": "SERVIÇO;MANUT;VEIC;CAMINHOES;AERONAVES E TRATORES (P/CONTR)",
+    "quando_utilizar": "MANUTENÇÃO PREVENTIVA DE VEICULOS DA EMPRESA - CARATER PERIÓDICO - PARA EVITAR O MAL FUNCIONAMENTO DO VEICULO. (Retém IR, PCC. Retém INSS. Utilizar este quando for no local da contratante)",
+    "conta_contabil": "67989",
+    "desc_conta": "DESPESAS COM VEÍCULOS/MANUTENÇÃO",
+    "impostos": "Retém IR, PCC e INSS",
+    "cnaes": "33.14-7-19, 33.14-7-20, 33.14-7-21, 33.14-7-22, 33.14-7-99, 33.15-5-00, 33.16-3-01, 33.16-3-02, 33.17-1-01, 33.17-1-02, 33.19-8-00, 43.22-3-02, 43.22-3-03, 43.29-1-03, 43.29-1-04, 43.29-1-05, 45.20-0-01, 45.20-0-03, 45.20-0-04, 45.20-0-05, 45.20-0-07, 45.43-9-00, 47.51-2-02, 61.90-6-99, 74.90-1-02, 95.12-6-00, 95.21-5-00, 95.29-1-01, 95.29-1-03, 95.29-1-04, 95.29-1-05, 95.29-1-06, 95.29-1-99, 96.09-2-99"
+  },
+  {
+    "cod_lc116": "14.01",
+    "cod_erp": "655330",
+    "descricao": "SERVIÇO;MANUTENÇAO PREVENTIVA/REVISAO;AUTOMOVEL",
+    "quando_utilizar": "SERVICO DE MANUTENÇAO PREVENTIVA / REVISAO DE VEICULOS; DESPESA COM MANUTENCAO DE VEICULOS DA EMPRESA; TROCA DE OLEO; ALINHAMENTO; BALANCEAMENTO E ETC.",
+    "conta_contabil": "67989",
+    "desc_conta": "DESPESAS COM VEÍCULOS/MANUTENÇÃO",
+    "impostos": "Retém PCC",
+    "cnaes": "33.14-7-19, 33.14-7-20, 33.14-7-21, 33.14-7-22, 33.14-7-99, 33.15-5-00, 33.16-3-01, 33.16-3-02, 33.17-1-01, 33.17-1-02, 33.19-8-00, 43.22-3-02, 43.22-3-03, 43.29-1-03, 43.29-1-04, 43.29-1-05, 45.20-0-01, 45.20-0-03, 45.20-0-04, 45.20-0-05, 45.20-0-07, 45.43-9-00, 47.51-2-02, 61.90-6-99, 74.90-1-02, 95.12-6-00, 95.21-5-00, 95.29-1-01, 95.29-1-03, 95.29-1-04, 95.29-1-05, 95.29-1-06, 95.29-1-99, 96.09-2-99"
+  },
+  {
+    "cod_lc116": "14.01",
+    "cod_erp": "84636",
+    "descricao": "SERVIÇO MANUTENÇAO PREDITIVA",
+    "quando_utilizar": "SERVIÇO DE MANUTENÇAO PREDITIVA (Monitorar, acompanhar ou inspecionar os equipamentos com análises de ultrassom, vibrações e inspeção visual para prevenir possíveis interrupções ou falhas. Diferente da \"Manutenção Preventiva\" que efetua a troca de peças de forma periódica).",
+    "conta_contabil": "67958",
+    "desc_conta": "MANUTENÇÃO DE EQUIPAMENTOS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "33.14-7-19, 33.14-7-20, 33.14-7-21, 33.14-7-22, 33.14-7-99, 33.15-5-00, 33.16-3-01, 33.16-3-02, 33.17-1-01, 33.17-1-02, 33.19-8-00, 43.22-3-02, 43.22-3-03, 43.29-1-03, 43.29-1-04, 43.29-1-05, 45.20-0-01, 45.20-0-03, 45.20-0-04, 45.20-0-05, 45.20-0-07, 45.43-9-00, 47.51-2-02, 61.90-6-99, 74.90-1-02, 95.12-6-00, 95.21-5-00, 95.29-1-01, 95.29-1-03, 95.29-1-04, 95.29-1-05, 95.29-1-06, 95.29-1-99, 96.09-2-99"
+  },
+  {
+    "cod_lc116": "14.01",
+    "cod_erp": "34215",
+    "descricao": "SERVIÇO ANALISE EM MAQUINAS E EQUIPAMENTOS",
+    "quando_utilizar": "MANUTENÇÃO COM CONTRATO PERMANENTE",
+    "conta_contabil": "1279438",
+    "desc_conta": "MANUTENÇÃO INDUSTRIAL - SERVIÇOS TEMPORÁRIO",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "33.14-7-19, 33.14-7-20, 33.14-7-21, 33.14-7-22, 33.14-7-99, 33.15-5-00, 33.16-3-01, 33.16-3-02, 33.17-1-01, 33.17-1-02, 33.19-8-00, 43.22-3-02, 43.22-3-03, 43.29-1-03, 43.29-1-04, 43.29-1-05, 45.20-0-01, 45.20-0-03, 45.20-0-04, 45.20-0-05, 45.20-0-07, 45.43-9-00, 47.51-2-02, 61.90-6-99, 74.90-1-02, 95.12-6-00, 95.21-5-00, 95.29-1-01, 95.29-1-03, 95.29-1-04, 95.29-1-05, 95.29-1-06, 95.29-1-99, 96.09-2-99"
+  },
+  {
+    "cod_lc116": "14.01",
+    "cod_erp": "637054",
+    "descricao": "SERVIÇO;ASSES TECNICA;EXT DE GARANTIA/SWITCH",
+    "quando_utilizar": "ÁREA TI - Garantia de assessoria tecnica de equipamento de recebimento e transmissão de sinais de rede",
+    "conta_contabil": "67958",
+    "desc_conta": "MANUTENÇÃO DE EQUIPAMENTOS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "33.14-7-19, 33.14-7-20, 33.14-7-21, 33.14-7-22, 33.14-7-99, 33.15-5-00, 33.16-3-01, 33.16-3-02, 33.17-1-01, 33.17-1-02, 33.19-8-00, 43.22-3-02, 43.22-3-03, 43.29-1-03, 43.29-1-04, 43.29-1-05, 45.20-0-01, 45.20-0-03, 45.20-0-04, 45.20-0-05, 45.20-0-07, 45.43-9-00, 47.51-2-02, 61.90-6-99, 74.90-1-02, 95.12-6-00, 95.21-5-00, 95.29-1-01, 95.29-1-03, 95.29-1-04, 95.29-1-05, 95.29-1-06, 95.29-1-99, 96.09-2-99"
+  },
+  {
+    "cod_lc116": "14.01",
+    "cod_erp": "957861",
+    "descricao": "SERVIÇO DE TINTURARIA E LAVANDERIA ITEM 14.01",
+    "quando_utilizar": "SERVIÇO;LIMPEZA INDUSTRIAL/ADMINISTRATIVA;GASTOS COM EMPRESAS CONTRATADAS PARA A LIMPEZA E HIGIENIZAÇÃO DE ÁREAS INTERNAS DO COMPLEXO",
+    "conta_contabil": "252",
+    "desc_conta": "CONTRATOS DE LIMPEZA INDUSTRIAL/ADMINISTRATIVA",
+    "impostos": "Não Retém",
+    "cnaes": "33.14-7-19, 33.14-7-20, 33.14-7-21, 33.14-7-22, 33.14-7-99, 33.15-5-00, 33.16-3-01, 33.16-3-02, 33.17-1-01, 33.17-1-02, 33.19-8-00, 43.22-3-02, 43.22-3-03, 43.29-1-03, 43.29-1-04, 43.29-1-05, 45.20-0-01, 45.20-0-03, 45.20-0-04, 45.20-0-05, 45.20-0-07, 45.43-9-00, 47.51-2-02, 61.90-6-99, 74.90-1-02, 95.12-6-00, 95.21-5-00, 95.29-1-01, 95.29-1-03, 95.29-1-04, 95.29-1-05, 95.29-1-06, 95.29-1-99, 96.09-2-99"
+  },
+  {
+    "cod_lc116": "14.02",
+    "cod_erp": "194869",
+    "descricao": "SERVIÇO;ASSIST TECNICA;MAQUINAS E EQUIPAMENTOS",
+    "quando_utilizar": "SERVICO DE ASSISTENCIA TECNICA DE MAQUINAS E EQUIPAMENTOS",
+    "conta_contabil": "67958",
+    "desc_conta": "MANUTENÇÃO DE EQUIPAMENTOS",
+    "impostos": "Não Retém",
+    "cnaes": "95.11-8-00, 95.12-6-00"
+  },
+  {
+    "cod_lc116": "14.04",
+    "cod_erp": "943114",
+    "descricao": "SERVIÇO RECAUCHUTAGEM,RECAP PNEU P/ CAMINHOES ITEM 14.04",
+    "quando_utilizar": "SERVIÇO;DESPESA;MANUTENCAO;TODAS AS DESPESAS COM MANUTENÇÃO DE VEICULOS DA EMPRESA EX. TROCA DE OLEO, TROCA DE PNEUS, ALINHAMENTO, BALANCEAMENTO,",
+    "conta_contabil": "67989",
+    "desc_conta": "DESPESAS COM VEÍCULOS/MANUTENÇÃO",
+    "impostos": "Não Retém",
+    "cnaes": "13.40-5-01, 22.12-9-00, 23.91-5-01, 23.91-5-02, 23.91-5-03, 25.39-0-01, 25.39-0-02, 45.20-0-06"
+  },
+  {
+    "cod_lc116": "14.05",
+    "cod_erp": "30707",
+    "descricao": "SERVIÇO PINTURA MAQUINAS E EQUIPAMENTOS",
+    "quando_utilizar": "SERVIÇO DE PINTURA DE MAQUINAS E EQUIPAMENTOS",
+    "conta_contabil": "67958",
+    "desc_conta": "MANUTENÇÃO DE EQUIPAMENTOS",
+    "impostos": "Não Retém",
+    "cnaes": "25.99-3-02, 27.22-8-02, 32.50-7-09, 33.21-0-00, 33.29-5-99, 43.22-3-03, 45.20-0-02, 45.20-0-05, 82.92-0-00, 90.02-7-02, 95.29-1-05, 96.09-2-99"
+  },
+  {
+    "cod_lc116": "14.05",
+    "cod_erp": "831128",
+    "descricao": "SERVIÇO;RESTAURACAO E RECONDICIONAMENTO - ITEM 14.05; SERVIÇO MANUTENÇAO MOVEIS E UTENSILIOS",
+    "quando_utilizar": "SERVIÇO MANUTENÇAO MOVEIS E UTENSILIOS; CORTE E DOBRA DE METAIS; REPARAÇÃO DE ARTIGOS DO MOBILIÁRIO",
+    "conta_contabil": "67958",
+    "desc_conta": "MANUTENÇÃO DE EQUIPAMENTOS",
+    "impostos": "Não Retém",
+    "cnaes": "25.99-3-02, 27.22-8-02, 32.50-7-09, 33.21-0-00, 33.29-5-99, 43.22-3-03, 45.20-0-02, 45.20-0-05, 82.92-0-00, 90.02-7-02, 95.29-1-05, 96.09-2-99"
+  },
+  {
+    "cod_lc116": "14.05",
+    "cod_erp": "72205",
+    "descricao": "SERVIÇO;GERAL;EMBALAGEM;MATERIAIS ACONDICION ACOMPANHAM PROD",
+    "quando_utilizar": "SERVICO GERAL DE EMBALAGEM; DESPESA COM MATERIAIS DE ACONDICIONAMENTO QUE ACOMPANHAM PRODUTO COMO CAIXAS, PLASTICOS, FITAS, ETIQUETAS, TESTEIRAS, PALLETES, MADEIRA, CARIMBOS E FRETE DE EMBALAGEM P/USO NA FABRICA",
+    "conta_contabil": "214",
+    "desc_conta": "EMBALAGEM",
+    "impostos": "Não Retém",
+    "cnaes": "25.99-3-02, 27.22-8-02, 32.50-7-09, 33.21-0-00, 33.29-5-99, 43.22-3-03, 45.20-0-02, 45.20-0-05, 82.92-0-00, 90.02-7-02, 95.29-1-05, 96.09-2-99"
+  },
+  {
+    "cod_lc116": "14.05",
+    "cod_erp": "68963",
+    "descricao": "SERVIÇO GALVANIZAÇAO DE PEÇAS E EQUIPAMENTOS",
+    "quando_utilizar": "SERVIÇO DE APLICAÇÃO DE CAMADA PROTETORA NO AÇO DE EQUIPAMENTO INDUSTRIAL",
+    "conta_contabil": "67958",
+    "desc_conta": "MANUTENÇÃO DE EQUIPAMENTOS",
+    "impostos": "Não Retém",
+    "cnaes": "25.99-3-02, 27.22-8-02, 32.50-7-09, 33.21-0-00, 33.29-5-99, 43.22-3-03, 45.20-0-02, 45.20-0-05, 82.92-0-00, 90.02-7-02, 95.29-1-05, 96.09-2-99"
+  },
+  {
+    "cod_lc116": "14.06",
+    "cod_erp": "68763",
+    "descricao": "SERVIÇO MONTAGEM MECANICA",
+    "quando_utilizar": "MANUTENÇÃO EM CARATER ISOLADO - SEM CONTRATO",
+    "conta_contabil": "1279438",
+    "desc_conta": "MANUTENÇÃO INDUSTRIAL - SERVIÇOS TEMPORÁRIO",
+    "impostos": "Não Retém",
+    "cnaes": "43.29-1-02, 43.29-1-04, 61.90-6-99"
+  },
+  {
+    "cod_lc116": "14.06",
+    "cod_erp": "84461",
+    "descricao": "SERVIÇO;MONTAGEM E/OU DESMONTAGEM MECANICA;CONTINUO",
+    "quando_utilizar": "MANUTENÇÃO EM CARATER CONTÍNUO - COM CONTRATO",
+    "conta_contabil": "67958",
+    "desc_conta": "MANUTENÇÃO DE EQUIPAMENTOS",
+    "impostos": "Retém INSS",
+    "cnaes": "43.29-1-02, 43.29-1-04, 61.90-6-99"
+  },
+  {
+    "cod_lc116": "14.06",
+    "cod_erp": "215045",
+    "descricao": "SERVIÇO;INST;MAQUINAS E EQUIPAMENTOS",
+    "quando_utilizar": "INSTALAÇÃO DE MAQUINAS E EQUIPAMENTOS",
+    "conta_contabil": "67958",
+    "desc_conta": "MANUTENÇÃO DE EQUIPAMENTOS",
+    "impostos": "Não Retém",
+    "cnaes": "43.29-1-02, 43.29-1-04, 61.90-6-99"
+  },
+  {
+    "cod_lc116": "14.08",
+    "cod_erp": "68131",
+    "descricao": "SERVIÇO ENCADERNAÇAO/COPIAS/PLOTAGEM/PLASTIFICAÇAO",
+    "quando_utilizar": "SERVIÇO DE IMPRESSOS E ENCARDENAÇÃO DE MATERIAIS DE ESCRITÓRIO E PAPELARIA, FOTOCÓPIAS: EXEMPLO IMPRESSOS E ENCARDENAÇÃO DE LIVROS FISCAIS.",
+    "conta_contabil": "256",
+    "desc_conta": "MATERIAL DE EXPEDIENTE",
+    "impostos": "Não Retém",
+    "cnaes": "13.40-5-99, 14.11-8-02, 14.12-6-02, 18.22-9-99"
+  },
+  {
+    "cod_lc116": "14.09",
+    "cod_erp": "656783",
+    "descricao": "SERVIÇO;ALFAIATARIA;COSTURA/BORDADO",
+    "quando_utilizar": "SERVICO;ALFAIATARIA;COSTURA/BORDADO;TODOS OS SERVIÇOS DE TERCEIROS PESSOA JURIDICA CONTRATADOS;QUE NAO TENHAM CONTA ESPECIFICA",
+    "conta_contabil": "157835",
+    "desc_conta": "SERVIÇOS DE TERCEIROS",
+    "impostos": "Não Retém",
+    "cnaes": "13.40-5-02, 14.12-6-03, 14.13-4-01, 14.13-4-02, 14.13-4-03, 15.31-9-02, 95.29-1-99"
+  },
+  {
+    "cod_lc116": "14.13",
+    "cod_erp": "198903",
+    "descricao": "SERVIÇO;MARCENARIA/CARPINTARIA;CONFECÇAO MOVEIS",
+    "quando_utilizar": "SERVIÇO;MARCENARIA/CARPINTARIA;CONFECÇAO DE MOVEIS;DESP C/ MOVEIS E UTENSILIOS;",
+    "conta_contabil": "157835",
+    "desc_conta": "SERVIÇOS DE TERCEIROS",
+    "impostos": "Não Retém",
+    "cnaes": "25.12-8-00, 25.42-0-00, 25.99-3-01, 33.29-5-01, 43.30-4-02"
+  },
+  {
+    "cod_lc116": "14.14",
+    "cod_erp": "1154085",
+    "descricao": "SERVIÇO;SERVIÇO DE GUINCHO GUINDASTE E IÇAMENTO;ITEM 14.14",
+    "quando_utilizar": "SERVIÇO;GUINCHO, GUINDASTE E IÇAMENTO;MANUTENÇÃO DE EQUIPAMENTOS;TODAS AS DESPESAS (INCLUSIVE O FRETE) COM;PALLETES DE MADEIRA,QUADROS DE PAREDE, PEÇAS, SERVIÇOS,FRETES P/ CONSERTO, REFORMAS E MANUTENÇÃO DE MÁQUINAS E EQUIPAMENTOS,;CONFECÇÃO, CONSERTO E LAVAGENS DE BOLSAS DO VESTIÁRIOS, MANUTENÇÃO DO PABX",
+    "conta_contabil": "67958",
+    "desc_conta": "MANUTENÇÃO DE EQUIPAMENTOS",
+    "impostos": "Retém INSS",
+    "cnaes": "52.29-0-02, 64.21-2-00, 64.22-1-00, 64.23-9-00, 64.24-7-01, 64.24-7-02, 64.24-7-03, 64.24-7-04, 64.31-0-00, 64.32-8-00"
+  },
+  {
+    "cod_lc116": "15.06",
+    "cod_erp": "68072",
+    "descricao": "SERVIÇO LICENCIAMENTO/IPVA/DETRAN",
+    "quando_utilizar": "LICENCIAMENTOS ANUAIS, SEGURO DPVAT E IPVA DE VEÍCULOS PERTENCENTES À EMPRESA, INCLUINDO CAMINHÕES E ÔNIBUS UTILIZADOS EM SERVIÇOS GERAIS.",
+    "conta_contabil": "67990",
+    "desc_conta": "LICENCIAMENTOS/IPVA",
+    "impostos": "Não Retém",
+    "cnaes": "64.21-2-00, 64.22-1-00, 64.23-9-00, 64.24-7-01, 64.24-7-03, 64.24-7-04, 64.31-0-00"
+  },
+  {
+    "cod_lc116": "16.01",
+    "cod_erp": "699034",
+    "descricao": "SERVIÇO;TRANSPORTE;FUNCIONARIO PRODUÇAO",
+    "quando_utilizar": "SERVICO DE TRANSPORTE DE FUNCIONARIO PRODUÇAO; DESPESAS COM ONIBUS PROPRIO OU CONTRATAÇAO DE ONIBUS TERCEIRIZADO PARA O TRANSPORTE COLETIVO DIARIO DE FUNCIONARIOS",
+    "conta_contabil": "67975",
+    "desc_conta": "TRANSPORTE CONTRATADO/PRÓPRIO",
+    "impostos": "Retém INSS",
+    "cnaes": "49.12-4-02, 49.12-4-03, 49.21-3-01, 49.23-0-01, 49.23-0-02, 49.24-8-00, 49.29-9-01, 49.29-9-02, 49.30-2-01, 49.30-2-03"
+  },
+  {
+    "cod_lc116": "16.01",
+    "cod_erp": "69009",
+    "descricao": "SERVIÇO TRANSPORTE FUNCIONARIOS",
+    "quando_utilizar": "DESPESAS COM ÔNIBUS PRÓPRIO OU CONTRATAÇÃO DE ÔNIBUS TERCEIRIZADO PARA O TRANSPORTE COLETIVO DIÁRIO DE FUNCIONÁRIOS.",
+    "conta_contabil": "67975",
+    "desc_conta": "TRANSPORTE CONTRATADO/PRÓPRIO",
+    "impostos": "Retém INSS",
+    "cnaes": "49.12-4-02, 49.12-4-03, 49.21-3-01, 49.23-0-01, 49.23-0-02, 49.24-8-00, 49.29-9-01, 49.29-9-02, 49.30-2-01, 49.30-2-03"
+  },
+  {
+    "cod_lc116": "16.02",
+    "cod_erp": "641117",
+    "descricao": "SERVIÇO;FRETE;ENTREGA PONTO A PONTO",
+    "quando_utilizar": "OPERADOR LOGÍSTICO, COLETA AMOSTRA DE CONSUMIDORES PARA ANÁLISE E ENVIA PRODUTOS DE REPOSIÇÃO PARA CONSUMIDORES.",
+    "conta_contabil": "67985",
+    "desc_conta": "FRETES DE MATERIAIS",
+    "impostos": "Não Retém",
+    "cnaes": "01.62-8-99, 03.11-6-04, 03.12-4-04, 03.21-3-05, 03.22-1-07, 49.30-2-04, 49.40-0-00, 49.50-7-00, 50.21-1-01, 50.22-0-01, 50.91-2-01, 50.99-8-01, 51.12-9-99, 52.29-0-02, 63.99-2-00"
+  },
+  {
+    "cod_lc116": "16.02",
+    "cod_erp": "79908",
+    "descricao": "SERVIÇO FRETE COM ANALISE LABORATORIAL - CONTROLE QUALIDADE",
+    "quando_utilizar": "SERVIÇO DE FRETE COM ANALISE LABORATORIAL - CONTROLE QUALIDADE // FRETES DE REMESSAS DE EQUIPAMENTOS, MATERIAIS ENTRE AS UNIDADES, PEÇAS E ANALISES LABORATORIAIS.",
+    "conta_contabil": "67985",
+    "desc_conta": "FRETES DE MATERIAIS",
+    "impostos": "Não Retém",
+    "cnaes": "01.62-8-99, 03.11-6-04, 03.12-4-04, 03.21-3-05, 03.22-1-07, 49.30-2-04, 49.40-0-00, 49.50-7-00, 50.21-1-01, 50.22-0-01, 50.91-2-01, 50.99-8-01, 51.12-9-99, 52.29-0-02, 63.99-2-00"
+  },
+  {
+    "cod_lc116": "16.02",
+    "cod_erp": "845567",
+    "descricao": "SERVIÇO FRETES C/MAT PROMOCIONAL/MERCHANDISING - ITEM 16.02",
+    "quando_utilizar": "FRETE COM MATERIAL PROMOCIONAL/MERCHANDISING; TRANPORTE INTRAMUNICIPAL (Mesmo municipio origem e destino) DE MATERIAL PUBLICITARIO E NOSSOS PRODUTOS PARA CLIENTES.",
+    "conta_contabil": "20032",
+    "desc_conta": "MATERIAL PROMOCIONAL/MERCHANDISING",
+    "impostos": "Não Retém",
+    "cnaes": "01.62-8-99, 03.11-6-04, 03.12-4-04, 03.21-3-05, 03.22-1-07, 49.30-2-04, 49.40-0-00, 49.50-7-00, 50.21-1-01, 50.22-0-01, 50.91-2-01, 50.99-8-01, 51.12-9-99, 52.29-0-02, 63.99-2-00"
+  },
+  {
+    "cod_lc116": "16.02",
+    "cod_erp": "835955",
+    "descricao": "SERVIÇO;FRETE;MATERIAIS DIVERSOS/COLIGADAS",
+    "quando_utilizar": "SERVIÇO FRETE DE MATERIAIS DIVERSOS / COLIGADAS; TODOS OS GASTOS COM FRETES DE REMESSAS DE EQUIPAMENTOS, MATERIAIS ENTRE AS UNIDADES, PEÇAS E ANALISES",
+    "conta_contabil": "1651280",
+    "desc_conta": "FRETES SOBRE TRANSFERENCIA DE MERCADORIAS",
+    "impostos": "Não Retém",
+    "cnaes": "01.62-8-99, 03.11-6-04, 03.12-4-04, 03.21-3-05, 03.22-1-07, 49.30-2-04, 49.40-0-00, 49.50-7-00, 50.21-1-01, 50.22-0-01, 50.91-2-01, 50.99-8-01, 51.12-9-99, 52.29-0-02, 63.99-2-00"
+  },
+  {
+    "cod_lc116": "16.02",
+    "cod_erp": "89659",
+    "descricao": "SERVIÇO LOCAÇAO VANS/ONIBUS TRANSP FUNCIONARIOS",
+    "quando_utilizar": "SERVIÇO DE LOCAÇAO DE VANS / ONIBUS TRANSPORTE DE FUNCIONARIOS - CONTRATADO OU PRÓPRIO",
+    "conta_contabil": "67975",
+    "desc_conta": "TRANSPORTE CONTRATADO/PRÓPRIO",
+    "impostos": "Não Retém",
+    "cnaes": "01.62-8-99, 03.11-6-04, 03.12-4-04, 03.21-3-05, 03.22-1-07, 49.30-2-04, 49.40-0-00, 49.50-7-00, 50.21-1-01, 50.22-0-01, 50.91-2-01, 50.99-8-01, 51.12-9-99, 52.29-0-02, 63.99-2-00"
+  },
+  {
+    "cod_lc116": "16.02",
+    "cod_erp": "84570",
+    "descricao": "SERVIÇO COM TAXI - CONTINUO",
+    "quando_utilizar": "SERVIÇO COM TAXI - CONTINUO",
+    "conta_contabil": "67970",
+    "desc_conta": "DESPESAS COM PASSAGENS DE ÔNIBUS E PAGAMENTO DE TÁXIS",
+    "impostos": "Retém INSS",
+    "cnaes": "01.62-8-99, 03.11-6-04, 03.12-4-04, 03.21-3-05, 03.22-1-07, 49.30-2-04, 49.40-0-00, 49.50-7-00, 50.21-1-01, 50.22-0-01, 50.91-2-01, 50.99-8-01, 51.12-9-99, 52.29-0-02, 63.99-2-00"
+  },
+  {
+    "cod_lc116": "16.02",
+    "cod_erp": "968410",
+    "descricao": "SERVIÇO; FRETE DE REMESSA E RETORNO DE ARMAZEM ITEM 16.02",
+    "quando_utilizar": "SERVIÇO;FRETE;P/ FRETE DE REMESSA E RETORNO DE ARMAZEM;TODAS AS DESPESAS EFETUADAS C/ FRETE SOBRE REMESSA E RETORNO DE ARMAZENAGEM",
+    "conta_contabil": "1782092",
+    "desc_conta": "FRETE S/REMESSA E RETORNO DE ARMAZENAGEM - MI",
+    "impostos": "Não Retém",
+    "cnaes": "01.62-8-99, 03.11-6-04, 03.12-4-04, 03.21-3-05, 03.22-1-07, 49.30-2-04, 49.40-0-00, 49.50-7-00, 50.21-1-01, 50.22-0-01, 50.91-2-01, 50.99-8-01, 51.12-9-99, 52.29-0-02, 63.99-2-00"
+  },
+  {
+    "cod_lc116": "17.01",
+    "cod_erp": "69455",
+    "descricao": "SERVIÇO CONSULTA INFORMAÇOES CADASTRAIS",
+    "quando_utilizar": "GASTOS COM AUDITORES, CONSULTORES OU EMPRESAS DE AUDITORIA OU CONSULTORIA CONTRATADOS PARA REALIZAÇÃO DE TRABALHOS NA UNIDADE E TAMBEM GV - EMPRESA QUE CONSULTA ANTECEDENTES CRIMINAIS DOS FUNCIONARIOS.",
+    "conta_contabil": "253",
+    "desc_conta": "AUDITORIAS/CONSULTORIAS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "52.29-0-01, 58.11-5-00, 58.12-3-00, 58.12-3-01, 58.12-3-02, 58.13-1-00, 58.19-1-00, 69.20-6-02, 70.20-4-00, 73.19-0-04, 73.20-3-00, 74.90-1-03, 74.90-1-99, 82.20-2-00, 82.99-7-01, 94.30-8-00, 96.09-2-99"
+  },
+  {
+    "cod_lc116": "17.01",
+    "cod_erp": "99431",
+    "descricao": "SERVIÇO CONSULTORIA C/ MAT PROMOCIONAL/MERCHANDISING",
+    "quando_utilizar": "SERVIÇO CONSULTORIA COM MAT PROMOCIONAL / MERCHANDISING",
+    "conta_contabil": "20032",
+    "desc_conta": "MATERIAL PROMOCIONAL/MERCHANDISING",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "52.29-0-01, 58.11-5-00, 58.12-3-00, 58.12-3-01, 58.12-3-02, 58.13-1-00, 58.19-1-00, 69.20-6-02, 70.20-4-00, 73.19-0-04, 73.20-3-00, 74.90-1-03, 74.90-1-99, 82.20-2-00, 82.99-7-01, 94.30-8-00, 96.09-2-99"
+  },
+  {
+    "cod_lc116": "17.01",
+    "cod_erp": "103071",
+    "descricao": "SERVIÇO CONSULTORIA P/ CONTRATOS DE FINANCIAMENTO",
+    "quando_utilizar": "SERVIÇO DE CONSULTORIA PARA CONTRATOS DE FINANCIAMENTO",
+    "conta_contabil": "100997",
+    "desc_conta": "CUSTO DE CONTRATOS DE FINANCIAMENTO",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "52.29-0-01, 58.11-5-00, 58.12-3-00, 58.12-3-01, 58.12-3-02, 58.13-1-00, 58.19-1-00, 69.20-6-02, 70.20-4-00, 73.19-0-04, 73.20-3-00, 74.90-1-03, 74.90-1-99, 82.20-2-00, 82.99-7-01, 94.30-8-00, 96.09-2-99"
+  },
+  {
+    "cod_lc116": "17.01",
+    "cod_erp": "99627",
+    "descricao": "SERVIÇO CONSULTORIA C/ PROPAGANDA E PUBLICIDADE",
+    "quando_utilizar": "SERVIÇO CONSULTORIA COM PROPAGANDA E PUBLICIDADE",
+    "conta_contabil": "20031",
+    "desc_conta": "PROPAGANDA E PUBLICIDADE (DESPESAS COM MÍDIA, DESDE A PRODUÇÃO ATÉ A VEICULAÇÃO EM JORNAIS, REVISTAS, RÁDIO)",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "52.29-0-01, 58.11-5-00, 58.12-3-00, 58.12-3-01, 58.12-3-02, 58.13-1-00, 58.19-1-00, 69.20-6-02, 70.20-4-00, 73.19-0-04, 73.20-3-00, 74.90-1-03, 74.90-1-99, 82.20-2-00, 82.99-7-01, 94.30-8-00, 96.09-2-99"
+  },
+  {
+    "cod_lc116": "17.01",
+    "cod_erp": "655547",
+    "descricao": "SERV;CONSULTORIA;TRADE MARKETING",
+    "quando_utilizar": "GASTOS COM EMPRESAS CONTRATADAS PARA PRESTAÇÃO DE SERVIÇOS DE CAMPANHAS PROMOCIONAIS DE TRADE MARKETING COM FOCO NO AUMENTO DE VENDAS",
+    "conta_contabil": "1279543",
+    "desc_conta": "AGÊNCIAS E TERCEIROS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "52.29-0-01, 58.11-5-00, 58.12-3-00, 58.12-3-01, 58.12-3-02, 58.13-1-00, 58.19-1-00, 69.20-6-02, 70.20-4-00, 73.19-0-04, 73.20-3-00, 74.90-1-03, 74.90-1-99, 82.20-2-00, 82.99-7-01, 94.30-8-00, 96.09-2-99"
+  },
+  {
+    "cod_lc116": "17.01",
+    "cod_erp": "92603",
+    "descricao": "SERVIÇO CONSULTORIA DE MARKETING - INSTITUCIONAL",
+    "quando_utilizar": "NESTA CONTA DEVERÃO SER ALOCADAS DESPESAS REFERENTES A SERVIÇOS DE CONSULTORIA PJ (DIRETORIA)",
+    "conta_contabil": "1306799",
+    "desc_conta": "CONSULTORIAS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "52.29-0-01, 58.11-5-00, 58.12-3-00, 58.12-3-01, 58.12-3-02, 58.13-1-00, 58.19-1-00, 69.20-6-02, 70.20-4-00, 73.19-0-04, 73.20-3-00, 74.90-1-03, 74.90-1-99, 82.20-2-00, 82.99-7-01, 94.30-8-00, 96.09-2-99"
+  },
+  {
+    "cod_lc116": "17.01",
+    "cod_erp": "79338",
+    "descricao": "SERVIÇO CONSULTORIA",
+    "quando_utilizar": "GASTOS COM AUDITORES, CONSULTORES OU EMPRESAS DE AUDITORIA OU CONSULTORIA CONTRATADOS PARA REALIZAÇÃO DE TRABALHOS NA UNIDADE E TAMBEM GV - EMPRESA QUE CONSULTA ANTECEDENTES CRIMINAIS DOS FUNCIONARIOS.",
+    "conta_contabil": "253",
+    "desc_conta": "AUDITORIAS/CONSULTORIAS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "52.29-0-01, 58.11-5-00, 58.12-3-00, 58.12-3-01, 58.12-3-02, 58.13-1-00, 58.19-1-00, 69.20-6-02, 70.20-4-00, 73.19-0-04, 73.20-3-00, 74.90-1-03, 74.90-1-99, 82.20-2-00, 82.99-7-01, 94.30-8-00, 96.09-2-99"
+  },
+  {
+    "cod_lc116": "17.01",
+    "cod_erp": "77351",
+    "descricao": "SERVIÇO CONSULTORIA CALCULOS PROCESSUAIS TRABALHISTAS",
+    "quando_utilizar": "SERVIÇO CONSULTORIA CALCULOS PROCESSUAIS TRABALHISTAS",
+    "conta_contabil": "253",
+    "desc_conta": "AUDITORIAS/CONSULTORIAS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "52.29-0-01, 58.11-5-00, 58.12-3-00, 58.12-3-01, 58.12-3-02, 58.13-1-00, 58.19-1-00, 69.20-6-02, 70.20-4-00, 73.19-0-04, 73.20-3-00, 74.90-1-03, 74.90-1-99, 82.20-2-00, 82.99-7-01, 94.30-8-00, 96.09-2-99"
+  },
+  {
+    "cod_lc116": "17.01",
+    "cod_erp": "971419",
+    "descricao": "SERVIÇO;SERV DE PESQ COLETE COMP DE QUALQ NATUR ITEM 17.01",
+    "quando_utilizar": "SERVIÇO;DE PESQUISA, COLETA E COMPILAÇÃO;QUALQUER NATUREZA;",
+    "conta_contabil": "20030",
+    "desc_conta": "PESQUISAS DE MERCADO",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "52.29-0-01, 58.11-5-00, 58.12-3-00, 58.12-3-01, 58.12-3-02, 58.13-1-00, 58.19-1-00, 69.20-6-02, 70.20-4-00, 73.19-0-04, 73.20-3-00, 74.90-1-03, 74.90-1-99, 82.20-2-00, 82.99-7-01, 94.30-8-00, 96.09-2-99"
+  },
+  {
+    "cod_lc116": "17.02",
+    "cod_erp": "88033",
+    "descricao": "SERVIÇO TECNICO ADMINISTRATIVO CORPORATIVO ADM",
+    "quando_utilizar": "CONTRATAÇÃO DE SERVIÇOS DE PREPARAÇÃO DE DOCUMENTO DE APOIO ADMINISTRATIVO, DE SUPORTE E APOIO TÉCNICO ADMINISTRATIVO RELACIONADOS À TRADUÇÃO, INTERPRETAÇÃO; DIGITAÇÃO; EDIÇÃO DE LIVROS, JORNAIS, REVISTAS; ; ELABORAÇÃO DE DOCUMENTOS TÉCNICOS.",
+    "conta_contabil": "155106",
+    "desc_conta": "REPASSE CORPORATIVO ADM.CONTROLE",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "58.21-2-00, 58.22-1-00, 58.23-9-00, 58.29-8-00, 74.90-1-01, 74.90-1-99, 82.11-3-00, 82.19-9-99, 82.99-7-99"
+  },
+  {
+    "cod_lc116": "17.02",
+    "cod_erp": "105133",
+    "descricao": "SERVIÇO DE DIGITAÇAO DE DOCUMENTOS",
+    "quando_utilizar": "CONTRATAÇÃO DE SERVIÇOS DE PREPARAÇÃO DE DOCUMENTO DE APOIO ADMINISTRATIVO, DE SUPORTE E APOIO TÉCNICO ADMINISTRATIVO RELACIONADOS DIGITAÇÃO DE DOCUMENTOS COM CESSÃO DE MÃO DE OBRA",
+    "conta_contabil": "253",
+    "desc_conta": "AUDITORIAS/CONSULTORIAS",
+    "impostos": "Retém INSS",
+    "cnaes": "58.21-2-00, 58.22-1-00, 58.23-9-00, 58.29-8-00, 74.90-1-01, 74.90-1-99, 82.11-3-00, 82.19-9-99, 82.99-7-99"
+  },
+  {
+    "cod_lc116": "17.02",
+    "cod_erp": "84443",
+    "descricao": "SERVIÇO TRADUÇAO/INTERPRETAÇAO COMERCIAL",
+    "quando_utilizar": "CONTRATAÇÃO DE SERVIÇOS DE PREPARAÇÃO DE DOCUMENTO DE APOIO ADMINISTRATIVO, DE SUPORTE E APOIO TÉCNICO ADMINISTRATIVO RELACIONADOS À TRADUÇÃO, INTERPRETAÇÃO.",
+    "conta_contabil": "253",
+    "desc_conta": "AUDITORIAS/CONSULTORIAS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "58.21-2-00, 58.22-1-00, 58.23-9-00, 58.29-8-00, 74.90-1-01, 74.90-1-99, 82.11-3-00, 82.19-9-99, 82.99-7-99"
+  },
+  {
+    "cod_lc116": "17.02",
+    "cod_erp": "103307",
+    "descricao": "SERVIÇO GERENCIAMENTO DE IMPRESSAO/COPIADORAS",
+    "quando_utilizar": "DESPESAS REFERENTE AO CONTRATO DE PRESTAÇÃO DE SERVIÇOS DE CÓPIAS E IMPRESSÕES",
+    "conta_contabil": "1279478",
+    "desc_conta": "CÓPIAS E IMPRESSÕES",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "58.21-2-00, 58.22-1-00, 58.23-9-00, 58.29-8-00, 74.90-1-01, 74.90-1-99, 82.11-3-00, 82.19-9-99, 82.99-7-99"
+  },
+  {
+    "cod_lc116": "17.02",
+    "cod_erp": "656596",
+    "descricao": "SERVIÇO;INFRAESTRUTURA COMPLETA",
+    "quando_utilizar": "PRESTADOR DE SERVIÇOS DE INFRAESTRUTURA, LOCAÇÃO DO ESPAÇO, SALA SAC, SOFTWARE E HARDWARE; UNIDADE DE RESPOSTA AUDIVEL (URA SAC) - CENTRAL DE CALL CENTER; GRAVAÇÃO DE MENSAGEM URA SAC",
+    "conta_contabil": "1279514",
+    "desc_conta": "SERVIÇOS INFRAESTRUTURA",
+    "impostos": "Não Retém",
+    "cnaes": "58.21-2-00, 58.22-1-00, 58.23-9-00, 58.29-8-00, 74.90-1-01, 74.90-1-99, 82.11-3-00, 82.19-9-99, 82.99-7-99"
+  },
+  {
+    "cod_lc116": "17.02",
+    "cod_erp": "769626",
+    "descricao": "SERVIÇO;INTERPRETE DE LIBRAS",
+    "quando_utilizar": "SERVIÇO DE INTERPRETE DE LIBRAS; INTERPRETAÇAO SIMULTANEA.",
+    "conta_contabil": "157835",
+    "desc_conta": "SERVIÇOS DE TERCEIROS",
+    "impostos": "Não Retém",
+    "cnaes": "58.21-2-00, 58.22-1-00, 58.23-9-00, 58.29-8-00, 74.90-1-01, 74.90-1-99, 82.11-3-00, 82.19-9-99, 82.99-7-99"
+  },
+  {
+    "cod_lc116": "17.03",
+    "cod_erp": "831136",
+    "descricao": "SERVIÇO;PLANEJAMENTO OU PROGRAMACAO FIN OU ADMIN - ITEM 17.03",
+    "quando_utilizar": "GASTOS COM AUDITORES, CONSULTORES OU EMPRESAS DE AUDITORIA OU CONSULTORIA CONTRATADOS PARA REALIZAÇÃO DE TRABALHOS NA UNIDADE E TAMBEM GV - EMPRESA QUE CONSULTA ANTECEDENTES CRIMINAIS DOS FUNCIONARIOS.",
+    "conta_contabil": "253",
+    "desc_conta": "AUDITORIAS/CONSULTORIAS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "70.20-4-00, 82.11-3-00"
+  },
+  {
+    "cod_lc116": "17.04",
+    "cod_erp": "627544",
+    "descricao": "SERVIÇO;RECRUTAMENTO E SELEÇAO;PESSOAS;COMISSAO",
+    "quando_utilizar": "SERVICO DE RECRUTAMENTO E SELEÇAO; PESSOAS; COMISSAO",
+    "conta_contabil": "253",
+    "desc_conta": "AUDITORIAS/CONSULTORIAS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "78.10-8-00, 78.20-5-00"
+  },
+  {
+    "cod_lc116": "17.05",
+    "cod_erp": "84100",
+    "descricao": "SERVIÇO DE PROMOTORES E REPOSITORES",
+    "quando_utilizar": "DESPESAS COM OS CONTRATOS DE TERCERIZAÇÃO PARA REPOR NOSSOS PRODUTOS NAS GÔNDOLAS DOS SUPERMERCADOS.",
+    "conta_contabil": "20033",
+    "desc_conta": "PROMOTORES E REPOSITORES",
+    "impostos": "Retém IR, PCC e INSS",
+    "cnaes": "59.11-1-02, 73.11-4-00, 78.30-2-00, 81.11-7-00"
+  },
+  {
+    "cod_lc116": "17.05",
+    "cod_erp": "85408",
+    "descricao": "SERVIÇO MAO DE OBRA TEMPORARIA P/ PDV",
+    "quando_utilizar": "DESPESAS COM AMOSTRAS E ABORDAGEM AO CONSUMIDOR FINAL. EXEMPLO: DISTRIBUIÇÃO DE SACHÊS DE SABONETES EM UM SUPERMERCADO, PAGTO A TERCEIROS QUE DEMONSTRAM NOSSOS PRODUTOS EM SUPERMERCADOS.",
+    "conta_contabil": "20035",
+    "desc_conta": "AMOSTRA E ABORDAGEM DE CONSUMIDOR",
+    "impostos": "Retém IR, PCC e INSS",
+    "cnaes": "59.11-1-02, 73.11-4-00, 78.30-2-00, 81.11-7-00"
+  },
+  {
+    "cod_lc116": "17.05",
+    "cod_erp": "84797",
+    "descricao": "SERVIÇO MAO DE OBRA TEMPORARIA",
+    "quando_utilizar": "NESTA CONTA DEVERÃO SER ALOCADAS DESPESAS REFERENTES A SERVIÇOS ADMINISTRATIVOS, TELEFONISTA E RECEPCIONISTA, SECRETÁRIAS TERCEIRIZADAS",
+    "conta_contabil": "1279460",
+    "desc_conta": "APOIO ADMINISTRATIVO",
+    "impostos": "Retém IR, PCC e INSS",
+    "cnaes": "59.11-1-02, 73.11-4-00, 78.30-2-00, 81.11-7-00"
+  },
+  {
+    "cod_lc116": "17.05",
+    "cod_erp": "757702",
+    "descricao": "SERVIÇO PRESTAÇAO MAO DE OBRA EMPREGADA NO PROCESSO PRODUÇAO",
+    "quando_utilizar": "SERVIÇO DE MAO DE OBRA EMPREGADA NO PROCESSO PRODUTIVO. (Exemplo: carregamentos e separações de mercadorias no fechamento de mês nas unidades)",
+    "conta_contabil": "2899969",
+    "desc_conta": "PREST SERV MAO DE OBRA EMPREGADA PROCESSO PRODUTIV",
+    "impostos": "Retém IR, PCC e INSS",
+    "cnaes": "59.11-1-02, 73.11-4-00, 78.30-2-00, 81.11-7-00"
+  },
+  {
+    "cod_lc116": "17.05",
+    "cod_erp": "979413",
+    "descricao": "SERVIÇO;SERVIÇO MAO DE OBRA SOBRE QUALQUER NATUR ITEM 17.05",
+    "quando_utilizar": "SERVIÇOS DE TERCEIROS",
+    "conta_contabil": "157835",
+    "desc_conta": "SERVIÇOS DE TERCEIROS",
+    "impostos": "Retém IR, PCC e INSS",
+    "cnaes": "59.11-1-02, 73.11-4-00, 78.30-2-00, 81.11-7-00"
+  },
+  {
+    "cod_lc116": "17.06",
+    "cod_erp": "79526",
+    "descricao": "SERVIÇO COM PROPAGANDA E PUBLICIDADE",
+    "quando_utilizar": "TODAS AS DESPESAS COM PRODUÇÃO DE MÍDIA ATÉ A VEICULAÇÃO EM JORNAIS, REVISTAS, RADIO, TV, OUTDOORS; VEICULAÇÃO EM MEIOS DIGITAIS: FACEBOOK, INSTAGRAM, BLOGUEIROS, GOOGLE, WAZE, ETC / REVISÃO DE MARCA INCLUINDO CRIAÇÃO E PRODUÇÃO DE BRANDBOOK / PESQUISA COM CONSUMIDORES / TESTE DE COMUNICAÇÃO COM CONSUMIDORES E CUSTOS DE AGÊNCIA / TAXAS MENSAIS DE TODAS AS AGÊNCIAS E EMBAIXADORES DE MARCA CONTRATADOS REFERENTE A SERVIÇOS COMO GESTÃO DE REDES SOCIAIS, TRABALHO DIÁRIO DE RP, AGÊNCIAS CONTRATADAS PARA MÍDIA ATL, ETC / SERVIÇOS DE RELAÇÕES PÚBLICAS / ENVIO DE PRODUTOS PRESS KITS / REEMBOLSOS PARA A AGÊNCIA, ETC. *EXCLUEM-SE EVENTOS, QUE DEVEM SER LANÇADOS NA CONTA 20037",
+    "conta_contabil": "20031",
+    "desc_conta": "PROPAGANDA E PUBLICIDADE (DESPESAS COM MÍDIA, DESDE A PRODUÇÃO ATÉ A VEICULAÇÃO EM JORNAIS, REVISTAS, RÁDIO)",
+    "impostos": "Não Retém",
+    "cnaes": "73.19-0-01, 73.19-0-02, 73.19-0-03, 73.19-0-99"
+  },
+  {
+    "cod_lc116": "17.06",
+    "cod_erp": "150378",
+    "descricao": "SERVIÇO CRIAÇAO MATERIAL DE PROPAGANDA E PUBLICIDADE",
+    "quando_utilizar": "CRIAÇÃO, ADAPTAÇÃO, FINALIZAÇÃO DE ARTE, LÂMINAS E MATERIAL DESENVOLVIDOS POR AGENCIA. (EXCLUE-SE PARA DESENVOLVIMENTO DE NOSSOS PRODUTOS E MOCKUPS ONDE DEVEM SER LANÇADOS NO CÓDIGO DE PRODUTO 70533 DOS ITENS 32.01 E 2.01; EXCLUE-SE TAMBÉM PARA IMPRESSOS GRAFICOS CONFECCIONADOS POR GRAFICA ONDE DEVE SER LANÇADO NO CÓDIGO DE PRODUTO DO ITEM 13.05)",
+    "conta_contabil": "20031",
+    "desc_conta": "PROPAGANDA E PUBLICIDADE (DESPESAS COM MÍDIA, DESDE A PRODUÇÃO ATÉ A VEICULAÇÃO EM JORNAIS, REVISTAS, RÁDIO)",
+    "impostos": "Não Retém",
+    "cnaes": "73.19-0-01, 73.19-0-02, 73.19-0-03, 73.19-0-99"
+  },
+  {
+    "cod_lc116": "17.06",
+    "cod_erp": "94513",
+    "descricao": "SERVIÇO CAMPANHA AUMENTO PERFORMANCE/PRODUTIVIDADE-MKT",
+    "quando_utilizar": "SERVIÇO CAMPANHA PARA AUMENTAR AS VENDAS; PERFORMANCE/PRODUTIVIDADE;MARKETING; DESP C/ VERBAS DE PROMOÇAO TRADE MARKETING",
+    "conta_contabil": "253457",
+    "desc_conta": "VERBAS DE PROMOÇÃO TRADE MARKETING",
+    "impostos": "Não Retém",
+    "cnaes": "73.19-0-01, 73.19-0-02, 73.19-0-03, 73.19-0-99"
+  },
+  {
+    "cod_lc116": "17.06",
+    "cod_erp": "80682",
+    "descricao": "SERVIÇO COM MATERIAL PROMOCIONAL/MERCHANDISING",
+    "quando_utilizar": "DESPESAS COM MATERIAL UTILIZADO PARA PROMOVER NOSSOS PRODUTOS JUNTO AO CLIENTE. EXEMPLO: FOLHETOS, PANFLETOS, CATÁLOGOS, TABLOIDES, FAIXAS, FOLDERS E BANNERS EM SUPERMERCADOS, DISPLAYS, DESENVOLVIDOS POR AGENCIA",
+    "conta_contabil": "20032",
+    "desc_conta": "MATERIAL PROMOCIONAL/MERCHANDISING",
+    "impostos": "Não Retém",
+    "cnaes": "73.19-0-01, 73.19-0-02, 73.19-0-03, 73.19-0-99"
+  },
+  {
+    "cod_lc116": "17.06",
+    "cod_erp": "80707",
+    "descricao": "SERVIÇO PROMOCIONAL PARA FEIRAS E EVENTOS",
+    "quando_utilizar": "TODAS AS DESPESAS COM MATERIAIS UTILIZADOS NA PARTICIPAÇÃO EM FEIRAS E EVENTOS NACIONAIS E INTERNACIONAIS. REALIZADO POR AGENCIA",
+    "conta_contabil": "20037",
+    "desc_conta": "FEIRAS E EVENTOS",
+    "impostos": "Não Retém",
+    "cnaes": "73.19-0-01, 73.19-0-02, 73.19-0-03, 73.19-0-99"
+  },
+  {
+    "cod_lc116": "17.06",
+    "cod_erp": "936942",
+    "descricao": "SERVIÇO DE REPOSITOR E PROMOTOR DE VENDAS PARA PDV - ITEM 17.06",
+    "quando_utilizar": "CONTRATOS DE TERCERIZAÇÃO DE PROMOTOR E REPOSITOR NOS PONTOS DE VENDA (PDV) PARA REPOR NOSSOS PRODUTOS NAS GÔNDOLAS DOS SUPERMERCADOS.",
+    "conta_contabil": "20033",
+    "desc_conta": "PROMOTORES E REPOSITORES",
+    "impostos": "Retém INSS",
+    "cnaes": "73.19-0-01, 73.19-0-02, 73.19-0-03, 73.19-0-99"
+  },
+  {
+    "cod_lc116": "17.06",
+    "cod_erp": "969902",
+    "descricao": "SERVIÇO;SERVIÇ DE PROM EM VENDAS INFLUENC DIGITAL ITEM 10.08",
+    "quando_utilizar": "SERVIÇO;SERVIÇO DE PROMOÇÃO EM VENDAS;INFLUENCIADOR DIGITAL;CONTA DO RESULTADO, DE DEDUÇÃO DAS RECEITAS, UTILIZADA PARA O REGISTRO DE DESPESAS RELACIONADAS A CONTRATOS COM INFLUENCIADORES DIGITAIS;TENDO COMO OBJETO A REMUNERAÇÃO AO INFLUENCER POR UM PERCENTUAL DE FATURAMENTO DE UM/OU MAIS PRODUTOS/MARCAS DEFINIDOS EM CONTRATO",
+    "conta_contabil": "3444757",
+    "desc_conta": "DESPESAS PROM. EM VENDAS INFLUENCIADOR DIGITAL",
+    "impostos": "Não Retém",
+    "cnaes": "73.19-0-01, 73.19-0-02, 73.19-0-03, 73.19-0-99"
+  },
+  {
+    "cod_lc116": "17.09",
+    "cod_erp": "84327",
+    "descricao": "SERVIÇO ANALISES CLINICA LABORATORIAL PERIODICO",
+    "quando_utilizar": "SERVIÇO DE ANALISE CLINICA LABORATORIAL PERIODICO",
+    "conta_contabil": "67980",
+    "desc_conta": "EXAMES PERIÓDICOS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "69.20-6-02, 71.12-0-00, 71.19-7-04"
+  },
+  {
+    "cod_lc116": "17.09",
+    "cod_erp": "104871",
+    "descricao": "SERVIÇO CALIBRAÇAO DE MAQS E EQUIP C/ CERTIFICADO/LAUDO TECN",
+    "quando_utilizar": "SERVIÇO COM CALIBRAÇAO DE MAQUINAS E EQUIPAMENTOS COM CERTIFICADO E/OU LAUDO TECNICO",
+    "conta_contabil": "67958",
+    "desc_conta": "MANUTENÇÃO DE EQUIPAMENTOS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "69.20-6-02, 71.12-0-00, 71.19-7-04"
+  },
+  {
+    "cod_lc116": "17.09",
+    "cod_erp": "24180",
+    "descricao": "SERVIÇO;ANALISE TERCEIRIZADA;LABORATORIAL",
+    "quando_utilizar": "DESPESAS PARA REALIZAÇÃO DE ANÁLISES REALIZADAS FORA DA UNIDADE, INCLUINDO ANÁLISES DO SIF, MATERIAIS.",
+    "conta_contabil": "230",
+    "desc_conta": "ANÁLISES LABORATORIAIS TERCEIRIZADAS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "69.20-6-02, 71.12-0-00, 71.19-7-04"
+  },
+  {
+    "cod_lc116": "17.09",
+    "cod_erp": "831141",
+    "descricao": "SERVIÇO; PERICIAS,LAUDOS E EXAMES TECNICOS ITEM 17.09",
+    "quando_utilizar": "SERVIÇO ANALISE EM MAQUINAS E EQUIPAMENTOS; MANUTENÇÃO COM CONTRATO PERMANENTE",
+    "conta_contabil": "67958",
+    "desc_conta": "MANUTENÇÃO DE EQUIPAMENTOS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "69.20-6-02, 71.12-0-00, 71.19-7-04"
+  },
+  {
+    "cod_lc116": "17.09",
+    "cod_erp": "69329",
+    "descricao": "SERVIÇO;INSPEÇAO;MAQUINAS E EQUIPAMENTOS (ENGENHARIA)",
+    "quando_utilizar": "SERVIÇO DE INSPEÇAO MAQUINAS E EQUIPAMENTOS",
+    "conta_contabil": "67958",
+    "desc_conta": "MANUTENÇÃO DE EQUIPAMENTOS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "69.20-6-02, 71.12-0-00, 71.19-7-04"
+  },
+  {
+    "cod_lc116": "17.09",
+    "cod_erp": "677565",
+    "descricao": "SERVIÇO;PRESTAÇAO PERICIA MEDICA;PESSOA JURIDICA",
+    "quando_utilizar": "SERVIÇO DE AVALIAÇÃO E PERICIA MEDICA PESSOA JURIDICA",
+    "conta_contabil": "253",
+    "desc_conta": "AUDITORIAS/CONSULTORIAS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "69.20-6-02, 71.12-0-00, 71.19-7-04"
+  },
+  {
+    "cod_lc116": "17.09",
+    "cod_erp": "761250",
+    "descricao": "SERVIÇO; PERICIAS/LAUDOS/EXAMES/ANALISES TECNICAS;VASOS PRESSÃO",
+    "quando_utilizar": "SERVIÇO DE AVALIAÇÃO DE IMÓVEIS E BENS DE QUALQUER NATUREZA, ELABORAÇÃO DE LAUDO.",
+    "conta_contabil": "253",
+    "desc_conta": "AUDITORIAS/CONSULTORIAS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "69.20-6-02, 71.12-0-00, 71.19-7-04"
+  },
+  {
+    "cod_lc116": "17.10",
+    "cod_erp": "86433",
+    "descricao": "SERVIÇO ORGANIZAÇOES PARA FEIRAS E EVENTOS",
+    "quando_utilizar": "CONTRATAÇÃO DE SERVIÇO PARA PLANEJAMENTO, ORGANIZAÇÃO E ADMINISTRAÇÃO DE FEIRAS, EVENTOS, EXPOSIÇÕES, CONGRESSOS E CONGÊNERES, FOTOGRAFIA, CINEMATOGRAFIA.",
+    "conta_contabil": "20037",
+    "desc_conta": "FEIRAS E EVENTOS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "71.20-1-00, 82.30-0-01"
+  },
+  {
+    "cod_lc116": "17.10",
+    "cod_erp": "662882",
+    "descricao": "SERVIÇO;ORGANIZAÇOES;FEIRAS/EVENTOS;C/CESSAO FUNCIONARIO (Com Retenção de INSS)",
+    "quando_utilizar": "CONTRATAÇÃO DE SERVIÇO PARA PLANEJAMENTO, ORGANIZAÇÃO E ADMINISTRAÇÃO DE FEIRAS, EVENTOS, EXPOSIÇÕES, CONGRESSOS E CONGÊNERES, FOTOGRAFIA, CINEMATOGRAFIA COM CESSÃO DE MÃO DE OBRA NO LOCAL DA CONTRATANTE OU NO LOCAL INDICADO POR ELA.",
+    "conta_contabil": "20037",
+    "desc_conta": "FEIRAS E EVENTOS",
+    "impostos": "Retém IR, PCC e INSS",
+    "cnaes": "71.20-1-00, 82.30-0-01"
+  },
+  {
+    "cod_lc116": "17.10",
+    "cod_erp": "831145",
+    "descricao": "SERVIÇO PLANEJAMENTO, ORGANIZAÇÃO E ADM DE FEIRAS E CONGENERES ITEM 17.10",
+    "quando_utilizar": "SERVICO DE ENDOMARKETING – INTEGRAÇÃO E RELACIONAMENTO DA EMPRESA COM OS FUNCIONARIOS. ANIVERSARIANTES DO MÊS / ENTRETENIMENTO / CONFRATERNIZAÇÕES / SHOWS / ÉPOCAS COMEMORATIVAS – EXEMPLO: DIA DAS MULHERES, PAIS OU CRIANÇAS.",
+    "conta_contabil": "105278",
+    "desc_conta": "ENDOMARKETING",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "71.20-1-00, 82.30-0-01"
+  },
+  {
+    "cod_lc116": "17.11",
+    "cod_erp": "90072",
+    "descricao": "SERVIÇO DE BUFFET EM FESTAS E RECEPÇOES",
+    "quando_utilizar": "SERVIÇO DE BUFFET, FEIRAS E RECEPÇOES; DESPESA COM PARTICIPAÇÃO EM FEIRAS/EVENTOS NACIONAIS/INTERNACIONAIS",
+    "conta_contabil": "20037",
+    "desc_conta": "FEIRAS E EVENTOS",
+    "impostos": "Não Retém",
+    "cnaes": "56.20-1-02, 56.20-1-04, 64.93-0-00, 66.11-8-01, 66.11-8-02, 66.11-8-03"
+  },
+  {
+    "cod_lc116": "17.11",
+    "cod_erp": "831150",
+    "descricao": "SERVIÇO ORGANIZACAO DE FESTAS E RECEPCOES - ITEM 17.11",
+    "quando_utilizar": "CONTRATAÇÃO DE SERVIÇO PARA PLANEJAMENTO, ORGANIZAÇÃO E ADMINISTRAÇÃO DE FEIRAS, EVENTOS, EXPOSIÇÕES, CONGRESSOS E CONGÊNERES, FOTOGRAFIA, CINEMATOGRAFIA.",
+    "conta_contabil": "20037",
+    "desc_conta": "FEIRAS E EVENTOS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "56.20-1-02, 56.20-1-04, 64.93-0-00, 66.11-8-01, 66.11-8-02, 66.11-8-03"
+  },
+  {
+    "cod_lc116": "17.11",
+    "cod_erp": "831153",
+    "descricao": "SERVIÇO; ORGANIZAÇÃO DE BUFE E FESTAS ITEM 17.11",
+    "quando_utilizar": "SERVICO DE ENDOMARKETING – INTEGRAÇÃO E RELACIONAMENTO DA EMPRESA COM OS FUNCIONARIOS. ANIVERSARIANTES DO MÊS / ENTRETENIMENTO / CONFRATERNIZAÇÕES / SHOWS / ÉPOCAS COMEMORATIVAS – EXEMPLO: DIA DAS MULHERES, PAIS OU CRIANÇAS. (SERVIÇOS EM QUE A EMPRESA ORGANIZOU E PLANEJOU O EVENTO UTILIZAR O CÓDIGO 625014 POIS ESTÁ SUJEITO À RETENÇÃO DO IMPOSTO IR E PCC)",
+    "conta_contabil": "105278",
+    "desc_conta": "ENDOMARKETING",
+    "impostos": "Não Retém",
+    "cnaes": "56.20-1-02, 56.20-1-04, 64.93-0-00, 66.11-8-01, 66.11-8-02, 66.11-8-03"
+  },
+  {
+    "cod_lc116": "17.11",
+    "cod_erp": "833446",
+    "descricao": "SERVIÇO;PLANEJAMENTO, CRIAÇAO FINALIZAÇAO DE CAMPANHA; ENDOMARKETING",
+    "quando_utilizar": "SERVIÇO DE ENDOMARKETING – INTEGRAÇÃO E RELACIONAMENTO DA EMPRESA COM OS FUNCIONARIOS. ENTRETENIMENTO / CONFRATERNIZAÇÕES / SHOWS / ÉPOCAS COMEMORATIVAS – EXEMPLO: DIA DAS MULHERES, PAIS OU CRIANÇAS (UTILIZAR ESTE CODIGO SE A EMPRESA CONTRATADA ORGANIZOU E PLANEJOU O EVENTO POIS ESTE ESTÁ SUJEITO À RETENÇÃO DO IMPOSTO IR E PCC.",
+    "conta_contabil": "105278",
+    "desc_conta": "ENDOMARKETING",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "56.20-1-02, 56.20-1-04, 64.93-0-00, 66.11-8-01, 66.11-8-02, 66.11-8-03"
+  },
+  {
+    "cod_lc116": "17.12",
+    "cod_erp": "831155",
+    "descricao": "SERVICO;ADM EM GERAL;BENS E NEGOCIOS DE TERCEIROS - ITEM 17.12",
+    "quando_utilizar": "CONTRATAÇÃO DE SERVIÇOS ADMINISTRATIVOS REF. À CAMPANHAS DE INCENTIVO DE MARKETING - Exemplo: Cartões Premiados",
+    "conta_contabil": "156596",
+    "desc_conta": "CONSULTORIA DE MARKETING",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "66.11-8-04, 66.30-4-00, 68.22-6-00, 77.40-3-00, 84.23-0-00, 86.60-7-00, 96.09-2-99"
+  },
+  {
+    "cod_lc116": "17.13",
+    "cod_erp": "674322",
+    "descricao": "SERVIÇO;LEILAO VIRTUAL;ALMOXARIFADO;ATIVO IMOBIL",
+    "quando_utilizar": "SERVICO DE LEILAO VIRTUAL; ALMOXARIFADO; ATIVO IMOBILIZADO; COMISSOES SOBRE VENDAS EFETUADAS POR VENDEDORES.",
+    "conta_contabil": "1289676",
+    "desc_conta": "DESPESAS COM ALIENAÇÕES DO ATIVO IMOBILIZADO, COMO COMISSÃO DE INTERMEDIAÇÃO.",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "82.99-7-04"
+  },
+  {
+    "cod_lc116": "17.14",
+    "cod_erp": "84105",
+    "descricao": "SERVIÇO;HONORARIOS;ADVOCATICIOS;PESSOA FISICA",
+    "quando_utilizar": "HONORÁRIOS DE ADVOGADOS EXTERNOS",
+    "conta_contabil": "185388",
+    "desc_conta": "HONORÁRIOS DE ADVOGADOS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "69.11-7-01"
+  },
+  {
+    "cod_lc116": "17.14",
+    "cod_erp": "622300",
+    "descricao": "SERVIÇO;HONORARIOS;ADVOCATICIOS;PESSOA JURIDICA",
+    "quando_utilizar": "SERVICO;HONORARIOS ADVOCATICIOS;PESSOA JURIDICA;TODOS OS SERVIÇOS DE TERCEIROS PESSOA JURIDICA CONTRATADOS",
+    "conta_contabil": "185388",
+    "desc_conta": "HONORÁRIOS DE ADVOGADOS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "69.11-7-01"
+  },
+  {
+    "cod_lc116": "17.14",
+    "cod_erp": "620564",
+    "descricao": "SERVIÇO;REGISTRO;MARCAS E PATENTES",
+    "quando_utilizar": "DESPESAS RELACIONADAS COM A PROTECÇÃO LEGAL DOS DIREITOS DE MARCA CONFORME DETERMINADO PELO DEPARTAMENTO JURÍDICO, COMO POR EXEMPLO, PATENTES E REGISTRO DE MARCAS, NOMES DE DOMÍNIO E OUTRAS QUESTÕES PROPRIEDADES INTELECTUAIS. INCLUEM PESQUISAS, REGISTROS, RENOVAÇÕES, ANUIDADES, AVERBAÇÃO ATRIBUIÇÃO E AVISOS ASSISTIR RELACIONADAS COM MARCAS, DESENHOS E PATENTES REGISTRADAS.",
+    "conta_contabil": "1279428",
+    "desc_conta": "PROPRIEDADE INTELECTUAL",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "69.11-7-01"
+  },
+  {
+    "cod_lc116": "17.16",
+    "cod_erp": "69785",
+    "descricao": "SERVIÇO AUDITORIAS",
+    "quando_utilizar": "TODOS OS GASTOS COM AUDITORES; CONSULTORES OU EMPRESAS DE AUDITORIA OU CONSULTORIA",
+    "conta_contabil": "253",
+    "desc_conta": "AUDITORIAS/CONSULTORIAS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "66.21-5-02, 69.20-6-02"
+  },
+  {
+    "cod_lc116": "17.18",
+    "cod_erp": "831176",
+    "descricao": "SERVIÇO;ATUARIA E CALCULOS TECNICOS DE QUALQUER NATUREZA - ITEM 17.18",
+    "quando_utilizar": "SERVIÇOS DE AUDITORIA E CONSULTORIA ATUARIAL - PROFISSIONAL ESPECIALISTA EM ANALISE DE RISCOS E EXPECTATIVAS",
+    "conta_contabil": "253",
+    "desc_conta": "AUDITORIAS/CONSULTORIAS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "66.21-5-02"
+  },
+  {
+    "cod_lc116": "17.18",
+    "cod_erp": "831181",
+    "descricao": "SERVIÇO;CALCULOS TECNICOS DE QUALQUER NATUREZA ITEM 17.18",
+    "quando_utilizar": "GASTOS COM AUDITORES, CONSULTORES OU EMPRESAS DE AUDITORIA OU CONSULTORIA CONTRATADOS PARA REALIZAÇÃO DE TRABALHOS NA UNIDADE E TAMBEM GV - EMPRESA QUE CONSULTA ANTECEDENTES CRIMINAIS DOS FUNCIONARIOS.",
+    "conta_contabil": "253",
+    "desc_conta": "AUDITORIAS/CONSULTORIAS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "66.21-5-02"
+  },
+  {
+    "cod_lc116": "17.19",
+    "cod_erp": "804891",
+    "descricao": "SERVIÇO;CONTABILIDADE",
+    "quando_utilizar": "SERVIÇO CONTABILIDADE; CONSULTORIA; TODOS OS GASTOS COM AUDITORES CONSULTORES OU EMPRESAS",
+    "conta_contabil": "253",
+    "desc_conta": "AUDITORIAS/CONSULTORIAS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "66.12-6-05, 69.20-6-01"
+  },
+  {
+    "cod_lc116": "17.20",
+    "cod_erp": "831184",
+    "descricao": "SERVIÇO;CONSULTORIA E ASSESSORIA ECONOMICA OU FINANCEIRA ITEM 17.20",
+    "quando_utilizar": "GASTOS COM AUDITORES, CONSULTORES OU EMPRESAS DE AUDITORIA OU CONSULTORIA CONTRATADOS PARA REALIZAÇÃO DE TRABALHOS NA UNIDADE E TAMBEM GV - EMPRESA QUE CONSULTA ANTECEDENTES CRIMINAIS DOS FUNCIONARIOS.",
+    "conta_contabil": "253",
+    "desc_conta": "AUDITORIAS/CONSULTORIAS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "66.21-5-02, 70.20-4-00"
+  },
+  {
+    "cod_lc116": "17.22",
+    "cod_erp": "624191",
+    "descricao": "SERVIÇO;PRESTAÇAO COBRANÇA;TERCERIZADA",
+    "quando_utilizar": "DESPESAS COM CONTRATOS DE EMPRESA DE COBRANÇA, CONSULTAS SERASA, E OUTROS SERVIÇOS UTILIZADOS PARA COBRANÇA.",
+    "conta_contabil": "1279466",
+    "desc_conta": "INADIMPLÊNCIA E COBRANÇA",
+    "impostos": "Retém IR e PCC",
+    "cnaes": ""
+  },
+  {
+    "cod_lc116": "17.22",
+    "cod_erp": "831189",
+    "descricao": "SERVIÇO COBRANCA EM GERAL ITEM 17.22",
+    "quando_utilizar": "CONSULTA DE INFORMAÇÕES CADASTRAIS",
+    "conta_contabil": "253",
+    "desc_conta": "AUDITORIAS/CONSULTORIAS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": ""
+  },
+  {
+    "cod_lc116": "17.22",
+    "cod_erp": "760887",
+    "descricao": "SERVIÇO;FACILITADORES DE PAGAMENTOS POR MEIO ELETRONICO (Não retem)",
+    "quando_utilizar": "SERVIÇOS RELACIONADOS A PAGAMENTOS POR MEIO ELETRÔNICO REALIZADOS POR FACILITADORES DE PAGAMENTO (NÃO RETÉM IMPOSTOS)",
+    "conta_contabil": "157835",
+    "desc_conta": "SERVIÇOS DE TERCEIROS",
+    "impostos": "Não Retém",
+    "cnaes": ""
+  },
+  {
+    "cod_lc116": "17.24",
+    "cod_erp": "625014",
+    "descricao": "SERVIÇO;PLANEJ CRIAÇAO FINALIZAÇAO DE CAMPANHA;ENDOMARKETING",
+    "quando_utilizar": "SERVIÇO DE ENDOMARKETING – INTEGRAÇÃO E RELACIONAMENTO DA EMPRESA COM OS FUNCIONARIOS. PALESTRAS SIPAT, WORKSHOPS, OFICINAS, SEMINARIOS; ANIVERSARIANTES DO MÊS / ENTRETENIMENTO / CONFRATERNIZAÇÕES / SHOWS / ÉPOCAS COMEMORATIVAS – EXEMPLO: DIA DAS MULHERES, PAIS OU CRIANÇAS.",
+    "conta_contabil": "105278",
+    "desc_conta": "ENDOMARKETING",
+    "impostos": "Retém IR e PCC",
+    "cnaes": ""
+  },
+  {
+    "cod_lc116": "17.25",
+    "cod_erp": "845583",
+    "descricao": "SERVIÇO INSERCAO TEXTOS;DESENHOS; MAT PROP E PUBL ITEM 17.25",
+    "quando_utilizar": "SERVIÇO DE INSERÇÃO, DIVULGAÇÃO DE MATERIAIS E ANUNCIOS PUBLICITARIOS \"DE TERCEIROS\" EM VEÍCULOS ONLINE TAIS COMO: PORTAIS DE CONTEÚDO, SITES DE BUSCA, REDES SOCIAIS, BLOGS, ETC. Ex: ADAPTAÇÃO DE ARTE/TEXTO FINALIZAÇÃO BIFE.",
+    "conta_contabil": "20031",
+    "desc_conta": "PROPAGANDA E PUBLICIDADE (DESPESAS COM MÍDIA, DESDE A PRODUÇÃO ATÉ A VEICULAÇÃO EM JORNAIS, REVISTAS, RÁDIO)",
+    "impostos": "Não Retém",
+    "cnaes": "85.99-6-99"
+  },
+  {
+    "cod_lc116": "21.01",
+    "cod_erp": "79274",
+    "descricao": "SERVIÇO AUTENTICAÇAO E RECONHECIMENTO DE FIRMA EM CARTORIO",
+    "quando_utilizar": "SERVIÇO AUTENTICAÇÕES,AVERBAÇÕES, RECONHECIMENTO DE FIRMAS EM CARTORIO E CERTIDÕES E CUSTAS",
+    "conta_contabil": "242",
+    "desc_conta": "DESPESAS COM CARTÓRIOS E CUSTAS PROCESSUAIS",
+    "impostos": "Não Retém",
+    "cnaes": ""
+  },
+  {
+    "cod_lc116": "23.01",
+    "cod_erp": "759028",
+    "descricao": "SERVIÇOS DE PROGRAMAÇÃO VISUAL;COMUNICAÇÃO VISUAL",
+    "quando_utilizar": "SERVIÇO DE PROGRAMAÇÃO E COMUNICAÇÃO VISUAL; PRODUÇAO DE CONTEUDO; SERVIÇOS DE WEB DESIGN GRAFICO DE PRODUTO, DE LAMINAS, DE PROJETOS; CRIAÇÃO DE BRAND BOOK (LIVRETO DA MARCA); CRIAÇÃO DE SLIDES PARA CAMPANHAS; ELABORAÇÃO, CRIAÇÃO DE MENSAGENS ESTRATÉGICAS COMO TEXTOS, IMAGENS, CORES, SIMBOLOS, TIPOS, FORMAS, MARCAS, EXPRESSÕES, DESENHOS E IDENTIDADE VISUAL (ELEMENTOS VISUAIS) NA FORMA DIGITAL OU EM PRODUTOS FISICOS; ILUSTRAÇÃO E ADAPTAÇÃO DE IMAGEM E MENSAGENS. Objetivo do serviço contratado é para uma melhor a comunicação da empresa com o público alvo atraindo a atenção destes potencializando a imagem do seu negócio no mercado.",
+    "conta_contabil": "157835",
+    "desc_conta": "SERVIÇOS DE TERCEIROS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "32.99-0-03, 74.10-2-99, 74.90-1-99"
+  },
+  {
+    "cod_lc116": "23.01",
+    "cod_erp": "831192",
+    "descricao": "SERVIÇO;PROGRA E COMUNICACAO VISUAL E CONGENERES - ITEM 23.01",
+    "quando_utilizar": "SERVIÇO DE CRIAÇÃO DE MENSAGENS DA MARCA EM BRINDES,UNIFORMES E MATERIAIS À SEREM DISTRIBUIDOS PARA FUNCIONARIOS. SERVICO DE ENDOMARKETING – INTEGRAÇÃO E RELACIONAMENTO DA EMPRESA COM OS FUNCIONARIOS. PALESTRAS SIPAT, WORKSHOP, OFICINA, SEMINARIO; ANIVERSARIANTES DO MÊS / ENTRETENIMENTO / CONFRATERNIZAÇÕES / SHOWS / ÉPOCAS COMEMORATIVAS – EXEMPLO: DIA DAS MULHERES, PAIS OU CRIANÇAS.",
+    "conta_contabil": "105278",
+    "desc_conta": "ENDOMARKETING",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "32.99-0-03, 74.10-2-99, 74.90-1-99"
+  },
+  {
+    "cod_lc116": "24.01",
+    "cod_erp": "67976",
+    "descricao": "SERVIÇO COPIA DE CHAVES E CONSERTO FECHADURAS",
+    "quando_utilizar": "SERVIÇO DE COPIA DE CHAVES E CONSERTOS DE FECHADURAS",
+    "conta_contabil": "157835",
+    "desc_conta": "SERVIÇOS DE TERCEIROS",
+    "impostos": "Não Retém",
+    "cnaes": "32.99-0-04, 43.29-1-01, 82.99-7-03, 95.29-1-02, 96.03-3-03"
+  },
+  {
+    "cod_lc116": "24.01",
+    "cod_erp": "67839",
+    "descricao": "SERVIÇO CONFECÇAO DE ADESIVOS/PLACAS INDICATIVAS",
+    "quando_utilizar": "DESPESAS COM CONFECÇÃO DE ADESIVOS / PLACAS INDICATIVAS / BANNERS",
+    "conta_contabil": "224",
+    "desc_conta": "MANUTENÇÃO PREDIAL",
+    "impostos": "Não Retém",
+    "cnaes": "32.99-0-04, 43.29-1-01, 82.99-7-03, 95.29-1-02, 96.03-3-03"
+  },
+  {
+    "cod_lc116": "24.01",
+    "cod_erp": "67977",
+    "descricao": "SERVIÇO CONFECÇAO CARIMBOS ADMINISTRATIVO",
+    "quando_utilizar": "DESPESAS DE CONFECÇÃO DE CARIMBOS, BORRACHAS, CANETAS.",
+    "conta_contabil": "256",
+    "desc_conta": "MATERIAL DE EXPEDIENTE",
+    "impostos": "Não Retém",
+    "cnaes": "32.99-0-04, 43.29-1-01, 82.99-7-03, 95.29-1-02, 96.03-3-03"
+  },
+  {
+    "cod_lc116": "25.01",
+    "cod_erp": "84318",
+    "descricao": "SERVIÇO VELORIO/COROA FLORES/OBITO POR ACID TRABALHO",
+    "quando_utilizar": "SERVIÇO DESPESAS COM VELORIO E COROA DE FLORES DE OBITO DE FUNCIONARIOS OCASIONADO POR ACIDENTE DE TRABALHO. (Utilizar este produto se a despesa estiver relacionada a óbito ocasionada por acidente de trabalho, logo a contabilização será 67981. Para casos em que o óbito não foi em decorrencia de acidente a contabilização será 248).",
+    "conta_contabil": "67981",
+    "desc_conta": "ACIDENTES DE TRABALHO",
+    "impostos": "Não Retém",
+    "cnaes": "96.03-3-04, 96.03-3-05, 96.03-3-99"
+  },
+  {
+    "cod_lc116": "26.01",
+    "cod_erp": "67990",
+    "descricao": "SERVIÇO;POSTAGEM;MALOTES;SEDEX",
+    "quando_utilizar": "DESPESAS COM POSTAGENS, MALOTES, SEDEX, ASSINATURA OU AQUISIÇOES DE JORNAIS, REVISTAS, PUBLICAÇÕES E VEICULAÇOES DE NOTICIAIS COMO ABANDONO DE EMPREGO E CONTRATAÇÃO, CLIPPING E ASSINATURAS",
+    "conta_contabil": "243",
+    "desc_conta": "CORREIOS/JORNAIS/REVISTAS E ASSINATURA ELETRÔNICA",
+    "impostos": "Não Retém",
+    "cnaes": "53.20-2-01, 53.20-2-02, 80.12-9-00"
+  },
+  {
+    "cod_lc116": "26.01",
+    "cod_erp": "845557",
+    "descricao": "SERVIÇO DE COLETA,REMESSA,DOCUMENTO;CORRESPONDENCIA ITEM 26.01",
+    "quando_utilizar": "SERVIÇO DE COLETA, REMESSA, ENTREGA DE CORRESPONDENCIAS,DOCUMENTOS,OBJETOS; GASTOS COM DHL E FRETES DE MOTOBOY, DOCUMENTOS DE EXPORTAÇÃO; DOCUMENTOS PARA BANCOS; ECT",
+    "conta_contabil": "245",
+    "desc_conta": "FRETES DE DOCUMENTOS",
+    "impostos": "Não Retém",
+    "cnaes": "53.20-2-01, 53.20-2-02, 80.12-9-00"
+  },
+  {
+    "cod_lc116": "26.01",
+    "cod_erp": "831197",
+    "descricao": "SERVIÇO;COLETA,REMESA OU ENTREGA DE DOCUMENTOS - ITEM 26.01; SERVIÇO;FRETE;ENTREGA PONTO A PONTO",
+    "quando_utilizar": "OPERADOR LOGÍSTICO, COLETA AMOSTRA DE CONSUMIDORES PARA ANÁLISE E ENVIA PRODUTOS DE REPOSIÇÃO PARA CONSUMIDORES; SERVIÇO FRETE ENTREGA PONTO A PONTO.",
+    "conta_contabil": "67985",
+    "desc_conta": "FRETES DE MATERIAIS",
+    "impostos": "Não Retém",
+    "cnaes": "53.20-2-01, 53.20-2-02, 80.12-9-00"
+  },
+  {
+    "cod_lc116": "26.01",
+    "cod_erp": "845559",
+    "descricao": "SERVIÇO FRETES C/MAT PROMOCIONAL/MERCHANDISING ITEM 26.01",
+    "quando_utilizar": "ENVIO DE MATERIAL PUBLICITARIO E NOSSOS PRODUTOS PARA CLIENTES",
+    "conta_contabil": "20032",
+    "desc_conta": "MATERIAL PROMOCIONAL/MERCHANDISING",
+    "impostos": "Não Retém",
+    "cnaes": "53.20-2-01, 53.20-2-02, 80.12-9-00"
+  },
+  {
+    "cod_lc116": "27.01",
+    "cod_erp": "702674",
+    "descricao": "SERVIÇO;ASSISTENCIA SOCIAL;JOVEM APRENDIZ",
+    "quando_utilizar": "CURSOS E TREINAMENTOS PARA APRENDIZES, COLABORADORES. DESPESA COM TAXAS EMITIDAS ASSOCIAÇOES EMPRESARIAS; (Contratação de serviço de Instituições de educação e de assistência social, de entidades não governamentais sem fins lucrativos não está sujeito à retenção de impostos federais conf. Art. 150 inciso VI, alínea C da CF /1988)",
+    "conta_contabil": "197161",
+    "desc_conta": "TAXAS/ANUIDADES-ENTIDADES EMPRESARIAIS (SEST/SENAT, APAS, ETC...)",
+    "impostos": "Não Retém",
+    "cnaes": "66.21-5-01, 88.00-6-00"
+  },
+  {
+    "cod_lc116": "28.01",
+    "cod_erp": "831202",
+    "descricao": "SERVIÇO;AVALIACAO DE BENS E SERVIÇO DE QUALQUER NATUREZA - ITEM 28.01",
+    "quando_utilizar": "GASTOS COM CONSULTORES",
+    "conta_contabil": "253",
+    "desc_conta": "AUDITORIAS/CONSULTORIAS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "68.21-8-01, 71.12-0-00, 74.90-1-99"
+  },
+  {
+    "cod_lc116": "28.01",
+    "cod_erp": "831203",
+    "descricao": "SERVIÇO;AVALIACAO DE BENS E SERVIÇO DE QUALQUER NATUREZA - ITEM 28.01",
+    "quando_utilizar": "SERVIÇO DE AVALIAÇÃO DE IMÓVEIS E BENS DE QUALQUER NATUREZA, ELABORAÇÃO DE LAUDO; PERICIAS/LAUDOS/EXAMES TECNICOS/ANALISES TECNICAS.",
+    "conta_contabil": "253",
+    "desc_conta": "AUDITORIAS/CONSULTORIAS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "68.21-8-01, 71.12-0-00, 74.90-1-99"
+  },
+  {
+    "cod_lc116": "30.01",
+    "cod_erp": "831206",
+    "descricao": "SERVIÇO;BIOLOGIA,BIOTECNOLOGIA E QUIMICA - ITEM 30.01",
+    "quando_utilizar": "SERVIÇOS LABORATORIAIS; TESTES; ANALISES, PESQUISA E DESENVOLVIMENTO EM CIENCIAS FISICAS E NATURAIS",
+    "conta_contabil": "230",
+    "desc_conta": "ANÁLISES LABORATORIAIS TERCEIRIZADAS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "72.10-0-00, 86.40-2-02"
+  },
+  {
+    "cod_lc116": "31.01",
+    "cod_erp": "943111",
+    "descricao": "SERVIÇO TEC EM EDIFICACOES, ELETRONICA,MECANICA ITEM 31.01",
+    "quando_utilizar": "SERVIÇO MANUTENÇÃO DE TEC EM EDIFICACOES, ELETRONICA,MECANICA",
+    "conta_contabil": "224",
+    "desc_conta": "MANUTENÇÃO PREDIAL",
+    "impostos": "Retém ir e pcc",
+    "cnaes": "63.99-2-00, 71.19-7-99"
+  },
+  {
+    "cod_lc116": "32.01",
+    "cod_erp": "831215",
+    "descricao": "SERVIÇO; DESENHO TECNICO;ENGENHARIA E ARQUITETURA - ITEM 32.01",
+    "quando_utilizar": "SERVIÇOS DE DESENHO TÉCNICO ESPECIALIZADO RELACIONADAS À ARQUITETURA E ENGENHARIA",
+    "conta_contabil": "253",
+    "desc_conta": "AUDITORIAS/CONSULTORIAS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "71.19-7-03, 74.10-2-03, 74.10-2-99"
+  },
+  {
+    "cod_lc116": "32.01",
+    "cod_erp": "831213",
+    "descricao": "SERVIÇO;DESENHOS TECNICOS - ITEM 32.01",
+    "quando_utilizar": "SERVIÇO DE DECORAÇÃO DE AMBIENTES INTERIORES; GASTOS COM EMPRESAS DE AUDITORIA OU CONSULTORIA CONTRATADOS PARA REALIZAÇAO DE TRABALHOS NA UNIDADE;",
+    "conta_contabil": "253",
+    "desc_conta": "AUDITORIAS/CONSULTORIAS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "71.19-7-03, 74.10-2-03, 74.10-2-99"
+  },
+  {
+    "cod_lc116": "32.01",
+    "cod_erp": "836057",
+    "descricao": "SERVIÇO;DESENHOS TECNICO; DESENVOLVIMENTO DE PRODUTOS - ITEM 32.01",
+    "quando_utilizar": "SERVIÇO DE DESENVOLVIMENTO DE ARTE, CRIAÇÃO DE DESIGN GRÁFICO, CRIAÇÃO DE LOGO, CRIAÇÃO DE LAYOUT, ALTERAÇÕES, REVISÕES E TRADUÇÕES DE ARTES DOS NOVOS PRODUTOS, MOCKUPS, INCLUSIVE OS PRODUTOS DE MARCAS PRÓPRIAS.",
+    "conta_contabil": "20036",
+    "desc_conta": "DESENVOLVIMENTO DE PRODUTOS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "71.19-7-03, 74.10-2-03, 74.10-2-99"
+  },
+  {
+    "cod_lc116": "33.01",
+    "cod_erp": "81513",
+    "descricao": "SERVIÇO DESPACHANTE ADUANEIRO",
+    "quando_utilizar": "COMISSÃO S/DESPACHOS ADUANEIROS NAS EXPORTAÇÕES. (SATEL, VPM), INCLUSIVE O IRRF SOBRE A COMISSÃO.",
+    "conta_contabil": "45791",
+    "desc_conta": "COMISSÃO S/DESPACHOS ADUANEIROS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "52.50-8-01, 52.50-8-02"
+  },
+  {
+    "cod_lc116": "33.01",
+    "cod_erp": "650769",
+    "descricao": "SERVIÇO;DESPACHANTE ADUANEIRO;IMPORTAÇAO",
+    "quando_utilizar": "SERVICO DE DESPACHANTE ADUANEIRO; IMPORTAÇAO; COMISSAO S/ DESPACHOS ADUANEIROS NAS IMPORTAÇOES; CONTA CONTABIL: 2513170",
+    "conta_contabil": "2513170",
+    "desc_conta": "DESPESAS COM DESPACHANTE ADUANEIRO - IMPORTAÇÃO",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "52.50-8-01, 52.50-8-02"
+  },
+  {
+    "cod_lc116": "35.01",
+    "cod_erp": "655549",
+    "descricao": "SERV;CONSULTORIA;MARKETING",
+    "quando_utilizar": "DESPESAS COM CONSULTORIA E MARKETING DA INSPEÇÃO DA QUALIDADE._x000D_",
+    "conta_contabil": "156596",
+    "desc_conta": "CONSULTORIA DE MARKETING",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "70.20-4-00, 90.02-7-01"
+  },
+  {
+    "cod_lc116": "35.01",
+    "cod_erp": "764306",
+    "descricao": "SERVIÇO;REPORTAGEM;JORNALISMO",
+    "quando_utilizar": "SERVIÇO DE REPORTAGEM / JORNALISMO; PRODUÇAO DE CONTEUDO; GASTOS COM AUDITORES; CONSULTORES OU EMPRESAS.",
+    "conta_contabil": "253",
+    "desc_conta": "AUDITORIAS/CONSULTORIAS",
+    "impostos": "Não Retém",
+    "cnaes": "70.20-4-00, 90.02-7-01"
+  },
+  {
+    "cod_lc116": "35.01",
+    "cod_erp": "764307",
+    "descricao": "SERVIÇO;ASSESSORIA DE IMPRENSA;RELAÇÕES PUBLICAS",
+    "quando_utilizar": "SERVIÇO DE ASSESSORIA DE IMPRENSA; RELAÇÕES PUBLICAS; CONSULTORIA; TODOS OS GASTOS COM AUDITORES; CONSULTORES OU EMPRESAS (Retém IR e PCC nos serviços Assessoria de Impressa e Relações Publicas)",
+    "conta_contabil": "253",
+    "desc_conta": "AUDITORIAS/CONSULTORIAS",
+    "impostos": "Retem IR e PCC",
+    "cnaes": "70.20-4-00, 90.02-7-01"
+  },
+  {
+    "cod_lc116": "35.01",
+    "cod_erp": "69328",
+    "descricao": "SERVIÇO PUBLICAÇAO LEGAL E SOCIETARIA",
+    "quando_utilizar": "DESPESAS GERADAS COM PUBLICAÇÕES EM MIDIAS OFICIAIS E LEGAIS._x000D_",
+    "conta_contabil": "184878",
+    "desc_conta": "PUBLICAÇÕES LEGAIS E SOCIETÁRIAS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "70.20-4-00, 90.02-7-01"
+  },
+  {
+    "cod_lc116": "37.01",
+    "cod_erp": "831217",
+    "descricao": "SERVIÇO DE PATROCINIO, EVENTOS ESPORTIVOS/CULTURAIS - ITEM 37.01",
+    "quando_utilizar": "DESPESAS REFERENTES AOS PATROCINIOS DE EVENTOS ESPORTIVOS E/OU CULTURAIS",
+    "conta_contabil": "157809",
+    "desc_conta": "DESPESAS COM PATROCINIO",
+    "impostos": "Não Retém",
+    "cnaes": "74.90-1-05"
+  },
+  {
+    "cod_lc116": "37.01",
+    "cod_erp": "1315197",
+    "descricao": "SERVIÇO;ARTISTAS, ATLETAS, MODELOS E MANEQUINS - ITEM 37.01",
+    "quando_utilizar": "SERVIÇO;ARTISTAS, ATLETAS;MODELOS E MANEQUINS",
+    "conta_contabil": "20031",
+    "desc_conta": "SERVIÇOS DE PROPAGANDA E PUBLICIDADE",
+    "impostos": "Não Retém",
+    "cnaes": "74.90-1-05"
+  },
+  {
+    "cod_lc116": "40.01",
+    "cod_erp": "1338807",
+    "descricao": "SERVIÇO DE OBRAS DE ARTE SOB ENCOMENDA - ITEM 40.01",
+    "quando_utilizar": "SERVIÇO;OBRAS DE ARTE;SOB ENCOMENDA;TODAS AS DESPESAS COM MATERIAL UTILIZADO PARA PROMOVER NOSSOS PRODUTOS JUNTO AO CLIENTE;EXEMPLO: FOLHETOS, PANFLETOS, CATÁLOGOS, TABLOIDES, FAIXAS, FOLDERS E BANNERS EM SUPERMERCADOS",
+    "conta_contabil": "20032",
+    "desc_conta": "MATERIAL PROMOCIONAL/MERCHANDISING",
+    "impostos": "Não Retém",
+    "cnaes": "60.10-1-00, 60.21-7-00, 90.02-7-01"
+  },
+  {
+    "cod_lc116": "7.19",
+    "cod_erp": "1240826",
+    "descricao": "SERVIÇO;ADMINISTRAÇÃO DE OBRA;ELAB.PROJETO;EXEC;ACOMPANHAMEN",
+    "quando_utilizar": "ACOMPANHAMENTO E FISCALIZAÇÃO DE OBRAS DE ENGENHARIA, ARQUITETURA E URBANISMO",
+    "conta_contabil": "157835",
+    "desc_conta": "SERVIÇOS DE TERCEIROS",
+    "impostos": "Não Retém",
+    "cnaes": "71.12-0-00, 71.19-7-01"
+  },
+  {
+    "cod_lc116": "7.19",
+    "cod_erp": "842663",
+    "descricao": "SERVIÇO;ACOMPANHAMENTO;FISCALIZAÇÃO;OBRA;ENGENHARIA",
+    "quando_utilizar": "ACOMPANHAMENTO E FISCALIZAÇÃO DE OBRAS DE ENGENHARIA, ARQUITETURA E URBANISMO",
+    "conta_contabil": "157835",
+    "desc_conta": "SERVIÇOS DE TERCEIROS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "71.12-0-00, 71.19-7-01"
+  },
+  {
+    "cod_lc116": "31.01",
+    "cod_erp": "802117",
+    "descricao": "SERVICO;TEC EDIFICACOES/ELETRONICA/ELETROTECNICA/MECANICA",
+    "quando_utilizar": "COMUNICAÇÃO DE DADOS, DESPESA COM INTRANET, EXTRANET, ASSINATURA REMPAC, PROVEDORES DE INTERNET E LINHAS TELEFONICAS DE CONEXÃO E CONGENERES.",
+    "conta_contabil": "28578",
+    "desc_conta": "COMUNICAÇÕES DE DADOS-INFORMÁTICA",
+    "impostos": "Não Retém",
+    "cnaes": "63.99-2-00, 71.19-7-99"
+  },
+  {
+    "cod_lc116": "3158",
+    "cod_erp": "1152896",
+    "descricao": "SERVIÇO;COMBINADOS APOIO ADM",
+    "quando_utilizar": "SERVIÇO;COMBINADOS;APOIO ADMINISTRATIVO;TODAS AS DESPESAS C/ DATILOGRAFIA, DIGITAÇAO, ESTENOGRAFIA, EXPEDIENTE, SECRETARIA EM GERAL, RESPOSTA AUDIVEL, REDAÇAO, EDIÇAO, INTERPRETAÇAO, REVISAO, TRADUÇAO, APOIO E INFRA-ESTRUTURA ADMINISTRATIVA E CONGENERES",
+    "conta_contabil": "253",
+    "desc_conta": "AUDITORIAS/CONSULTORIAS",
+    "impostos": "Não Retém",
+    "cnaes": "58.21-2-00, 58.22-1-00, 58.23-9-00, 58.29-8-00, 74.90-1-01, 74.90-1-99, 82.11-3-00, 82.19-9-99, 82.99-7-99"
+  },
+  {
+    "cod_lc116": "11.04",
+    "cod_erp": "787043",
+    "descricao": "SERVIÇO;DESCARGA/EMPILHAMENTO/TRANSBORDO/CAVAQUEAMENTO MEC",
+    "quando_utilizar": "SERVIÇO;DESCARGA/EMPILHAMENTO/TRANSBORDO/CAVAQUEAMENTO MECANIZADO;LENHA;DESP C/ PROFISSIONAIS INCORRIDAS NO PROCESSO ENTRADA E SAIDA",
+    "conta_contabil": "1834175",
+    "desc_conta": "SERVIÇO DE CARGA E DESCARGA DA UNIDADE",
+    "impostos": "Retém INSS",
+    "cnaes": "52.11-7-99, 52.12-5-00, 52.31-1-02, 52.50-8-04"
+  },
+  {
+    "cod_lc116": "7.12",
+    "cod_erp": "757679",
+    "descricao": "SERVIÇO;TRAT AFLUENTES E EFLUENTES;MEIO AMBIENTE PRODUÇAO",
+    "quando_utilizar": "SERVICO;TRATAMENTO AFLUENTES E EFLUENTES;MEIO AMBIENTE PRODUÇAO;CONTA DE SERVIÇO DE LIMPEZA, DESINFECÇÃO",
+    "conta_contabil": "232",
+    "desc_conta": "LIMPEZA E DESINFECÇÃO INDUSTRIAL/ADMINISTRATIVA",
+    "impostos": "Retém INSS",
+    "cnaes": "01.61-0-01, 38.21-1-00, 38.22-0-00"
+  },
+  {
+    "cod_lc116": "7.12",
+    "cod_erp": "1177744",
+    "descricao": "SERVIÇO;ANALISTA QUIMICO;CONTROLE E TRATAMENTO DE EFLUENTES",
+    "quando_utilizar": "SERVIÇO;ANALISTA QUIMICO;CONTROLE E TRATAMENTO DE EFLUENTES;SERVIÇOS DE TERCEIROS",
+    "conta_contabil": "67958",
+    "desc_conta": "MANUTENÇÃO DE EQUIPAMENTOS",
+    "impostos": "Retém IR, PCC e INSS",
+    "cnaes": "01.61-0-01, 38.21-1-00, 38.22-0-00"
+  },
+  {
+    "cod_lc116": "7.12",
+    "cod_erp": "757683",
+    "descricao": "SERVIÇO;LIMPEZA AFLUENTES E EFLUENTES;MEIO AMBIENTE PRODUÇAO",
+    "quando_utilizar": "SERVICO;LIMPEZA AFLUENTES E EFLUENTES;MEIO AMBIENTE PRODUÇAO;CONTA DE SERVIÇO DE LIMPEZA, DESINFECÇÃO",
+    "conta_contabil": "232",
+    "desc_conta": "LIMPEZA E DESINFECÇÃO INDUSTRIAL/ADMINISTRATIVA",
+    "impostos": "Retém INSS",
+    "cnaes": "01.61-0-01, 38.21-1-00, 38.22-0-00"
+  },
+  {
+    "cod_lc116": "17.01",
+    "cod_erp": "681610",
+    "descricao": "SERVIÇO;GESTAO/MONITORAMENTO AMBIENTAL;EFLUENTES",
+    "quando_utilizar": "SERVICO;GESTAO/MONITORAMENTO AMBIENTAL;EFLUENTES;TODOS OS SERVIÇOS DE TERCEIROS PESSOA JURIDICA CONTRATADOS;QUE NAO TENHAM CONTA ESPECIFICA",
+    "conta_contabil": "157835",
+    "desc_conta": "SERVIÇOS DE TERCEIROS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "52.29-0-01, 58.11-5-00, 58.12-3-00, 58.12-3-01, 58.12-3-02, 58.13-1-00, 58.19-1-00, 69.20-6-02, 70.20-4-00, 73.19-0-04, 73.20-3-00, 74.90-1-03, 74.90-1-99, 82.20-2-00, 82.99-7-01, 94.30-8-00, 96.09-2-99"
+  },
+  {
+    "cod_lc116": "14.14",
+    "cod_erp": "970712",
+    "descricao": "SERVIÇO;MUNCK;CARGA E DESCARGA;IÇAMENTO PEÇAS E EQUIPAMENTOS",
+    "quando_utilizar": "SERVIÇO;MUNCK;CARGA E DESCARGA;IÇAMENTO PEÇAS E EQUIPAMENTOS; GUINCHO E GUINDASTE",
+    "conta_contabil": "157835",
+    "desc_conta": "SERVIÇOS DE TERCEIROS",
+    "impostos": "Retém INSS",
+    "cnaes": "52.29-0-02, 64.21-2-00, 64.22-1-00, 64.23-9-00, 64.24-7-01, 64.24-7-02, 64.24-7-03, 64.24-7-04, 64.31-0-00, 64.32-8-00"
+  },
+  {
+    "cod_lc116": "14.01",
+    "cod_erp": "992562",
+    "descricao": "SERVIÇO;MANUTENCAO EM VALVULAS;C/MAO DE OBRA CESSAO FUNCIONA",
+    "quando_utilizar": "MANUTENÇÃO PREVENTIVA DAS VÁLVULAS COM CESSÃO DE MÃO DE OBRA",
+    "conta_contabil": "224",
+    "desc_conta": "MANUTENÇÃO PREDIAL",
+    "impostos": "Retém PCC e INSS",
+    "cnaes": "33.14-7-19, 33.14-7-20, 33.14-7-21, 33.14-7-22, 33.14-7-99, 33.15-5-00, 33.16-3-01, 33.16-3-02, 33.17-1-01, 33.17-1-02, 33.19-8-00, 43.22-3-02, 43.22-3-03, 43.29-1-03, 43.29-1-04, 43.29-1-05, 45.20-0-01, 45.20-0-03, 45.20-0-04, 45.20-0-05, 45.20-0-07, 45.43-9-00, 47.51-2-02, 61.90-6-99, 74.90-1-02, 95.12-6-00, 95.21-5-00, 95.29-1-01, 95.29-1-03, 95.29-1-04, 95.29-1-05, 95.29-1-06, 95.29-1-99, 96.09-2-99"
+  },
+  {
+    "cod_lc116": "4.23",
+    "cod_erp": "84906",
+    "descricao": "SERVIÇO;ADIANT CONV SAUDE;CONS MED E ODONT;PJ COOPERADA",
+    "quando_utilizar": "SERVIÇO;ADIANT CONV SAUDE;CONS MED E ODONT;PJ COOPERADA",
+    "conta_contabil": "42102",
+    "desc_conta": "ADIANTAMENTO CONVENIO DE SAUDE",
+    "impostos": "Retém IR, PIS e COFINS",
+    "cnaes": "65.50-2-00, 75.00-1-00"
+  },
+  {
+    "cod_lc116": "7.12",
+    "cod_erp": "1005484",
+    "descricao": "SERVIÇO:CONTROLE E TRATAMENTO DE EFLUENTES;P/MAQ E EQUIP",
+    "quando_utilizar": "CONTROLE E TRATAMENTO DE EFLUENTES;P/ MAQUINAS E EQUIPAMENTOS;TODAS AS DESPESAS (INCLUSIVE O FRETE) COM:PALLETES DE MADEIRA,QUADROS DE PAREDE, PEÇAS, SERVIÇOS,FRETES P/ CONSERTO, REFORMAS E MANUTENÇÃO DE MÁQUINAS E EQUIPAMENTOS, CONFECÇÃO, CONSERTO E LAVAGENS DE BOLSAS DO VESTIÁRIOS, MANUTENÇÃO DO PABX",
+    "conta_contabil": "67958",
+    "desc_conta": "MANUTENÇÃO DE EQUIPAMENTOS",
+    "impostos": "Retém INSS",
+    "cnaes": "01.61-0-01, 38.21-1-00, 38.22-0-00"
+  },
+  {
+    "cod_lc116": "17.01",
+    "cod_erp": "1149577",
+    "descricao": "SERVIÇO;ACESSORIA E CONSULTORIA;PHC;DE HIDROLOGIA",
+    "quando_utilizar": "SERVIÇO;ASSESSORIA/CONSULTORIA;PCH;ATIVACAO E PARAMETRIZACAO DE HIDROLOGIA",
+    "conta_contabil": "157835",
+    "desc_conta": "SERVIÇOS DE TERCEIROS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "52.29-0-01, 58.11-5-00, 58.12-3-00, 58.12-3-01, 58.12-3-02, 58.13-1-00, 58.19-1-00, 69.20-6-02, 70.20-4-00, 73.19-0-04, 73.20-3-00, 74.90-1-03, 74.90-1-99, 82.20-2-00, 82.99-7-01, 94.30-8-00, 96.09-2-99"
+  },
+  {
+    "cod_lc116": "17.01",
+    "cod_erp": "1177795",
+    "descricao": "SERVIÇO;ASSESSORIA/CONSULTORIA;17.01",
+    "quando_utilizar": "SERVIÇO;ACESSORIA E CONSULTORIA;SERVIÇOS DE TERCEIROS;TODOS OS SERVIÇOS DE TERCEIRO P/ASSESSORIA OU CONSULTORIA DE QUALQUER NATUREZA",
+    "conta_contabil": "157835",
+    "desc_conta": "SERVIÇOS DE TERCEIROS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "52.29-0-01, 58.11-5-00, 58.12-3-00, 58.12-3-01, 58.12-3-02, 58.13-1-00, 58.19-1-00, 69.20-6-02, 70.20-4-00, 73.19-0-04, 73.20-3-00, 74.90-1-03, 74.90-1-99, 82.20-2-00, 82.99-7-01, 94.30-8-00, 96.09-2-99"
+  },
+  {
+    "cod_lc116": "1.07",
+    "cod_erp": "814027",
+    "descricao": "SERVIÇO;SUPORTE TEC/INSTALAÇAO/CONFIG/MANUTENÇAO;USO GERAL",
+    "quando_utilizar": "SERVIÇO;SUPORTE TECNICO/INSTALAÇAO/CONFIGURAÇAO/MANUTENÇAO PROGRAMAS E BANCO DE DADOS, DE USO GERAL;PROGRAMA COMPUTAÇAO/BANCO DADOS;DESP C/ SERVIÇOS PRESTADOS MANUTENÇAO DE SOFTWARE UTILIZADO NA EMPRESA",
+    "conta_contabil": "68003",
+    "desc_conta": "SERVIÇOS E MANUTENÇÃO DE SOFTWARES",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "62.01-5-01, 62.01-5-02, 62.09-1-00"
+  },
+  {
+    "cod_lc116": "17.12",
+    "cod_erp": "682430",
+    "descricao": "SERVIÇO;ADIANTAMENTO;CARTAO ALELO",
+    "quando_utilizar": "SERVICO;ADIANTAMENTO;CARTAO ALELO;AGENCIAMENTO;CORRETAGEM E INTERMEDIAÇAO DE CONTRATOS",
+    "conta_contabil": "2674561",
+    "desc_conta": "ADIANTAMENTO CARTÃO ALELO",
+    "impostos": "Não Retém",
+    "cnaes": "66.11-8-04, 66.30-4-00, 68.22-6-00, 77.40-3-00, 84.23-0-00, 86.60-7-00, 96.09-2-99"
+  },
+  {
+    "cod_lc116": "17.03",
+    "cod_erp": "1007346",
+    "descricao": "SERVIÇO; OPERAÇÃO REMOTA; DAS USINAS HIDRELETRICAS",
+    "quando_utilizar": "SERVIÇO;OPERAÇÃO REMOTA E PROGRAMAÇÃO E CONTROLE DE MANUTENÇÃO;DAS USINAS HIDRELETRICAS;TODAS AS DESPESAS DE TERCEIROS RELACIONADOS AOS SERVIÇOS DE MANUTENÇÃO",
+    "conta_contabil": "3341357",
+    "desc_conta": "SERVIÇOS DE TERCEIROS DE MANUTENÇÃO",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "70.20-4-00, 82.11-3-00"
+  },
+  {
+    "cod_lc116": "7.05",
+    "cod_erp": "85007",
+    "descricao": "SERVIÇO;CONSERVAÇAO CONTR;MAQ EQUIP;C/ CESSAO FUNC",
+    "quando_utilizar": "SERVICO;CONSERVAÇAO POR CONTRATO;MAQUINAS E EQUIPAMENTOS;DESP C/ MANUT AR CONDICIONADO/HIDRAULICA E MANUT ELEVADORES;C/ CESSAO DE FUNCIONARIOS E CONTINUO",
+    "conta_contabil": "99265",
+    "desc_conta": "CONTRATOS DE MANUTENÇAO INDUSTRIAL/ADMINISTRATIVA",
+    "impostos": "Retém IR, PCC e INSS",
+    "cnaes": "43.22-3-01, 43.30-4-02, 43.30-4-03, 43.30-4-04, 43.30-4-05, 43.30-4-99, 43.99-1-03, 43.99-1-99, 91.02-3-02"
+  },
+  {
+    "cod_lc116": "14.01",
+    "cod_erp": "700602",
+    "descricao": "SERVIÇO;MANUTENÇAO PREVENT CONTR;MAQ EQUIP;S/ CESSAO FUNC",
+    "quando_utilizar": "SERVICO;MANUTENÇAO PREVENTIVA POR CONTRATO;MAQUINAS E EQUIPAMENTOS;DESP C/ MANUT AR CONDICIONADO/HIDRAULICA E MANUT ELEVADORES;S/ CESSAO DE FUNCIONARIO",
+    "conta_contabil": "99265",
+    "desc_conta": "CONTRATOS DE MANUTENÇAO INDUSTRIAL/ADMINISTRATIVA",
+    "impostos": "Retém PCC",
+    "cnaes": "33.14-7-19, 33.14-7-20, 33.14-7-21, 33.14-7-22, 33.14-7-99, 33.15-5-00, 33.16-3-01, 33.16-3-02, 33.17-1-01, 33.17-1-02, 33.19-8-00, 43.22-3-02, 43.22-3-03, 43.29-1-03, 43.29-1-04, 43.29-1-05, 45.20-0-01, 45.20-0-03, 45.20-0-04, 45.20-0-05, 45.20-0-07, 45.43-9-00, 47.51-2-02, 61.90-6-99, 74.90-1-02, 95.12-6-00, 95.21-5-00, 95.29-1-01, 95.29-1-03, 95.29-1-04, 95.29-1-05, 95.29-1-06, 95.29-1-99, 96.09-2-99"
+  },
+  {
+    "cod_lc116": "16.01",
+    "cod_erp": "68010",
+    "descricao": "SERVIÇO;TAXI / MOTO-TAXI / ESTACIONAMENTO",
+    "quando_utilizar": "SERVIÇO COM TAXI - CONTINUO",
+    "conta_contabil": "67991",
+    "desc_conta": "TAXAS COM VEÍCULOS",
+    "impostos": "Não Retém",
+    "cnaes": "49.12-4-02, 49.12-4-03, 49.21-3-01, 49.23-0-01, 49.23-0-02, 49.24-8-00, 49.29-9-01, 49.29-9-02, 49.30-2-01, 49.30-2-03, 52.40-1-99, 80.11-1-01, 93.29-8-99"
+  },
+  {
+    "cod_lc116": "1.05",
+    "cod_erp": "84398",
+    "descricao": "SERVIÇO;AQUISIÇAO;SOFTWARES E LICENÇAS",
+    "quando_utilizar": "AQUISIÇAO;SOFTWARES E LICENÇAS;SOFTWARE/LICENÇAS",
+    "conta_contabil": "74",
+    "desc_conta": "SOFTWARE/LICENÇAS",
+    "impostos": "Não Retém",
+    "cnaes": "62.02-3-00, 62.04-0-00"
+  },
+  {
+    "cod_lc116": "14.01",
+    "cod_erp": "85869",
+    "descricao": "SERVIÇO;CALIBRAÇAO DE MAQS E EQUIPAMENTOS",
+    "quando_utilizar": "CALIBRAÇAO;DESP C/ FRETES P/ CONSERTO;PALETES MADEIRA;QUAD DE PAREDE;PEÇAS;REFORMAS E MANUT DE MAQ E EQUIPAMENTOS;PABX;CONFECÇAO,CONS E LAVAG DE BOLSAS VESTIARIOS",
+    "conta_contabil": "67958",
+    "desc_conta": "MANUTENÇÃO DE EQUIPAMENTOS",
+    "impostos": "Não Retém",
+    "cnaes": "33.14-7-19, 33.14-7-20, 33.14-7-21, 33.14-7-22, 33.14-7-99, 33.15-5-00, 33.16-3-01, 33.16-3-02, 33.17-1-01, 33.17-1-02, 33.19-8-00, 43.22-3-02, 43.22-3-03, 43.29-1-03, 43.29-1-04, 43.29-1-05, 45.20-0-01, 45.20-0-03, 45.20-0-04, 45.20-0-05, 45.20-0-07, 45.43-9-00, 47.51-2-02, 61.90-6-99, 74.90-1-02, 95.12-6-00, 95.21-5-00, 95.29-1-01, 95.29-1-03, 95.29-1-04, 95.29-1-05, 95.29-1-06, 95.29-1-99, 96.09-2-99"
+  },
+  {
+    "cod_lc116": "14.05",
+    "cod_erp": "89730",
+    "descricao": "SERVIÇO;USINAGEM;CONCRETO E MASSA ASFALTICA",
+    "quando_utilizar": "USINAGEM;CONCRETO E MASSA ASFALTICA;TODAS AS DESPESAS DESTINADAS A MANUTENÇAO PREDIAL",
+    "conta_contabil": "224",
+    "desc_conta": "MANUTENÇÃO PREDIAL",
+    "impostos": "Não Retém",
+    "cnaes": "25.99-3-02, 27.22-8-02, 32.50-7-09, 33.21-0-00, 33.29-5-99, 43.13-4-00, 43.19-3-00, 43.21-5-00, 43.22-3-01, 43.22-3-02, 43.22-3-03, 43.29-1-03, 43.29-1-99, 43.30-4-01, 43.30-4-03, 43.30-4-04, 43.30-4-05, 43.30-4-99, 43.91-6-00, 43.99-1-01, 43.99-1-03, 43.99-1-05, 43.99-1-99, 45.20-0-02, 45.20-0-05, 82.92-0-00, 90.02-7-02, 95.29-1-05, 96.09-2-99"
+  },
+  {
+    "cod_lc116": "7.02",
+    "cod_erp": "621910",
+    "descricao": "SERVIÇO;LOCAÇAO;MAQ/EQUIP;C/CESSAO FUNCIONARIO",
+    "quando_utilizar": ";LOCAÇAO;MAQUINAS E EQUIPAMENTOS;DESP C/ SERVIÇO VISTORIA;INSPEÇAO;SALVAMENTO;RESGATE COMERCIALIZAÇAO CARGA SINISTRADA;C/ CESSAO DE FUNCIONARIOS",
+    "conta_contabil": "2154216",
+    "desc_conta": "DESPESAS COM REGULADORA",
+    "impostos": "Retém INSS",
+    "cnaes": "43.13-4-00, 43.19-3-00, 43.21-5-00, 43.22-3-01, 43.22-3-02, 43.22-3-03, 43.29-1-03, 43.29-1-99, 43.30-4-01, 43.30-4-03, 43.30-4-04, 43.30-4-05, 43.30-4-99, 43.91-6-00, 43.99-1-01, 43.99-1-03, 43.99-1-05, 43.99-1-99"
+  },
+  {
+    "cod_lc116": "14.05",
+    "cod_erp": "653734",
+    "descricao": "SERVIÇO;USINAGEM;PEÇAS",
+    "quando_utilizar": "USINAGEM;PEÇAS;DESP C/ FRETES P/ CONSERTO;PALETES MADEIRA;QUAD DE PAREDE;PEÇAS;REFORMAS E MANUT DE MAQ E EQUIPAMENTOS;PABX;CONFECÇAO,CONS E LAVAG DE BOLSAS VESTIARIOS",
+    "conta_contabil": "67958",
+    "desc_conta": "MANUTENÇÃO DE EQUIPAMENTOS",
+    "impostos": "Retém PCC",
+    "cnaes": "25.99-3-02, 27.22-8-02, 32.50-7-09, 33.21-0-00, 33.29-5-99, 43.22-3-03, 45.20-0-02, 45.20-0-05, 82.92-0-00, 90.02-7-02, 95.29-1-05, 96.09-2-99"
+  },
+  {
+    "cod_lc116": "17.09",
+    "cod_erp": "681744",
+    "descricao": "SERVIÇO;INSPEÇAO;SEGURANÇA NR13",
+    "quando_utilizar": "INSPEÇAO;SEGURANÇA NR13;DESP C/ FRETES P/ CONSERTO;PALETES MADEIRA;QUAD DE PAREDE;PEÇAS;REFORMAS E MANUT DE MAQ E EQUIPAMENTOS;PABX;CONFECÇAO,CONS E LAVAG DE BOLSAS VESTIARIOS",
+    "conta_contabil": "67958",
+    "desc_conta": "MANUTENÇÃO DE EQUIPAMENTOS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "69.20-6-02, 71.12-0-00, 71.19-7-04"
+  },
+  {
+    "cod_lc116": "14.01",
+    "cod_erp": "682299",
+    "descricao": "SERVIÇO;MANUTENÇAO PREVENTIVA;GERADORES E UPS",
+    "quando_utilizar": "MANUTENÇAO PREVENTIVA;GERADORES E UPS;DESP C/ MANUT AR CONDICIONADO/HIDRAULICA E MANUT ELEVADORES",
+    "conta_contabil": "99265",
+    "desc_conta": "CONTRATOS DE MANUTENÇAO INDUSTRIAL/ADMINISTRATIVA",
+    "impostos": "Retém PCC",
+    "cnaes": "33.14-7-19, 33.14-7-20, 33.14-7-21, 33.14-7-22, 33.14-7-99, 33.15-5-00, 33.16-3-01, 33.16-3-02, 33.17-1-01, 33.17-1-02, 33.19-8-00, 43.22-3-02, 43.22-3-03, 43.29-1-03, 43.29-1-04, 43.29-1-05, 45.20-0-01, 45.20-0-03, 45.20-0-04, 45.20-0-05, 45.20-0-07, 45.43-9-00, 47.51-2-02, 61.90-6-99, 74.90-1-02, 95.12-6-00, 95.21-5-00, 95.29-1-01, 95.29-1-03, 95.29-1-04, 95.29-1-05, 95.29-1-06, 95.29-1-99, 96.09-2-99"
+  },
+  {
+    "cod_lc116": "14.01",
+    "cod_erp": "682367",
+    "descricao": "SERVIÇO;MANUTENÇAO/RECARGAS;EXTINTORES;C/RETENÇAO",
+    "quando_utilizar": "MANUTENÇAO/RECARGA;EXTINTORES;DESP C/ FRETES P/ CONSERTO;PALETES MADEIRA;QUAD DE PAREDE;PEÇAS;REFORMAS E MANUT DE MAQ E EQUIPAMENTOS;PABX;CONFECÇAO,CONS E LAVAG DE BOLSAS VESTIARIOS;C/RETENÇAO SRF",
+    "conta_contabil": "67958",
+    "desc_conta": "MANUTENÇÃO DE EQUIPAMENTOS",
+    "impostos": "Retém PCC",
+    "cnaes": "33.14-7-19, 33.14-7-20, 33.14-7-21, 33.14-7-22, 33.14-7-99, 33.15-5-00, 33.16-3-01, 33.16-3-02, 33.17-1-01, 33.17-1-02, 33.19-8-00, 43.22-3-02, 43.22-3-03, 43.29-1-03, 43.29-1-04, 43.29-1-05, 45.20-0-01, 45.20-0-03, 45.20-0-04, 45.20-0-05, 45.20-0-07, 45.43-9-00, 47.51-2-02, 61.90-6-99, 74.90-1-02, 95.12-6-00, 95.21-5-00, 95.29-1-01, 95.29-1-03, 95.29-1-04, 95.29-1-05, 95.29-1-06, 95.29-1-99, 96.09-2-99"
+  },
+  {
+    "cod_lc116": "17.09",
+    "cod_erp": "757379",
+    "descricao": "SERVIÇO; PERICIAS/LAUDOS/EXAMES/ANALISES TECNICAS;P/GASODUTO",
+    "quando_utilizar": "PERICIAS/LAUDOS/EXAMES TECNICOS/ANALISES TECNICAS;GASODUTO",
+    "conta_contabil": "253",
+    "desc_conta": "AUDITORIAS/CONSULTORIAS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "69.20-6-02, 71.12-0-00, 71.19-7-04"
+  },
+  {
+    "cod_lc116": "7.02",
+    "cod_erp": "777986",
+    "descricao": "SERVIÇO;DE MAO DE OBRA CONSTRUÇAO CIVIL;HIDRAULICA;ELETRICA",
+    "quando_utilizar": "DE MAO DE OBRA;CONSTRUÇAO CIVIL;HIDRAULICA;ELETRICA E OUTRAS OBRAS SEMELHANTES;TODAS AS DESPESAS DESTINADAS A MANUTENÇAO PREDIAL",
+    "conta_contabil": "224",
+    "desc_conta": "MANUTENÇÃO PREDIAL",
+    "impostos": "Retém IR, PCC e INSS",
+    "cnaes": "43.13-4-00, 43.19-3-00, 43.21-5-00, 43.22-3-01, 43.22-3-02, 43.22-3-03, 43.29-1-03, 43.29-1-99, 43.30-4-01, 43.30-4-03, 43.30-4-04, 43.30-4-05, 43.30-4-99, 43.91-6-00, 43.99-1-01, 43.99-1-03, 43.99-1-05, 43.99-1-99"
+  },
+  {
+    "cod_lc116": "17.01",
+    "cod_erp": "802139",
+    "descricao": "SERVIÇO;ESTUDO E CONSULTORIA",
+    "quando_utilizar": "ESTUDO/CONSULTORIA;ASSESSORIA/CONSULTORIA;DESP C/ESTUDOS E CONSULTORIA",
+    "conta_contabil": "3063489",
+    "desc_conta": "DESPESAS COM CONSULTAS E ESTUDOS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "43.11-8-01, 52.29-0-01, 58.11-5-00, 58.12-3-00, 58.12-3-01, 58.12-3-02, 58.13-1-00, 58.19-1-00, 69.20-6-02, 70.20-4-00, 71.12-0-00, 73.19-0-04, 73.20-3-00, 74.90-1-03, 74.90-1-99, 82.20-2-00, 82.99-7-01, 94.30-8-00, 96.09-2-99"
+  },
+  {
+    "cod_lc116": "4.02",
+    "cod_erp": "802247",
+    "descricao": "SERVIÇO;ANALISE CLINICA LABORATORIAL;TERCEIRIZADA",
+    "quando_utilizar": "ANALISE CLINICA LABORATORIAL;TERCEIRIZADA;TODOS OS SERVIÇOS DE TERCEIROS PESSOA JURIDICA CONTRATADOS;DESENVOLVIMENTO DO PROJETO DE PESQUISA BIODISTRIBUICAO EM VITRO",
+    "conta_contabil": "157835",
+    "desc_conta": "SERVIÇOS DE TERCEIROS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "86.10-1-01, 86.10-1-02, 86.30-5-01, 86.40-2-08, 86.40-2-09, 86.40-2-10, 86.40-2-11, 86.40-2-99"
+  },
+  {
+    "cod_lc116": "17.01",
+    "cod_erp": "804903",
+    "descricao": "SERVIÇO;CONSULTAS E ESTUDOS",
+    "quando_utilizar": "CONSULTAS E ESTUDOS;CONSULTAS;ESTUDOS;CUSTOS COM CONSULTAS E ESTUDOS",
+    "conta_contabil": "3059565",
+    "desc_conta": "CUSTOS COM CONSULTAS E ESTUDOS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "43.11-8-01, 52.29-0-01, 58.11-5-00, 58.12-3-00, 58.12-3-01, 58.12-3-02, 58.13-1-00, 58.19-1-00, 69.20-6-02, 70.20-4-00, 71.12-0-00, 73.19-0-04, 73.20-3-00, 74.90-1-03, 74.90-1-99, 82.20-2-00, 82.99-7-01, 94.30-8-00, 96.09-2-99"
+  },
+  {
+    "cod_lc116": "14.01",
+    "cod_erp": "835968",
+    "descricao": "SERVIÇO;FRETE;MANUTENÇAO/MAQUINAS/EQUIPAMENTOS",
+    "quando_utilizar": "FRETE;MANUTENÇAO/MAQUINAS/EQUIPAMENTOS;TODAS AS DESPESAS (INCLUSIVE O FRETE) - P/ CONSERTO, REFORMAS E MANUTENÇAO DE MAQUINAS E EQUIPAMENTOS",
+    "conta_contabil": "67958",
+    "desc_conta": "MANUTENÇÃO DE EQUIPAMENTOS",
+    "impostos": "Não Retém",
+    "cnaes": "33.14-7-19, 33.14-7-20, 33.14-7-21, 33.14-7-22, 33.14-7-99, 33.15-5-00, 33.16-3-01, 33.16-3-02, 33.17-1-01, 33.17-1-02, 33.19-8-00, 43.22-3-02, 43.22-3-03, 43.29-1-03, 43.29-1-04, 43.29-1-05, 45.20-0-01, 45.20-0-03, 45.20-0-04, 45.20-0-05, 45.20-0-07, 45.43-9-00, 47.51-2-02, 61.90-6-99, 74.90-1-02, 95.12-6-00, 95.21-5-00, 95.29-1-01, 95.29-1-03, 95.29-1-04, 95.29-1-05, 95.29-1-06, 95.29-1-99, 96.09-2-99"
+  },
+  {
+    "cod_lc116": "17.09",
+    "cod_erp": "938106",
+    "descricao": "SERVIÇO;PERICIAS/LAUDO/ANALISES TECNICAS;TESTE HIDROSTRATICO",
+    "quando_utilizar": "PERICIAS/LAUDOS/EXAMES TECNICOS/ANALISES TECNICAS;TESTE HIDROSTATICO",
+    "conta_contabil": "67958",
+    "desc_conta": "MANUTENÇÃO DE EQUIPAMENTOS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "69.20-6-02, 71.12-0-00, 71.19-7-04"
+  },
+  {
+    "cod_lc116": "1.07",
+    "cod_erp": "968671",
+    "descricao": "SERVIÇO;SUPORTE TECNICO/MANUTENÇAO/MEDICAO/FATURAMENTO CCEE",
+    "quando_utilizar": "SUPORTE TECNICO/MANUTENCAO/MEDICAO/FATURAMENTO DE DADOS C/ CCEE;PROGRAMA COMPUTAÇAO/BANCO DADOS",
+    "conta_contabil": "28578",
+    "desc_conta": "COMUNICAÇÕES DE DADOS-INFORMÁTICA",
+    "impostos": "Retém PCC",
+    "cnaes": "62.01-5-01, 62.01-5-02, 62.09-1-00"
+  },
+  {
+    "cod_lc116": "17.01",
+    "cod_erp": "976643",
+    "descricao": "SERVIÇO;PERICIAS/LAUDOS/ANALISE DE RISCO",
+    "quando_utilizar": "PERICIAS/LAUDOS/EXAMES TECNICOS/ANALISE DE RISCO;AVALIACAO DE ANALISE DE RISCO",
+    "conta_contabil": "1306799",
+    "desc_conta": "CONSULTORIAS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "52.29-0-01, 58.11-5-00, 58.12-3-00, 58.12-3-01, 58.12-3-02, 58.13-1-00, 58.19-1-00, 69.20-6-02, 70.20-4-00, 71.12-0-00, 71.19-7-04, 73.19-0-04, 73.20-3-00, 74.90-1-03, 74.90-1-99, 82.20-2-00, 82.99-7-01, 94.30-8-00, 96.09-2-99"
+  },
+  {
+    "cod_lc116": "14.01",
+    "cod_erp": "992229",
+    "descricao": "SERVIÇO:MANUTENÇAO;P/ AR-CONDICIONADO",
+    "quando_utilizar": "MANUTENÇAO;P/ AR-CONDICIONADO;TODAS AS DESPESAS (INCLUSIVE O FRETE) COM:PALLETES DE MADEIRA,QUADROS DE PAREDE, PEÇAS, SERVIÇOS,FRETES P/ CONSERTO, REFORMAS E MANUTENÇÃO DE MÁQUINAS E EQUIPAMENTOS, CONFECÇÃO, CONSERTO E LAVAGENS DE BOLSAS DO VESTIÁRIOS, MANUTENÇÃO DO PABX",
+    "conta_contabil": "67958",
+    "desc_conta": "MANUTENÇÃO DE EQUIPAMENTOS",
+    "impostos": "Não Retém",
+    "cnaes": "33.14-7-19, 33.14-7-20, 33.14-7-21, 33.14-7-22, 33.14-7-99, 33.15-5-00, 33.16-3-01, 33.16-3-02, 33.17-1-01, 33.17-1-02, 33.19-8-00, 43.22-3-02, 43.22-3-03, 43.29-1-03, 43.29-1-04, 43.29-1-05, 45.20-0-01, 45.20-0-03, 45.20-0-04, 45.20-0-05, 45.20-0-07, 45.43-9-00, 47.51-2-02, 61.90-6-99, 74.90-1-02, 95.12-6-00, 95.21-5-00, 95.29-1-01, 95.29-1-03, 95.29-1-04, 95.29-1-05, 95.29-1-06, 95.29-1-99, 96.09-2-99"
+  },
+  {
+    "cod_lc116": "1.07",
+    "cod_erp": "1177796",
+    "descricao": "SERVIÇO;SUPORTE TECNICO/INST/CONF/MANUT;C/ MAO DE OBRA",
+    "quando_utilizar": "SUPORTE TECNICO/INSTALAÇAO/MANUTENÇAO INFORMATICA;MANUTENÇAO/MAQUINAS/EQUIPAMENTOS;C/ CESSAO FUNCIONARIOS",
+    "conta_contabil": "1279492",
+    "desc_conta": "MANUTENÇÃO DE HARDWARE",
+    "impostos": "Retém PCC e INSS",
+    "cnaes": "62.01-5-01, 62.01-5-02, 62.09-1-00"
+  },
+  {
+    "cod_lc116": "2.01",
+    "cod_erp": "1171719",
+    "descricao": "SERVIÇO;PESQUISA E DESENVOLVIMENTO DE QUALQUER NATUREZA 2.01",
+    "quando_utilizar": "PESQUISAS E DESENVOLVIMENTO DE QUALQUER NATUREZA;CONSULTORIA;PEA, PEAT, PCS E PS; NOVOS PROJETOS E PESQUISAS",
+    "conta_contabil": "1288900",
+    "desc_conta": "DESPESAS COM PESQUISAS PARA NOVOS PROJETOS",
+    "impostos": "Retém IR e PCC",
+    "cnaes": "72.20-7-00, 77.40-3-00"
+  },
+  {
+    "cod_lc116": "7.16",
+    "cod_erp": "929279",
+    "descricao": "SERVICO;FLORESTAMENTO;REFLORESTAMENTO;SEMEADURA;ADUBAÇÃO",
+    "quando_utilizar": "SERVIÇO;FLORESTAMENTO;REFLORESTAMENTO;AMBIENTAIS;COLHEITA FLORESTA;CULTIVO;PREPARAÇÃO DE TERRENO;COLHEITA",
+    "conta_contabil": "157835",
+    "desc_conta": "SERVIÇOS DE TERCEIROS",
+    "impostos": "Retém INSS",
+    "cnaes": "02.20-9-06, 02.30-6-00"
+  },
+  {
+    "cod_lc116": "14.03",
+    "cod_erp": "24166",
+    "descricao": "SERVIÇO;MANUTENÇAO;MOTORES ELETRICOS",
+    "quando_utilizar": "SERVIÇO;MANUTENÇAO;MOTORES ELETRICOS;RECONDICIONAMENTO",
+    "conta_contabil": "67958",
+    "desc_conta": "MANUTENÇÃO DE EQUIPAMENTOS",
+    "impostos": "Não Retém",
+    "cnaes": "29.50-6-00"
+  },
+  {
+    "cod_lc116": "7.10",
+    "cod_erp": "1407337",
+    "descricao": "SERVIÇO;MANUTENÇAO/CONSERVAÇAO;PREDIAL;COM CREDITO",
+    "quando_utilizar": "SERVIÇO;MANUTENÇAO/CONSERVAÇAO;PREDIAL;DESP C/ SERVIÇOS PRESTADOS P/ LIMPEZA, MANUTENÇAO E CONSERVAÇAO DE IMOVEIS, CHAMINES, PISCINAS E CONGENERES INCLUSIVE FOSSAS; C/ CREDITO DE PIS E COFINS",
+    "conta_contabil": "99265",
+    "desc_conta": "CONTRATOS DE MANUTENÇAO INDUSTRIAL/ADMINISTRATIVA",
+    "impostos": "Retém IR, PCC e INSS",
+    "cnaes": "81.21-4-00, 81.29-0-00, 97.00-5-00"
+  },
+  {
+    "cod_lc116": "15.03",
+    "cod_erp": "1407332",
+    "descricao": "LOCAÇAO;MAQUINAS E EQUIPAMENTOS COM CREDITO",
+    "quando_utilizar": "LOCAÇAO;LOCACAO MAQUINAS E EQUIPAMENTOS;DESP C/ALUGUEL/ARRENDAMENTO DE MAQUINAS E EQUIPAMENTOS;C/ CREDITO DE PIS E COFINS",
+    "conta_contabil": "67963",
+    "desc_conta": "ALUGUEL E ARRENDAMENTO DE EQUIPAMENTOS",
+    "impostos": "Não Retém",
+    "cnaes": "64.21-2-00, 64.22-1-00, 64.23-9-00, 64.24-7-01, 64.24-7-03, 64.24-7-04"
+  },
+  {
+    "cod_lc116": "11.05",
+    "cod_erp": "938338",
+    "descricao": "SERVIÇO;MONITORAMENTO RASTREAMENTO A DISTANCIA;DE VEICULO",
+    "quando_utilizar": "SERVIÇO;MONITORAMENTO E RASTREAMENTO A DISTANCIA;DE VEICULOS OU CARGAS OU PESSOAS",
+    "conta_contabil": "98155",
+    "desc_conta": "GERENCIAMENTO DE RISCO",
+    "impostos": "Não Retém",
+    "cnaes": ""
+  }
+]
